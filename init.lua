@@ -97,6 +97,10 @@ function PaperWM:start()
             "please check 'Displays have separate Spaces' in System Preferences -> Mission Control")
     end
 
+    -- stop listening first, in case this is called while already running:
+    -- every event would otherwise be handled once per call to start
+    self.events.stop()
+
     -- clear state
     self.state.clear();
 
