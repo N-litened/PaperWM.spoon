@@ -957,6 +957,11 @@ function Windows.splitScreen()
     Windows.PaperWM.tiling.tileSpace(focused_index.space)
 end
 
+---timers that restart the watcher of a window once it has stopped moving, with
+---window id for keys. a timer has to be kept somewhere until it fires: one that
+---nothing refers to is garbage collected, and then it never does
+local watcher_timers = {}
+
 ---move and resize a window to the coordinates specified by the frame
 ---disable watchers while window is moving and re-enable after
 ---@param window Window window to move
@@ -973,7 +978,8 @@ function Windows.moveWindow(window, frame)
 
     Windows.PaperWM.state.uiWatcherStop(id)
     window:setFrame(frame)
-    Timer.doAfter(Window.animationDuration + padding, function()
+    watcher_timers[id] = Timer.doAfter(Window.animationDuration + padding, function()
+        watcher_timers[id] = nil
         Windows.PaperWM.state.uiWatcherStart(id)
     end)
 end

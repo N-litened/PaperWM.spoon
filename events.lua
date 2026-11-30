@@ -42,6 +42,23 @@ end)())
 ---track spaces on space changed
 local space_watcher = Spaces.watcher.new(function(spaceID) Events.PaperWM.space.Tracker.trackSpaces(spaceID) end)
 
+---timers that are waiting to fire, with the timer for keys. a timer has to be
+---kept somewhere until it fires: one that nothing refers to is garbage
+---collected, and then it never does
+local waiting = {}
+
+---call a function after a delay, as hs.timer.doAfter does, keeping the timer until then
+---@param delay number seconds to wait
+---@param fn function
+local function call_after(delay, fn)
+    local timer
+    timer = Timer.doAfter(delay, function()
+        if timer then waiting[timer] = nil end
+        fn()
+    end)
+    if timer then waiting[timer] = true end
+end
+
 ---timer that waits for the mouse button to come up after a window is dragged
 local drag_timer = nil
 
@@ -92,7 +109,7 @@ function Events.windowEventHandler(window, event, self)
 
     if event == "windowFocused" then
         if self.state.pending_window and window == self.state.pending_window then
-            Timer.doAfter(Window.animationDuration,
+            call_after(Window.animationDuration,
                 function()
                     self.logger.vf("pending window timer for %s", window)
                     Events.windowEventHandler(window, event, self)
@@ -111,7 +128,7 @@ function Events.windowEventHandler(window, event, self)
             self.state.pending_window = nil -- tried to add window for the second time
         elseif not space then
             self.state.pending_window = window
-            Timer.doAfter(Window.animationDuration,
+            call_after(Window.animationDuration,
                 function()
                     Events.windowEventHandler(window, event, self)
                 end)
@@ -551,6 +568,10 @@ function Events.stop()
         drag_timer:stop()
         drag_timer = nil
     end
+
+    -- stop timers for windows that were waiting to be added
+    for timer in pairs(waiting) do timer:stop() end
+    waiting = {}
 end
 
 return Events
