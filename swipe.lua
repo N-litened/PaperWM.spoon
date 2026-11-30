@@ -8,7 +8,7 @@ Swipe.MOVED = 2
 Swipe.END   = 3
 
 
-local Cache = { id = nil, direction = nil, distance = 0, size = 0, touches = {} }
+local Cache = { id = nil, direction = nil, distance = 0, size = 0, touches = {}, seen = 0 }
 
 function Cache:clear()
     self.id = nil
@@ -53,6 +53,7 @@ function Cache:set(touches)
         self.size = i
     end
     self.id = hs.math.randomFromRange(1, 0xFFFF)
+    self.seen = hs.timer.secondsSinceEpoch()
     return self.id
 end
 
@@ -73,6 +74,7 @@ function Cache:detect(touches)
 
     assert(self.size == size)
     delta = { dx = delta.dx / size, dy = delta.dy / size }
+    self.seen = hs.timer.secondsSinceEpoch()
 
     return moved, delta, self.id
 end
@@ -133,14 +135,16 @@ end
 -- touch down stop the glide; if they start a swipe, it carries on as the same one
 -- speeds are in trackpad widths per second, like the distances of a swipe
 local Glide = {
-    tau = 0,      -- seconds for the speed to fall to about a third, 0 for no glide
-    samples = {}, -- recent movement of the swipe, { t = time, dx = distance }
-    timer = nil,  -- moves the swipe along while gliding
-    grace = nil,  -- ends the swipe if the fingers that stopped a glide do not start one
-    id = nil,     -- id of the swipe that is gliding
+    tau = 0,       -- seconds for the speed to fall to about a third, 0 for no glide
+    samples = {},  -- recent movement of the swipe, { t = time, dx = distance }
+    timer = nil,   -- moves the swipe along while gliding
+    grace = nil,   -- ends the swipe later, unless fingers carry it on first
+    id = nil,      -- id of the swipe that is gliding
     callback = nil,
     speed = 0,
     last = 0,
+    coasted = 0,   -- distance the glide has moved the swipe
+    confirm = nil, -- time from which the fingers are certain to have lifted, nil if they are
 }
 
 local sample_window <const> = 0.08 -- seconds of movement before the fingers lift that set the speed
@@ -150,6 +154,13 @@ local max_speed <const> = 8        -- fastest glide
 local min_step <const> = 0.5       -- a glide ends when the content moves less than this per step
 local edge_tau <const> = 0.06      -- a glide that meets resistance slows down this fast
 local grace_time <const> = 0.15    -- seconds for all fingers of a swipe to touch down
+
+-- the trackpad reports nothing at all when every finger lifts in the same
+-- instant, so silence has to stand in for it. while fingers are down, resting
+-- ones included, touches arrive every 10 ms or so, with pauses up to 65 ms
+local lift_silence <const> = 0.025 -- moving fingers are taken to have lifted after this long without a touch
+local rest_silence <const> = 0.15  -- the same for fingers that are not moving, and to be certain of a lift
+local pulse_time <const> = 0.008   -- how often to check for silence during a swipe
 
 -- note a movement of the swipe
 function Glide:track(dx)
@@ -173,26 +184,31 @@ function Glide:velocity()
 end
 
 -- the fingers lifted: keep the swipe going if it was moving
+-- since: when the fingers were last seen, the glide makes up the time since then
+-- unsure: the trackpad went quiet, which is not yet certain to be a lift
 -- returns true when a glide started, the swipe then ends when the glide does
-function Glide:start(id, callback)
+function Glide:start(id, callback, since, unsure)
     local speed = self.tau > 0 and self:velocity() or 0
-    self.samples = {}
     if math.abs(speed) < min_speed then return false end
     self.id, self.callback = id, callback
     self.speed = math.max(-max_speed, math.min(speed, max_speed))
-    self.last = hs.timer.secondsSinceEpoch()
+    self.last = since
+    self.coasted = 0
+    self.confirm = unsure and since + rest_silence or nil
     self.timer = hs.timer.doEvery(1 / 60, function() self:step() end)
     return true
 end
 
 -- move the swipe along and slow down
-function Glide:step()
+-- first: the step that makes up for lost time, which is too short to judge the glide by
+function Glide:step(first)
     local now = hs.timer.secondsSinceEpoch()
-    local dt = math.min(now - self.last, 0.05)
+    local dt = math.min(now - self.last, 0.1)
     self.last = now
+    self.coasted = self.coasted + self.speed * dt
     -- how far the callback moved its content, and how far that was asked of it
     local moved, wanted = self.callback(self.id, Swipe.MOVED, self.speed * dt, 0)
-    if not moved or not wanted or math.abs(moved) < min_step then
+    if not moved or not wanted or (not first and math.abs(moved) < min_step) then
         return self:finish() -- the content hardly moves any more, or can go no further
     end
     -- content that gives way less than asked is at an end and resists
@@ -215,11 +231,31 @@ function Glide:cancel()
 end
 
 -- stop gliding and end the swipe
-function Glide:finish()
+-- now: end it even if the fingers are not yet certain to have lifted
+function Glide:finish(now)
     local id, callback = self.id, self.callback
     if not id then return end
+    local wait = (self.confirm and not now) and self.confirm - hs.timer.secondsSinceEpoch() or 0
+    if wait > 0 then
+        -- the trackpad may only have gone quiet: hold still until a lift is certain,
+        -- the same fingers can still carry the swipe on
+        if self.timer then self.timer:stop() end
+        if self.grace then self.grace:stop() end
+        self.timer, self.confirm = nil, nil
+        self.grace = hs.timer.doAfter(wait, function() self:finish() end)
+        return
+    end
     self:cancel()
+    Cache:clear()
     callback(id, Swipe.END, 0, 0)
+end
+
+-- timer that notices the fingers lifting when the trackpad goes quiet
+local pulse = nil
+
+local function stop_pulse()
+    if pulse then pulse:stop() end
+    pulse = nil
 end
 
 local function any_began(touches)
@@ -245,6 +281,39 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
     assert(callback)
     Glide.tau = inertia or 0
 
+    -- the fingers lifted, or the trackpad went quiet: glide on if they were moving
+    -- the touches are kept when unsure, in case the same fingers carry on
+    local function glide_on(unsure)
+        if not Glide:start(Cache.id, callback, Cache.seen, unsure) then return false end
+        stop_pulse()
+        Scroll:trail(Cache.touches)
+        -- make up the time since the fingers were last seen right away, if there is any to speak of
+        if hs.timer.secondsSinceEpoch() - Cache.seen > pulse_time then Glide:step(true) end
+        return true
+    end
+
+    -- the fingers lifted without moving: the swipe is over
+    local function end_swipe()
+        local id = Cache.id
+        stop_pulse()
+        Scroll:trail(Cache.touches)
+        Cache:clear()
+        callback(id, Swipe.END, 0, 0)
+    end
+
+    -- fingers are down: watch for them going quiet
+    local function watch()
+        stop_pulse()
+        pulse = hs.timer.doEvery(pulse_time, function()
+            local quiet = hs.timer.secondsSinceEpoch() - Cache.seen
+            if quiet > rest_silence then
+                end_swipe()
+            elseif quiet > lift_silence then
+                glide_on(true)
+            end
+        end)
+    end
+
     self.watcher = hs.eventtap.new({ gesture }, function(event)
         local type = event:getType(true)
         if type ~= gesture then return end
@@ -254,17 +323,19 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
 
         if #touches ~= fingers then
             if Cache.id and Cache:any(touches) then
-                local id = Cache.id
-                Scroll:trail(Cache.touches)
-                Cache:clear()
-                -- glide when fingers lifted, not when another one touched down
-                if #touches > fingers or not Glide:start(id, callback) then
-                    callback(id, Swipe.END, 0, 0)
+                -- fingers of the swipe are leaving
+                if Glide.id then
+                    Cache:clear() -- its glide is under way already
+                elseif #touches < fingers and glide_on(false) then
+                    Cache:clear()
+                else
+                    end_swipe() -- not moving, or another finger touched down
                 end
             elseif Scroll.state == "trailing" and Scroll:landed(touches) then
                 Scroll:pass() -- new fingers are down, scrolling from here on is not from the swipe
             end
         elseif Cache:none(touches) then
+            if Cache.id and not Glide.id then end_swipe() end -- an earlier swipe was never seen to end
             local id = Cache:set(touches)
             if Glide.id then
                 Glide:cancel() -- the fingers are back before the glide ended: the swipe carries on
@@ -273,11 +344,20 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
             end
             Glide.samples = {}
             Scroll:block()
+            watch()
         elseif Cache:all(touches) then
+            local coasted = 0
+            if Glide.id then
+                -- the trackpad only went quiet: the same fingers carry on, less what the glide moved meanwhile
+                coasted = Glide.coasted
+                Glide:cancel()
+                Scroll:block()
+                watch()
+            end
             local moved, delta, id = Cache:detect(touches)
-            if moved then
-                Glide:track(delta.dx)
-                callback(id, Swipe.MOVED, delta.dx, delta.dy)
+            if moved then Glide:track(delta.dx) end
+            if moved or coasted ~= 0 then
+                callback(id, Swipe.MOVED, delta.dx - coasted, delta.dy)
             end
         end
     end)
@@ -308,7 +388,7 @@ end
 
 -- end a swipe that is gliding, for when its content is about to be moved some other way
 function Swipe:settle()
-    Glide:finish()
+    Glide:finish(true)
 end
 
 function Swipe:stop()
@@ -320,7 +400,9 @@ function Swipe:stop()
         Scroll:pass()
         Scroll.watcher = nil
     end
+    stop_pulse()
     Glide:cancel()
+    Cache:clear()
 end
 
 return Swipe
