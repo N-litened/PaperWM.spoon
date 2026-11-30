@@ -87,7 +87,11 @@ function Events.windowEventHandler(window, event, self)
         return
     end
 
-    self.logger.df("%s for [%s]: %d", event, window:title(), window:id())
+    -- the title is a round trip to the window's application, and this runs for
+    -- every move of a window: only ask for it if the message is logged (4: debug)
+    if self.logger.getLogLevel() >= 4 then
+        self.logger.df("%s for [%s]: %d", event, window:title(), window:id())
+    end
     local space, anchor_window, dragging = nil, nil, false
 
     --[[ When a new window is created, We first get a windowVisible event but
