@@ -370,6 +370,19 @@ PaperWM.scroll_window = { "alt", "cmd" }`
 PaperWM.scroll_gain = 10.0
 ```
 
+### Overscroll
+
+By default, swiping, dragging, or scrolling can slide the windows on a space any
+distance, leaving empty space past the first or last window. Set
+`PaperWM.overscroll` to stop at the ends instead:
+
+```lua
+-- "free": no limit (the default)
+-- "stop": the first window stops at the left of the screen, the last window at the right
+-- "spring": windows resist being pulled past that point and spring back when released
+PaperWM.overscroll = "spring"
+```
+
 ## Limitations
 
 MacOS does not allow a window to be moved fully off-screen. Windows that would

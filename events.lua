@@ -127,11 +127,27 @@ local function tiled_windows_by_id(self, space)
     return by_id
 end
 
+---spring back animation for windows released past the first or last window
+local spring_back = nil ---@type { timer: userdata, complete: fun() }|nil
+
+---distance to move windows that are pushed past the first or last window
+---same curve as an iOS scroll view: follows closely at first, then flattens out
+---@param over number distance pushed past the limit
+---@param stretch number distance the result approaches but never reaches
+---@return number
+local function rubber_band(over, stretch)
+    local stiffness <const> = 0.55
+    return (1 - (1 / ((over * stiffness / stretch) + 1))) * stretch
+end
+
 ---coroutine to slide all windows in a space by dx
 ---@param self PaperWM
 ---@param space Space
 ---@param screen_frame Frame
 local function slide_windows(self, space, screen_frame)
+    -- windows from the previous slide may still be springing back
+    if spring_back then spring_back.complete() end
+
     local left_margin  = screen_frame.x + self.screen_margin
     local right_margin = screen_frame.x2 - self.screen_margin
 
@@ -139,52 +155,110 @@ local function slide_windows(self, space, screen_frame)
     -- stop window watchers
     local windows      = {}
     local tiled        = tiled_windows_by_id(self, space)
+    local first_x      = math.huge  -- virtual left edge of the first window
+    local last_x2      = -math.huge -- virtual right edge of the last window
     for id, x in pairs(self.state.xPositions(space)) do
         local window = tiled[id] or Window.get(id)
         if window then
             self.state.uiWatcherStop(id)
             local frame = window:frame()
             table.insert(windows, { window = window, frame = frame, x = x })
+            first_x = math.min(first_x, x)
+            last_x2 = math.max(last_x2, x + frame.w)
         end
     end
 
+    -- how far the windows may move left (min_shift) and right (max_shift) of where they started
+    -- "stop" and "spring" keep the first window at the left of the screen and the last at the right
+    local min_shift, max_shift = -math.huge, math.huge
+    local spring = self.overscroll == "spring"
+    if #windows > 0 and (spring or self.overscroll == "stop") then
+        max_shift = math.max(0, screen_frame.x + self.windows.getGap("left") - first_x)
+        min_shift = math.min(0, screen_frame.x2 - self.windows.getGap("right") - last_x2)
+    end
+    local reach <const> = spring and screen_frame.w or 0 -- distance past the limits a slide is followed
+    local stretch <const> = screen_frame.w / 5           -- distance past the limits windows can be pulled
+
+    ---move every window by a distance from where it started
+    ---@param shift number
+    local function move(shift)
+        shift = math.floor(shift + 0.5)
+        for _, item in ipairs(windows) do
+            local x = math.max(left_margin - item.frame.w, math.min(item.x + shift, right_margin))
+            if x ~= item.frame.x then
+                item.frame.x = x
+                item.window:setTopLeft(x, item.frame.y) -- avoid the animationDuration
+            end
+        end
+    end
+
+    local shift, shown = 0, 0 -- distance asked for by the slide, and distance the windows are moved
     while true do
         local dx = coroutine.yield()
         if not dx then break end
 
         if dx ~= 0 then
-            for _, item in ipairs(windows) do
-                item.x = item.x + dx                               -- scroll left or right
-                item.frame.x = math.max(left_margin - item.frame.w, math.min(item.x, right_margin))
-                item.window:setTopLeft(item.frame.x, item.frame.y) -- avoid the animationDuration
+            shift = math.max(min_shift - reach, math.min(shift + dx, max_shift + reach))
+            if shift > max_shift then
+                shown = max_shift + rubber_band(shift - max_shift, stretch)
+            elseif shift < min_shift then
+                shown = min_shift - rubber_band(min_shift - shift, stretch)
+            else
+                shown = shift
             end
+            move(shown)
         end
     end
 
-    -- start window watchers
-    for _, item in ipairs(windows) do self.state.uiWatcherStart(item.window:id()) end
-    windows = nil -- force collection
+    ---restart window watchers and ensure a focused window is on screen
+    local function finish()
+        -- start window watchers
+        for _, item in ipairs(windows) do self.state.uiWatcherStart(item.window:id()) end
+        windows = nil -- force collection
 
-    -- ensure a focused window is on screen
-    local focused_window = Window.focusedWindow()
-    if focused_window then
-        local frame = focused_window:frame()
-        local visible_window = (function()
-            if frame.x < screen_frame.x then
-                return self.windows.getFirstVisibleWindow(space, screen_frame,
-                    self.windows.Direction.LEFT)
-            elseif frame.x2 > screen_frame.x2 then
-                return self.windows.getFirstVisibleWindow(space, screen_frame,
-                    self.windows.Direction.RIGHT)
+        -- ensure a focused window is on screen
+        local focused_window = Window.focusedWindow()
+        if focused_window then
+            local frame = focused_window:frame()
+            local visible_window = (function()
+                if frame.x < screen_frame.x then
+                    return self.windows.getFirstVisibleWindow(space, screen_frame,
+                        self.windows.Direction.LEFT)
+                elseif frame.x2 > screen_frame.x2 then
+                    return self.windows.getFirstVisibleWindow(space, screen_frame,
+                        self.windows.Direction.RIGHT)
+                end
+            end)()
+            if visible_window and visible_window ~= focused_window then
+                visible_window:focus() -- switching focus will cause space to tile
+            else
+                self:tileSpace(space)  -- retile with same focused window
             end
-        end)()
-        if visible_window and visible_window ~= focused_window then
-            visible_window:focus() -- switching focus will cause space to tile
         else
-            self:tileSpace(space)  -- retile with same focused window
+            self.logger.e("no focused window at end of swipe")
         end
+    end
+
+    local rest = math.max(min_shift, math.min(shown, max_shift))
+    if rest == shown then
+        finish()
     else
-        self.logger.e("no focused window at end of swipe")
+        -- released past the first or last window: ease back to the limit before finishing
+        local duration <const> = 0.25
+        local start <const> = Timer.secondsSinceEpoch()
+        local timer
+        local function complete()
+            timer:stop()
+            spring_back = nil
+            move(rest)
+            finish()
+        end
+        timer = Timer.doEvery(1 / 60, function()
+            local progress = (Timer.secondsSinceEpoch() - start) / duration
+            if progress >= 1 then return complete() end
+            move(shown + (rest - shown) * (1 - (1 - progress) ^ 3))
+        end)
+        spring_back = { timer = timer, complete = complete }
     end
 
     while true do
@@ -433,6 +507,12 @@ function Events.stop()
 
     -- stop listening for scroll events
     if Events.scroll_watcher then Events.scroll_watcher:stop() end
+
+    -- stop a spring back animation
+    if spring_back then
+        spring_back.timer:stop()
+        spring_back = nil
+    end
 end
 
 return Events
