@@ -422,9 +422,11 @@ function Events.mouseHandler(self)
             elseif self.lift_window and flags:containExactly(self.lift_window) then
                 -- get window from cursor location, set window to floating, tile
                 lift_window = windowUnderCursor(event)
-                if lift_window then self.floating.toggleFloating(lift_window) end
-                self.logger.df("lift window start for: %s", lift_window)
-                delete_event = true
+                if lift_window then
+                    self.floating.toggleFloating(lift_window)
+                    self.logger.df("lift window start for: %s", lift_window)
+                    delete_event = true -- with no window to lift, the click is not ours to take
+                end
             end
         elseif type == LeftMouseDragged then
             if drag_coro then
