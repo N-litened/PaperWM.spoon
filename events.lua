@@ -279,7 +279,12 @@ local function slide_windows(self, space, screen_frame)
                 end
             end)()
             if visible_window and visible_window ~= focused_window then
-                visible_window:focus() -- switching focus will cause space to tile
+                -- tile here rather than when the focus event arrives: none arrives
+                -- if the focus does not take, and the positions the next slide
+                -- starts from would then be the ones from before this slide
+                visible_window:focus()
+                self.state.prev_focused_window = visible_window
+                self:tileSpace(space, visible_window)
             else
                 self:tileSpace(space)  -- retile with same focused window
             end
