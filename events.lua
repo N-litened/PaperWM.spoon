@@ -110,6 +110,23 @@ function Events.windowEventHandler(window, event, self)
     if space then self:tileSpace(space, anchor_window) end
 end
 
+---map window id to the Window objects already tracked for a space
+---hs.window.get(id) queries every running application over accessibility,
+---which takes seconds per call when any application is slow to respond
+---@param self PaperWM
+---@param space Space
+---@return table<number, Window>
+local function tiled_windows_by_id(self, space)
+    local by_id = {}
+    for _, column in ipairs(self.state.windowList(space)) do
+        for _, window in ipairs(column) do
+            local id = window:id()
+            if id then by_id[id] = window end
+        end
+    end
+    return by_id
+end
+
 ---coroutine to slide all windows in a space by dx
 ---@param self PaperWM
 ---@param space Space
@@ -121,8 +138,9 @@ local function slide_windows(self, space, screen_frame)
     -- cache windows, frame, and virtual x positions because window lookup is expensive
     -- stop window watchers
     local windows      = {}
+    local tiled        = tiled_windows_by_id(self, space)
     for id, x in pairs(self.state.xPositions(space)) do
-        local window = Window.get(id)
+        local window = tiled[id] or Window.get(id)
         if window then
             self.state.uiWatcherStop(id)
             local frame = window:frame()
@@ -238,8 +256,9 @@ function Events.mouseHandler(self)
         if not screen then return end
         local space = Spaces.activeSpaceOnScreen(screen)
         if not space then return end
+        local tiled = tiled_windows_by_id(self, space)
         for id, _ in pairs(self.state.xPositions(space)) do
-            local window = Window.get(id)
+            local window = tiled[id] or Window.get(id)
             if window and cursor:inside(window:frame()) then return window end
         end
     end
