@@ -334,6 +334,16 @@ PaperWM.swipe_fingers = 0
 PaperWM.swipe_gain = 1.0
 ```
 
+The trackpad also reports a swipe as scrolling, which the window under the
+cursor reacts to, for example by revealing the swipe actions of a list row.
+PaperWM.spoon discards that scrolling for swipes of three or more fingers. Set
+`PaperWM.swipe_block_scroll` to `false` to let it through:
+
+```lua
+-- discard scrolling caused by a swipe, default is true
+PaperWM.swipe_block_scroll = true
+```
+
 Inspired by [ScrollDesktop.spoon](https://github.com/jocap/ScrollDesktop.spoon)
 
 ### Mouse Dragging

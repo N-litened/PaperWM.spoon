@@ -91,6 +91,11 @@ Config.swipe_fingers = 0 ---@type number
 ---increase this number to make windows move further when swiping
 Config.swipe_gain = 1 ---@type number
 
+---discard the scrolling that the trackpad reports during a swipe, so that the
+---window under the cursor does not react to it. has no effect on two finger
+---swipes, where it would stop all scrolling
+Config.swipe_block_scroll = true ---@type boolean
+
 ---set to a table of modifier keys to enable window dragging
 Config.drag_window = nil ---@type string[]? e.g. { "alt", "cmd" }`
 

@@ -475,7 +475,8 @@ function Events.start()
 
     -- recognize horizontal touchpad swipe gestures
     if Events.PaperWM.swipe_fingers > 1 then
-        Events.Swipe:start(Events.PaperWM.swipe_fingers, Events.swipeHandler(Events.PaperWM))
+        Events.Swipe:start(Events.PaperWM.swipe_fingers, Events.swipeHandler(Events.PaperWM),
+            Events.PaperWM.swipe_block_scroll)
     end
 
     -- register a mouse event watcher if the drag window or lift window hotkeys are set
