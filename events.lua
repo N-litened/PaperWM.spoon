@@ -442,6 +442,9 @@ function Events.mouseHandler(self)
             elseif lift_window then
                 -- set window to not floating, tile
                 self.logger.d("lift window stop")
+                -- the window goes where it was dropped: addWindow would otherwise
+                -- put it next to the window that had focus before the lift
+                self.state.prev_focused_window = nil
                 self.floating.toggleFloating(lift_window)
                 lift_window = nil
                 delete_event = true
