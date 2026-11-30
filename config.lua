@@ -103,7 +103,7 @@ Config.swipe_block_scroll = true ---@type boolean
 Config.swipe_inertia = 0 ---@type number
 
 ---set to a table of modifier keys to enable window dragging
-Config.drag_window = nil ---@type string[]? e.g. { "alt", "cmd" }`
+Config.drag_window = nil ---@type string[]? e.g. { "alt", "cmd" }
 
 ---set to a table of modifier keys to enable window lifting
 Config.lift_window = nil ---@type string[]? e.g. { "alt", "cmd", "shift" }

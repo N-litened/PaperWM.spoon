@@ -370,7 +370,7 @@ This is useful for moving a window to a new screen.
 
 ```lua
 -- set to a table of modifier keys to enable window dragging, default is nil
-PaperWM.drag_window = { "alt", "cmd" }`
+PaperWM.drag_window = { "alt", "cmd" }
 
 -- set to a table of modifier keys to enable window lifting, default is nil
 PaperWM.lift_window = { "alt", "cmd", "shift" }
@@ -385,7 +385,7 @@ and sensitivity.
 
 ```lua
 -- set to a table of modifier keys to enable window scrolling, default is nil
-PaperWM.scroll_window = { "alt", "cmd" }`
+PaperWM.scroll_window = { "alt", "cmd" }
 
 -- increase move windows further when scrolling, invert to change direction
 PaperWM.scroll_gain = 10.0
