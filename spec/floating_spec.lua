@@ -57,7 +57,7 @@ describe("PaperWM.floating", function()
                 mock_paperwm.window_filter.getWindows = get_windows
             end)
             hs.settings.get = function() return { 101, 102 } end
-            hs.window.get = function() error("looked a window up by id") end
+            hs.window.get = function(_) error("looked a window up by id") end
             mock_paperwm.window_filter.getWindows = function() return { mock_window(101, "Still Open") } end
 
             Floating.restoreFloating()
