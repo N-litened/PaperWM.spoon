@@ -271,8 +271,9 @@ end
 --           type is Swipe.type { BEGIN, MOVED, END}
 --           dx change in horizontal position between 0.0 and 1.0
 --           dy change in vertical position between 0.0 and 1.0
---           for MOVED it can return how far it moved its content and how far
---           that was asked of it, in any unit, so that a glide stops at an end
+--           for MOVED it returns how far it moved its content and how far
+--           that was asked of it, in any unit, so that a glide stops at an end,
+--           or nothing if it ignored the movement, which then does not glide
 -- block_scroll: discard the scrolling that the trackpad reports for a swipe
 -- inertia: seconds for the speed of a released swipe to fall to about a third
 local gesture <const> = hs.eventtap.event.types.gesture
@@ -355,9 +356,11 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
                 watch()
             end
             local moved, delta, id = Cache:detect(touches)
-            if moved then Glide:track(delta.dx) end
             if moved or coasted ~= 0 then
-                callback(id, Swipe.MOVED, delta.dx - coasted, delta.dy)
+                -- only movement that the callback acted on may carry on as a glide:
+                -- a callback that ignores vertical swipes must not glide after one
+                local used = callback(id, Swipe.MOVED, delta.dx - coasted, delta.dy)
+                if moved then Glide:track(used and delta.dx or 0) end
             end
         end
     end)
