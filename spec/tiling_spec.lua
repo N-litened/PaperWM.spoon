@@ -105,6 +105,35 @@ describe("PaperWM.tiling", function()
         end)
     end)
 
+    describe("tileSpace with several windows in the anchor column", function()
+        it("should leave the other windows a usable height", function()
+            mock_paperwm.external_bar = nil
+            -- the canvas is 652 high; the focused window asks for all of it
+            local win1 = mock_window(101, "Window 1", { x = 8, y = 40, w = 400, h = 652 })
+            local win2 = mock_window(102, "Window 2", { x = 8, y = 40, w = 400, h = 100 })
+            State.windowList(1)[1] = { win1, win2 }
+            focused_window = win1
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(150, win2:frame().h) -- stack_min_height
+            assert.are.equal(494, win1:frame().h) -- the rest, less the gap of 8
+        end)
+
+        it("should not take height from an anchor that leaves enough", function()
+            mock_paperwm.external_bar = nil
+            local win1 = mock_window(101, "Window 1", { x = 8, y = 40, w = 400, h = 300 })
+            local win2 = mock_window(102, "Window 2", { x = 8, y = 40, w = 400, h = 100 })
+            State.windowList(1)[1] = { win1, win2 }
+            focused_window = win1
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(300, win1:frame().h)
+            assert.are.equal(344, win2:frame().h)
+        end)
+    end)
+
     -- the mock screen is 1000 wide with a gap of 8: the canvas spans x = 8 to 992
     describe("tileSpace with a limit at the first and last window", function()
         before_each(function()

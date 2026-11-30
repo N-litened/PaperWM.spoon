@@ -214,7 +214,6 @@ function Tiling.tileSpace(space, anchor_window, dragging)
         return
     end
 
-    -- TODO: need a minimum window height
     if Tiling.PaperWM.state.isStacked(space, anchor_index.col) then
         -- the anchor can be a fallback pick (e.g. first visible window) during
         -- background retiles: only the focused window may change the active row
@@ -236,6 +235,10 @@ function Tiling.tileSpace(space, anchor_window, dragging)
     else
         local n = #column - 1 -- number of other windows in column
         local bottom_gap = Tiling.PaperWM.windows.getGap("bottom")
+        -- leave the other windows a usable height: stack_min_height each, or an
+        -- equal share of the column if that is less
+        local min_height = math.min(Tiling.PaperWM.stack_min_height, (canvas.h - (n * bottom_gap)) // (n + 1))
+        anchor_frame.h = math.min(anchor_frame.h, canvas.h - (n * (min_height + bottom_gap)))
         local h =
             math.max(0, canvas.h - anchor_frame.h - (n * bottom_gap)) // n
         local bounds = {
