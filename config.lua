@@ -6,7 +6,7 @@ Config.__index = Config
 ---default configuration
 Config.default_hotkeys = {
     stop_events          = { { "alt", "cmd", "shift" }, "q" },
-    refresh_windows      = { { "alt", "cmd", "shift" }, "r" },
+    refresh_windows      = { { "alt", "cmd", "shift" }, "t" },
     dump_state           = { { "alt", "cmd", "shift" }, "d" },
     toggle_floating      = { { "alt", "cmd", "shift" }, "escape" },
     focus_floating       = { { "alt", "cmd", "shift" }, "f" },

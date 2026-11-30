@@ -140,8 +140,8 @@ PaperWM:bindHotkeys({
     move_window_9 = {{"alt", "cmd", "shift"}, "9"},
 
     -- refresh/retile windows (forcedly)
-    refresh_windows          = { { "alt", "cmd", "shift" }, "r" },
-    refresh_windows_forcedly = { { "alt", "cmd", "shift" }, "t" },
+    refresh_windows          = { { "alt", "cmd", "shift" }, "t" },
+    refresh_windows_forcedly = { { "ctrl", "alt", "cmd", "shift" }, "t" },
 
 })
 PaperWM:start()
