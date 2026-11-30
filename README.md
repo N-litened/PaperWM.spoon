@@ -382,9 +382,9 @@ PaperWM.scroll_gain = 10.0
 
 ### Overscroll
 
-By default, swiping, dragging, or scrolling can slide the windows on a space any
-distance, leaving empty space past the first or last window. Set
-`PaperWM.overscroll` to stop at the ends instead:
+By default, windows can be placed and slid anywhere, leaving empty space before
+the first window or after the last window of a space. Set `PaperWM.overscroll`
+to keep the windows against the ends instead:
 
 ```lua
 -- "free": no limit (the default)
@@ -392,6 +392,12 @@ distance, leaving empty space past the first or last window. Set
 -- "spring": windows resist being pulled past that point and spring back when released
 PaperWM.overscroll = "spring"
 ```
+
+With `"stop"` or `"spring"` the limit holds however windows are moved: swiping,
+scrolling, dragging a window by its title bar, lifting and dropping it, resizing,
+closing a window, or a hotkey. A window dragged with the mouse follows the mouse
+and is pulled back when the button is released. Windows that all fit on screen
+are packed to the left.
 
 ## Limitations
 

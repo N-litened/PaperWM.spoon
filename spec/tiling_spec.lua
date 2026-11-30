@@ -105,6 +105,111 @@ describe("PaperWM.tiling", function()
         end)
     end)
 
+    -- the mock screen is 1000 wide with a gap of 8: the canvas spans x = 8 to 992
+    describe("tileSpace with a limit at the first and last window", function()
+        before_each(function()
+            mock_paperwm.external_bar = nil
+            mock_paperwm.overscroll = "spring"
+        end)
+
+        after_each(function()
+            mock_paperwm.overscroll = nil
+        end)
+
+        it("should pull the first window back to the left edge", function()
+            local win1 = mock_window(101, "Window 1", { x = 300, y = 0, w = 400, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 900, y = 0, w = 700, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win1
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(8, win1:frame().x)
+        end)
+
+        it("should pull the last window back to the right edge", function()
+            local win1 = mock_window(101, "Window 1", { x = -600, y = 0, w = 700, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 300, y = 0, w = 400, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win2
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(592, win2:frame().x)  -- right edge at 992
+            assert.are.equal(-116, win1:frame().x) -- a gap of 8 to the left of it
+        end)
+
+        it("should pack windows that all fit on screen to the left", function()
+            local win1 = mock_window(101, "Window 1", { x = 100, y = 0, w = 300, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 500, y = 0, w = 300, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win2
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(8, win1:frame().x)
+            assert.are.equal(316, win2:frame().x)
+        end)
+
+        it("should not move an anchor that leaves no empty space", function()
+            local win1 = mock_window(101, "Window 1", { x = -500, y = 0, w = 500, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 100, y = 0, w = 500, h = 100 })
+            local win3 = mock_window(103, "Window 3", { x = 700, y = 0, w = 500, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            Windows.addWindow(win3)
+            focused_window = win2
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(-408, win1:frame().x)
+            assert.are.equal(100, win2:frame().x)
+            assert.are.equal(608, win3:frame().x)
+        end)
+
+        it("should leave a window where it is while it is dragged", function()
+            local win1 = mock_window(101, "Window 1", { x = 100, y = 0, w = 300, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 500, y = 0, w = 300, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win2
+
+            Tiling.tileSpace(1, nil, true)
+
+            assert.are.equal(192, win1:frame().x)
+            assert.are.equal(500, win2:frame().x)
+        end)
+
+        it("should apply the limit for stop as well", function()
+            mock_paperwm.overscroll = "stop"
+            local win1 = mock_window(101, "Window 1", { x = 300, y = 0, w = 400, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 900, y = 0, w = 700, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win1
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(8, win1:frame().x)
+        end)
+
+        it("should not apply the limit for free", function()
+            mock_paperwm.overscroll = "free"
+            local win1 = mock_window(101, "Window 1", { x = 300, y = 0, w = 400, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 900, y = 0, w = 700, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win1
+
+            Tiling.tileSpace(1)
+
+            assert.are.equal(300, win1:frame().x)
+        end)
+    end)
+
     describe("tileColumn", function()
         it("should tile a single window to fit in the bounds", function()
             local win = mock_window(101, "Test Window", { x = 0, y = 0, w = 100, h = 100 })

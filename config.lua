@@ -108,10 +108,12 @@ Config.scroll_window = nil ---@type string[]? e.g. { "alt", "cmd" }
 ---increase to move windows further when scrolling, negate to invert direction
 Config.scroll_gain = 10 ---@type number
 
----what happens when swiping, dragging, or scrolling slides the windows past the
----first or last window: "free" keeps moving, "stop" holds the first window at
----the left of the screen and the last window at the right, "spring" resists
----being pulled past that point and springs back when released
+---what happens at the first and last window of a space. "free" allows empty
+---space before the first window and after the last. "stop" and "spring" do not:
+---however windows are moved, the first window stays at the left of the screen
+---or beyond, and the last window at the right or beyond, and windows that all
+---fit on screen are packed to the left. when swiping, dragging, or scrolling,
+---"stop" halts there, "spring" resists and springs back when released
 Config.overscroll = "free" ---@type "free"|"stop"|"spring"
 
 ---center mouse cursor on screen after switching spaces

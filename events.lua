@@ -42,6 +42,24 @@ end)())
 ---track spaces on space changed
 local space_watcher = Spaces.watcher.new(function(spaceID) Events.PaperWM.space.Tracker.trackSpaces(spaceID) end)
 
+---timer that waits for the mouse button to come up after a window is dragged
+local drag_timer = nil
+
+---tile the space of a window again once the mouse button is released
+---while the button is down the window is left where the mouse puts it
+---@param self PaperWM
+---@param window Window
+local function tile_after_drag(self, window)
+    if drag_timer then return end
+    drag_timer = Timer.doEvery(0.1, function()
+        if hs.eventtap.checkMouseButtons().left then return end
+        drag_timer:stop()
+        drag_timer = nil
+        local spaces = Spaces.windowSpaces(window)
+        if spaces and spaces[1] then self:tileSpace(spaces[1]) end
+    end)
+end
+
 ---callback for window events
 ---@param window Window
 ---@param event string name of the event
@@ -53,7 +71,7 @@ function Events.windowEventHandler(window, event, self)
     end
 
     self.logger.df("%s for [%s]: %d", event, window:title(), window:id())
-    local space, anchor_window = nil, nil
+    local space, anchor_window, dragging = nil, nil, false
 
     --[[ When a new window is created, We first get a windowVisible event but
     without a Space. Next we receive a windowFocused event for the window, but
@@ -105,9 +123,14 @@ function Events.windowEventHandler(window, event, self)
         space = self.windows.removeWindow(window, true) -- don't focus new window if fullscreened
     elseif event == "AXWindowMoved" or event == "AXWindowResized" then
         space = Spaces.windowSpaces(window)[1]
+        -- with a limit at the first and last window, a window moved or resized
+        -- with the mouse is not pulled back until the button comes up
+        dragging = (self.overscroll == "stop" or self.overscroll == "spring")
+            and hs.eventtap.checkMouseButtons().left == true
     end
 
-    if space then self:tileSpace(space, anchor_window) end
+    if space then self:tileSpace(space, anchor_window, dragging) end
+    if space and dragging then tile_after_drag(self, window) end
 end
 
 ---map window id to the Window objects already tracked for a space
@@ -513,6 +536,12 @@ function Events.stop()
     if spring_back then
         spring_back.timer:stop()
         spring_back = nil
+    end
+
+    -- stop waiting for the end of a mouse drag
+    if drag_timer then
+        drag_timer:stop()
+        drag_timer = nil
     end
 end
 

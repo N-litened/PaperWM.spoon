@@ -130,8 +130,9 @@ end
 ---optionally starting with anchor_window and moving out
 ---@param space Space
 ---@param anchor_window Window
-function PaperWM:tileSpace(space, anchor_window)
-    self.tiling.tileSpace(space, anchor_window)
+---@param dragging boolean|nil the anchor window is being dragged with the mouse
+function PaperWM:tileSpace(space, anchor_window, dragging)
+    self.tiling.tileSpace(space, anchor_window, dragging)
 end
 
 function PaperWM:bindHotkeys(mapping)

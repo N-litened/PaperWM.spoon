@@ -123,7 +123,8 @@ end
 ---optionally starting with anchor_window and moving out
 ---@param space Space
 ---@param anchor_window Window
-function Tiling.tileSpace(space, anchor_window)
+---@param dragging boolean|nil the anchor window is being dragged with the mouse
+function Tiling.tileSpace(space, anchor_window, dragging)
     if not space or Spaces.spaceType(space) ~= "user" then
         Tiling.PaperWM.logger.e("current space invalid")
         return
@@ -182,6 +183,30 @@ function Tiling.tileSpace(space, anchor_window)
         anchor_frame.x = canvas.x2 - anchor_frame.w
     end
 
+    local right_gap = Tiling.PaperWM.windows.getGap("right")
+    local left_gap = Tiling.PaperWM.windows.getGap("left")
+
+    -- leave no empty space before the first window or after the last window:
+    -- the first window may not sit right of the left edge of the canvas, nor
+    -- the last window left of the right edge. windows that all fit on screen
+    -- are packed to the left. a window dragged with the mouse is left where it
+    -- is, the space is tiled again when the mouse button comes up
+    local overscroll <const> = Tiling.PaperWM.overscroll
+    if not dragging and (overscroll == "stop" or overscroll == "spring") then
+        local columns = Tiling.PaperWM.state.windowList(space)
+        local before, after = 0, 0 -- width of the columns on each side of the anchor, with gaps
+        for col = 1, #columns do
+            if col < anchor_index.col then
+                before = before + columns[col][1]:frame().w + left_gap
+            elseif col > anchor_index.col then
+                after = after + columns[col][1]:frame().w + right_gap
+            end
+        end
+        local max_x = canvas.x + before                  -- puts the first window at the left edge
+        local min_x = canvas.x2 - after - anchor_frame.w -- puts the last window at the right edge
+        anchor_frame.x = math.max(math.min(min_x, max_x), math.min(anchor_frame.x, max_x))
+    end
+
     -- adjust anchor window column
     local column = Tiling.PaperWM.state.windowList(space, anchor_index.col)
     if not column then
@@ -222,9 +247,6 @@ function Tiling.tileSpace(space, anchor_window)
         Tiling.tileColumn(column, bounds, h, anchor_frame.w, anchor_window:id(), anchor_frame.h)
     end
     update_virtual_positions(space, column, anchor_frame.x)
-
-    local right_gap = Tiling.PaperWM.windows.getGap("right")
-    local left_gap = Tiling.PaperWM.windows.getGap("left")
 
     -- tile windows from anchor right
     local x = anchor_frame.x2 + right_gap
