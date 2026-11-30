@@ -48,6 +48,26 @@ describe("PaperWM.floating", function()
         end)
     end)
 
+    describe("restoreFloating", function()
+        it("should restore the persisted windows that still exist, without looking each one up", function()
+            local settings_get, window_get = hs.settings.get, hs.window.get
+            local get_windows = mock_paperwm.window_filter.getWindows
+            finally(function()
+                hs.settings.get, hs.window.get = settings_get, window_get
+                mock_paperwm.window_filter.getWindows = get_windows
+            end)
+            hs.settings.get = function() return { 101, 102 } end
+            hs.window.get = function() error("looked a window up by id") end
+            mock_paperwm.window_filter.getWindows = function() return { mock_window(101, "Still Open") } end
+
+            Floating.restoreFloating()
+
+            local state = State.get()
+            assert.is_true(state.is_floating[101])
+            assert.is_nil(state.is_floating[102]) -- closed since it was persisted
+        end)
+    end)
+
     describe("tileSpace with floating window", function()
         it("should ignore a focused floating window", function()
             local win = mock_window(101, "Test Window")

@@ -32,10 +32,15 @@ end
 ---restore floating windows from persistent settings, filtering for valid windows
 function Floating.restoreFloating()
     local persisted = hs.settings.get(IsFloatingKey) or {}
-    for _, id in ipairs(persisted) do
-        local window = Window.get(id)
-        if window and Floating.PaperWM.window_filter:isWindowAllowed(window) then
-            Floating.PaperWM.state.is_floating[id] = true
+    if #persisted > 0 then
+        -- go over the windows the filter allows once, rather than look each id
+        -- up: hs.window.get() asks every running application for its windows
+        local allowed = {}
+        for _, window in ipairs(Floating.PaperWM.window_filter:getWindows()) do
+            allowed[window:id()] = true
+        end
+        for _, id in ipairs(persisted) do
+            if allowed[id] then Floating.PaperWM.state.is_floating[id] = true end
         end
     end
     Floating.persistFloatingList()
