@@ -301,6 +301,15 @@ function Windows.removeWindow(remove_window, skip_new_window_focus)
     return remove_index.space, focused_window -- return space for removed window and maybe newly focused window
 end
 
+---timer that focuses a window again if MacOS steals focus away from it
+local refocus_timer = nil
+
+---the user has focused another window: do not pull focus back to the last one
+local function cancel_refocus()
+    if refocus_timer then refocus_timer:stop() end
+    refocus_timer = nil
+end
+
 ---move focus to a new window next to the currently focused window
 ---@param direction Direction use either Direction UP, DOWN, LEFT, or RIGHT
 ---@param focused_index Index index of focused window within the windowList
@@ -395,10 +404,12 @@ function Windows.focusWindow(direction, focused_index, no_wrap)
     end
 
     -- focus new window, windowFocused event will be emitted immediately
+    cancel_refocus()
     new_focused_window:focus()
 
     -- try to prevent MacOS from stealing focus away to another window
-    Timer.doAfter(Window.animationDuration, function()
+    refocus_timer = Timer.doAfter(Window.animationDuration, function()
+        refocus_timer = nil
         if Window.focusedWindow() ~= new_focused_window then
             Windows.PaperWM.logger.df("refocusing window %s", new_focused_window)
             new_focused_window:focus()
@@ -421,6 +432,7 @@ function Windows.focusWindowAt(n)
         local column = columns[col]
         for row = 1, #column do
             if i == n then
+                cancel_refocus()
                 column[row]:focus()
                 return
             end
@@ -433,7 +445,10 @@ end
 function Windows.focusWindowFirst()
     local space = Spaces.focusedSpace()
     local window = Windows.PaperWM.state.windowList(space, 1, 1)
-    if window then window:focus() end
+    if window then
+        cancel_refocus()
+        window:focus()
+    end
 end
 
 ---focus the last window in the current space
@@ -445,6 +460,7 @@ function Windows.focusWindowLast()
     local rows = columns[#columns]
     if #rows == 0 then return end
 
+    cancel_refocus()
     rows[#rows]:focus()
 end
 
