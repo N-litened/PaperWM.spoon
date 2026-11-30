@@ -193,6 +193,9 @@ local function slide_windows(self, space, screen_frame)
     local left_margin  = screen_frame.x + self.screen_margin
     local right_margin = screen_frame.x2 - self.screen_margin
 
+    -- a slide that was never seen to finish must not keep watchers stopped
+    self.state.uiWatcherStartAll("slide")
+
     -- cache windows, frame, and virtual x positions because window lookup is expensive
     -- stop window watchers
     local windows      = {}
@@ -202,7 +205,7 @@ local function slide_windows(self, space, screen_frame)
     for id, x in pairs(self.state.xPositions(space)) do
         local window = tiled[id] or Window.get(id)
         if window then
-            self.state.uiWatcherStop(id)
+            self.state.uiWatcherStop(id, "slide")
             local frame = window:frame()
             table.insert(windows, { window = window, frame = frame, x = x })
             first_x = math.min(first_x, x)
@@ -259,7 +262,7 @@ local function slide_windows(self, space, screen_frame)
     ---restart window watchers and ensure a focused window is on screen
     local function finish()
         -- start window watchers
-        for _, item in ipairs(windows) do self.state.uiWatcherStart(item.window:id()) end
+        for _, item in ipairs(windows) do self.state.uiWatcherStart(item.window:id(), "slide") end
         windows = nil -- force collection
 
         -- ensure a focused window is on screen

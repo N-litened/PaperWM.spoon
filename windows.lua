@@ -976,6 +976,8 @@ function Windows.moveWindow(window, frame)
         return
     end
 
+    -- an earlier move of this window would restart the watcher too soon
+    if watcher_timers[id] then watcher_timers[id]:stop() end
     Windows.PaperWM.state.uiWatcherStop(id)
     window:setFrame(frame)
     watcher_timers[id] = Timer.doAfter(Window.animationDuration + padding, function()

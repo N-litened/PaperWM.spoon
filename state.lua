@@ -7,6 +7,7 @@ State.__index = State
 local window_list = {} -- 3D array of tiles in order of [space][x][y]
 local index_table = {} -- dictionary of {space, x, y} with window id for keys
 local ui_watchers = {} -- dictionary of uielement watchers with window id for keys
+local ui_holds = {}    -- who wants a watcher stopped: a set of names with window id for keys
 local x_positions = {} -- dictionary of horizontal positions with [space][id] for keys
 ---public state
 State.is_floating = {} -- dictionary of boolean with window id for keys
@@ -25,6 +26,7 @@ function State.clear()
     window_list = {}
     index_table = {}
     ui_watchers = {}
+    ui_holds = {}
     x_positions = {}
     State.is_floating = {}
     State.prev_focused_window = nil
@@ -109,6 +111,7 @@ end
 ---@param window Window
 function State.uiWatcherCreate(window)
     local id = window:id()
+    ui_holds[id] = nil
     ui_watchers[id] = window:newWatcher(
         function(window, event, _, self)
             State.PaperWM.events.windowEventHandler(window, event, self)
@@ -119,22 +122,45 @@ end
 ---delete a UI watcher
 ---@param id number Window ID
 function State.uiWatcherDelete(id)
-    State.uiWatcherStop(id)
-    ui_watchers[id] = nil
+    local watcher = ui_watchers[id]
+    if watcher then watcher:stop() end
+    ui_watchers[id], ui_holds[id] = nil, nil
 end
 
----start a UI watcher
+---start a UI watcher again, unless someone else still wants it stopped
+---a window being animated and a slide of all windows can both have the same
+---watcher stopped, and it must stay stopped until both are done
 ---@param id number Window ID
-function State.uiWatcherStart(id)
+---@param owner string|nil who had it stopped: "move" by default, or "slide"
+function State.uiWatcherStart(id, owner)
+    local holds = ui_holds[id]
+    if holds then
+        holds[owner or "move"] = nil
+        if next(holds) then return end
+        ui_holds[id] = nil
+    end
     local watcher = ui_watchers[id]
     if watcher then watcher:start({ Watcher.windowMoved, Watcher.windowResized }) end
 end
 
----stop a UI watcher
+---stop a UI watcher until the same owner starts it again
 ---@param id number Window ID
-function State.uiWatcherStop(id)
+---@param owner string|nil who wants it stopped: "move" by default, for a window
+---being animated, or "slide" for a slide of all windows
+function State.uiWatcherStop(id, owner)
+    local holds = ui_holds[id] or {}
+    holds[owner or "move"] = true
+    ui_holds[id] = holds
     local watcher = ui_watchers[id]
     if watcher then watcher:stop() end
+end
+
+---start every UI watcher that an owner has stopped
+---@param owner string
+function State.uiWatcherStartAll(owner)
+    for id, holds in pairs(ui_holds) do
+        if holds[owner] then State.uiWatcherStart(id, owner) end
+    end
 end
 
 ---stop all UI watchers
