@@ -230,6 +230,19 @@ describe("PaperWM.windows", function()
             assert.are.equal(win1, state.window_list[1][2][1])
         end)
 
+        it("should keep the right edge of two columns of different widths when swapping right", function()
+            local win1 = mock_window(101, "Window 1", { x = 0, y = 0, w = 100, h = 100 })
+            local win2 = mock_window(102, "Window 2", { x = 200, y = 0, w = 300, h = 100 })
+            Windows.addWindow(win1)
+            Windows.addWindow(win2)
+            focused_window = win1
+
+            Windows.swapWindows(Windows.Direction.RIGHT)
+
+            assert.are.equal(400, win1:frame().x) -- its right edge where window 2's was, at 500
+            assert.are.equal(92, win2:frame().x)  -- to the left of it, with a gap of 8
+        end)
+
         it("should swap two windows vertically", function()
             local win1 = mock_window(101, "Window 1", { x = 0, y = 0, w = 100, h = 100, y2 = 100 })
             local win2 = mock_window(102, "Window 2", { x = 0, y = 108, w = 100, h = 100, y2 = 208 })

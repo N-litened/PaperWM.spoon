@@ -501,10 +501,16 @@ function Windows.swapWindows(direction)
             return
         end
 
-        -- move focused window to target column location
+        -- move focused window to where it ends up, so that the two columns keep
+        -- the span they had: the left of the target column when swapping left,
+        -- the right of it when swapping right
         local focused_frame = focused_window:frame()
         local target_frame = columns[target_column][1]:frame()
-        focused_frame.x = target_frame.x
+        if direction == Direction.RIGHT then
+            focused_frame.x = target_frame.x2 - focused_frame.w
+        else
+            focused_frame.x = target_frame.x
+        end
         Windows.moveWindow(focused_window, focused_frame)
 
         -- remove then insert column of windows to swap
