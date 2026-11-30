@@ -597,11 +597,11 @@ end
 ---restore the original window size if called again, don't change the height
 function Windows.toggleWindowFullWidth()
     local width_cache = {}
-    return function(self)
+    return function()
         -- get current focused window
         local focused_window = Window.focusedWindow()
         if not focused_window then
-            self.logger.d("focused window not found")
+            Windows.PaperWM.logger.d("focused window not found")
             return
         end
 
