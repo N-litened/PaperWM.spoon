@@ -200,9 +200,10 @@ function Space.moveWindowToScreen(direction)
 
     -- if window is on a managed screen and is not floating, then toggling it to floating
     -- this will retile the current space before moving the window
-    if Fnutils.contains(allowed_screens, old_screen) and not Space.PaperWM.floating.isFloating(focused_window) then
-        Space.PaperWM.floating.toggleFloating(focused_window)
-    end
+    -- a window that was floating already, or is not managed, is left as it is
+    local floated = Fnutils.contains(allowed_screens, old_screen)
+        and not Space.PaperWM.floating.isFloating(focused_window)
+    if floated then Space.PaperWM.floating.toggleFloating(focused_window) end
 
     -- Check if screens are adjacent in the specified direction
     if direction == Space.PaperWM.windows.Direction.LEFT then
@@ -221,7 +222,7 @@ function Space.moveWindowToScreen(direction)
         until focused_window:screen() ~= old_screen
 
         -- now we can toggle it not floating, add the window, and tile new space
-        Space.PaperWM.floating.toggleFloating(focused_window)
+        if floated then Space.PaperWM.floating.toggleFloating(focused_window) end
         return true -- done
     end)
 
@@ -232,7 +233,7 @@ function Space.moveWindowToScreen(direction)
                 -- move was not successful, toggle floating
                 hs.notify.show("PaperWM", "Unable to move to adjacent screen!",
                     "Make sure the screen exists.")
-                Space.PaperWM.floating.toggleFloating(focused_window)
+                if floated then Space.PaperWM.floating.toggleFloating(focused_window) end
             end
             timer:stop()
         end
