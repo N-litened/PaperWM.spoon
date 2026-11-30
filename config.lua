@@ -96,6 +96,12 @@ Config.swipe_gain = 1 ---@type number
 ---swipes, where it would stop all scrolling
 Config.swipe_block_scroll = true ---@type boolean
 
+---keep windows gliding after the fingers lift from a swipe, slowing down the
+---way scrolling does. the speed falls to about a third every swipe_inertia
+---seconds: 0 stops the windows as soon as the fingers lift, 0.25 matches the
+---momentum of scrolling in macOS, larger values glide further
+Config.swipe_inertia = 0 ---@type number
+
 ---set to a table of modifier keys to enable window dragging
 Config.drag_window = nil ---@type string[]? e.g. { "alt", "cmd" }`
 

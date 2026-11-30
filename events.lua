@@ -164,11 +164,13 @@ local function rubber_band(over, stretch)
 end
 
 ---coroutine to slide all windows in a space by dx
+---resuming it with a distance yields how far the windows moved in response
 ---@param self PaperWM
 ---@param space Space
 ---@param screen_frame Frame
 local function slide_windows(self, space, screen_frame)
-    -- windows from the previous slide may still be springing back
+    -- windows from the previous slide may still be gliding or springing back
+    Events.Swipe:settle()
     if spring_back then spring_back.complete() end
 
     local left_margin  = screen_frame.x + self.screen_margin
@@ -216,11 +218,14 @@ local function slide_windows(self, space, screen_frame)
     end
 
     local shift, shown = 0, 0 -- distance asked for by the slide, and distance the windows are moved
+    local moved = 0           -- change in the distance the windows are moved for the last dx
     while true do
-        local dx = coroutine.yield()
+        local dx = coroutine.yield(moved)
         if not dx then break end
 
+        moved = 0
         if dx ~= 0 then
+            local before = shown
             shift = math.max(min_shift - reach, math.min(shift + dx, max_shift + reach))
             if shift > max_shift then
                 shown = max_shift + rubber_band(shift - max_shift, stretch)
@@ -229,6 +234,7 @@ local function slide_windows(self, space, screen_frame)
             else
                 shown = shift
             end
+            moved = shown - before
             move(shown)
         end
     end
@@ -300,6 +306,8 @@ function Events.swipeHandler(self)
     ---@param type number one of Swipe.BEGIN, Swipe.MOVED, Swipe.END
     ---@param dx number change in horizontal position since last callback: between 0 and 1
     ---@param dy number change in vertical position since last callback: between 0 and 1
+    ---@return number|nil moved distance the windows moved, for Swipe.MOVED
+    ---@return number|nil wanted distance the windows were asked to move, for Swipe.MOVED
     return function(id, type, dx, dy)
         if type == Events.Swipe.BEGIN then
             self.logger.df("new swipe: %d", id)
@@ -333,8 +341,8 @@ function Events.swipeHandler(self)
             swipe_coro = nil
         elseif swipe_coro and screen_frame and type == Events.Swipe.MOVED then
             if math.abs(dy) >= math.abs(dx) then return end -- horizontal swipes only
-            dx = math.floor(self.swipe_gain * dx * screen_frame.w)
-            swipe_coro(dx)
+            dx = self.swipe_gain * dx * screen_frame.w
+            return swipe_coro(dx), dx
         end
     end
 end
@@ -499,7 +507,7 @@ function Events.start()
     -- recognize horizontal touchpad swipe gestures
     if Events.PaperWM.swipe_fingers > 1 then
         Events.Swipe:start(Events.PaperWM.swipe_fingers, Events.swipeHandler(Events.PaperWM),
-            Events.PaperWM.swipe_block_scroll)
+            Events.PaperWM.swipe_block_scroll, Events.PaperWM.swipe_inertia)
     end
 
     -- register a mouse event watcher if the drag window or lift window hotkeys are set

@@ -344,6 +344,17 @@ PaperWM.spoon discards that scrolling for swipes of three or more fingers. Set
 PaperWM.swipe_block_scroll = true
 ```
 
+Set `PaperWM.swipe_inertia` to keep windows gliding after the fingers lift from a
+swipe, slowing down the way scrolling does. Touching the trackpad stops the
+glide, and swiping again carries on from there:
+
+```lua
+-- seconds for the speed of a released swipe to fall to about a third
+-- 0 stops the windows as soon as the fingers lift (the default)
+-- 0.25 matches the momentum of scrolling in macOS, larger values glide further
+PaperWM.swipe_inertia = 0.25
+```
+
 Inspired by [ScrollDesktop.spoon](https://github.com/jocap/ScrollDesktop.spoon)
 
 ### Mouse Dragging
