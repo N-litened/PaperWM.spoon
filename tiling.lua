@@ -4,7 +4,7 @@ local Spaces <const> = hs.spaces
 local Fnutils <const> = hs.fnutils
 
 local Tiling = {}
-Tiling._index = Tiling
+Tiling.__index = Tiling
 
 
 ---initialize module with reference to PaperWM
