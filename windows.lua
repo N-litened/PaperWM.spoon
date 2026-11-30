@@ -730,13 +730,13 @@ function Windows.increaseWindowSize(direction, scale)
 
     if direction == Direction.WIDTH then
         local diff = canvas.w * 0.1 * scale
-        local new_size = math.max(diff, math.min(canvas.w, focused_frame.w + diff))
+        local new_size = math.max(math.abs(diff), math.min(canvas.w, focused_frame.w + diff))
 
         focused_frame.w = new_size
         focused_frame.x = focused_frame.x + ((focused_frame.w - new_size) // 2)
     elseif direction == Direction.HEIGHT then
         local diff = canvas.h * 0.1 * scale
-        local new_size = math.max(diff, math.min(canvas.h, focused_frame.h + diff))
+        local new_size = math.max(math.abs(diff), math.min(canvas.h, focused_frame.h + diff))
 
         focused_frame.h = new_size
         focused_frame.y = focused_frame.y -
