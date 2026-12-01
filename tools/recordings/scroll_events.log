@@ -1,0 +1,4596 @@
+   0.021 touches -1 -> 1
+   1.016 touches 1 -> 0
+   1.363 touches 0 -> 2
+   1.371 touches 2 -> 4
+   1.490 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+   1.490 touches 4 -> 0
+   1.506 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+   1.506 touches 0 -> 4
+   1.506 touches 4 -> 0
+   1.522 scroll  phase=2 momentum=0 dx=-6 dy=-1 (touches=0)
+   1.522 touches 0 -> 4
+   1.522 touches 4 -> 0
+   1.538 scroll  phase=2 momentum=0 dx=-6 dy=-1 (touches=0)
+   1.539 touches 0 -> 4
+   1.539 touches 4 -> 0
+   1.555 scroll  phase=2 momentum=0 dx=-5 dy=0 (touches=0)
+   1.555 touches 0 -> 4
+   1.555 touches 4 -> 0
+   1.572 scroll  phase=2 momentum=0 dx=-5 dy=-1 (touches=0)
+   1.572 touches 0 -> 4
+   1.572 touches 4 -> 0
+   1.589 touches 0 -> 4
+   1.589 touches 4 -> 0
+   1.589 scroll  phase=2 momentum=0 dx=-4 dy=0 (touches=0)
+   1.605 touches 0 -> 4
+   1.605 touches 4 -> 0
+   1.605 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+   1.622 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+   1.622 touches 0 -> 4
+   1.622 touches 4 -> 0
+   1.638 scroll  phase=2 momentum=0 dx=-1 dy=-1 (touches=0)
+   1.639 touches 0 -> 4
+   1.639 touches 4 -> 0
+   1.642 touches 0 -> 3
+   1.681 scroll  phase=2 momentum=0 dx=-1 dy=-1 (touches=3)
+   1.681 touches 3 -> 4
+   1.681 touches 4 -> 0
+   1.682 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+   1.969 touches 0 -> 3
+   1.978 touches 3 -> 4
+   2.147 touches 4 -> 3
+   2.148 touches 3 -> 0
+   2.148 scroll  phase=1 momentum=0 dx=4 dy=1 (touches=0)
+   2.148 scroll  phase=2 momentum=0 dx=1 dy=1 (touches=0)
+   2.155 scroll  phase=2 momentum=0 dx=16 dy=1 (touches=0)
+   2.155 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+   2.155 touches 0 -> 2
+   2.155 touches 2 -> 0
+   2.155 scroll  phase=1 momentum=0 dx=5 dy=-1 (touches=0)
+   2.163 scroll  phase=0 momentum=1 dx=16 dy=0 (touches=0)
+   2.172 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+   2.172 touches 0 -> 1
+   2.172 touches 1 -> 0
+   2.172 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+   2.179 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+   2.196 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+   2.213 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+   2.230 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+   2.246 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+   2.263 scroll  phase=0 momentum=2 dx=18 dy=0 (touches=0)
+   2.280 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+   2.296 scroll  phase=0 momentum=2 dx=18 dy=0 (touches=0)
+   2.313 scroll  phase=0 momentum=2 dx=16 dy=0 (touches=0)
+   2.330 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+   2.345 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+   2.363 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+   2.380 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+   2.396 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+   2.416 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+   2.429 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+   2.446 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+   2.462 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+   2.479 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+   2.497 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+   2.512 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+   2.529 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   2.546 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   2.563 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   2.580 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   2.596 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   2.613 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   2.630 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   2.646 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   2.662 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   2.680 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   2.696 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   2.712 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   2.729 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   2.747 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   2.763 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   2.786 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   2.801 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   2.813 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   2.830 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   2.850 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+   2.850 touches 0 -> 1
+   3.462 touches 1 -> 0
+   3.726 touches 0 -> 1
+   3.957 touches 1 -> 0
+   4.524 touches 0 -> 1
+   5.003 touches 1 -> 0
+   5.314 touches 0 -> 1
+   5.330 touches 1 -> 3
+   5.346 touches 3 -> 4
+   5.594 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+   5.595 touches 4 -> 0
+   5.610 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+   5.610 touches 0 -> 4
+   5.610 touches 4 -> 0
+   5.623 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+   5.623 touches 0 -> 4
+   5.623 touches 4 -> 0
+   5.660 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+   5.660 touches 0 -> 4
+   5.660 touches 4 -> 0
+   5.661 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+   5.661 touches 0 -> 4
+   5.661 touches 4 -> 0
+   5.677 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+   5.677 touches 0 -> 4
+   5.678 touches 4 -> 0
+   5.694 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+   5.694 touches 0 -> 4
+   5.694 touches 4 -> 0
+   5.717 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+   5.717 touches 0 -> 4
+   5.717 touches 4 -> 0
+   5.732 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+   5.732 touches 0 -> 4
+   5.732 touches 4 -> 0
+   5.744 touches 0 -> 4
+   5.744 touches 4 -> 0
+   5.744 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+   5.757 touches 0 -> 4
+   5.757 touches 4 -> 0
+   5.757 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+   5.777 touches 0 -> 4
+   5.777 touches 4 -> 0
+   5.777 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+   5.789 touches 0 -> 4
+   5.789 touches 4 -> 0
+   5.789 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+   5.806 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+   5.806 touches 0 -> 4
+   5.806 touches 4 -> 0
+   5.817 touches 0 -> 4
+   5.822 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+   5.823 touches 4 -> 0
+   5.833 touches 0 -> 4
+   5.839 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+   5.839 touches 4 -> 0
+   5.841 touches 0 -> 4
+   5.855 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+   5.855 touches 4 -> 0
+   5.857 touches 0 -> 4
+   5.955 touches 4 -> 3
+   6.014 touches 3 -> 2
+   6.014 touches 2 -> 1
+   6.014 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=1)
+   6.014 touches 1 -> 0
+   6.240 touches 0 -> 1
+   6.447 touches 1 -> 0
+   6.799 touches 0 -> 1
+   6.839 touches 1 -> 2
+   6.847 touches 2 -> 3
+   6.855 touches 3 -> 4
+   7.091 scroll  phase=1 momentum=0 dx=2 dy=0 (touches=4)
+   7.092 touches 4 -> 0
+   7.105 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+   7.105 touches 0 -> 4
+   7.105 touches 4 -> 0
+   7.122 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+   7.122 touches 0 -> 4
+   7.122 touches 4 -> 0
+   7.122 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+   7.138 scroll  phase=1 momentum=0 dx=2 dy=-1 (touches=0)
+   7.138 touches 0 -> 2
+   7.139 touches 2 -> 0
+   7.139 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+   7.139 scroll  phase=0 momentum=1 dx=4 dy=0 (touches=0)
+   7.154 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.169 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.186 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.202 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.219 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.236 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.252 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+   7.269 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   7.286 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   7.302 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+   7.319 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   7.336 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   7.353 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+   7.369 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   7.385 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   7.403 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   7.419 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   7.436 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+   7.453 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.469 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.486 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.509 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.518 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.553 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.569 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.586 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+   7.603 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+   7.765 touches 0 -> 1
+   7.972 touches 1 -> 0
+   7.996 touches 0 -> 1
+   8.066 other gesture subtype=34
+   8.072 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.126 other gesture subtype=34
+   8.132 other gesture subtype=34
+   8.141 other gesture subtype=34
+   8.155 other gesture subtype=34
+   8.235 touches 1 -> 0
+   9.465 touches 0 -> 1
+  10.159 touches 1 -> 0
+  14.949 touches 0 -> 3
+  14.956 touches 3 -> 4
+  15.078 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  15.078 touches 4 -> 0
+  15.095 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  15.095 touches 0 -> 4
+  15.096 touches 4 -> 0
+  15.106 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  15.106 touches 0 -> 4
+  15.106 touches 4 -> 0
+  15.122 scroll  phase=2 momentum=0 dx=-1 dy=-1 (touches=0)
+  15.122 touches 0 -> 4
+  15.122 touches 4 -> 0
+  15.139 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+  15.139 touches 0 -> 4
+  15.139 touches 4 -> 0
+  15.155 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  15.155 touches 0 -> 4
+  15.157 touches 4 -> 0
+  15.172 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  15.172 touches 0 -> 4
+  15.172 touches 4 -> 0
+  15.189 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  15.189 touches 0 -> 4
+  15.189 touches 4 -> 0
+  15.205 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  15.205 touches 0 -> 4
+  15.206 touches 4 -> 0
+  15.222 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  15.222 touches 0 -> 4
+  15.222 touches 4 -> 0
+  15.238 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  15.238 touches 0 -> 4
+  15.239 touches 4 -> 0
+  15.255 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.255 touches 0 -> 4
+  15.255 touches 4 -> 0
+  15.272 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.272 touches 0 -> 4
+  15.272 touches 4 -> 0
+  15.292 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.292 touches 0 -> 4
+  15.292 touches 4 -> 0
+  15.306 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  15.306 touches 0 -> 4
+  15.306 touches 4 -> 0
+  15.323 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  15.323 touches 0 -> 4
+  15.324 touches 4 -> 0
+  15.341 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.341 touches 0 -> 4
+  15.341 touches 4 -> 0
+  15.356 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.356 touches 0 -> 4
+  15.357 touches 4 -> 0
+  15.373 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  15.374 touches 0 -> 4
+  15.374 touches 4 -> 0
+  15.390 touches 0 -> 4
+  15.390 touches 4 -> 0
+  15.391 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.406 touches 0 -> 4
+  15.406 touches 4 -> 0
+  15.406 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.422 touches 0 -> 4
+  15.422 touches 4 -> 0
+  15.422 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.442 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.442 touches 0 -> 4
+  15.442 touches 4 -> 0
+  15.456 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.456 touches 0 -> 4
+  15.456 touches 4 -> 0
+  15.473 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.473 touches 0 -> 4
+  15.473 touches 4 -> 0
+  15.489 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  15.489 touches 0 -> 4
+  15.489 touches 4 -> 0
+  15.506 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  15.507 touches 0 -> 4
+  15.507 touches 4 -> 0
+  15.522 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  15.522 touches 0 -> 4
+  15.523 touches 4 -> 0
+  15.539 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  15.539 touches 0 -> 4
+  15.539 touches 4 -> 0
+  15.539 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  15.550 scroll  phase=0 momentum=1 dx=-4 dy=0 (touches=0)
+  15.556 scroll  phase=1 momentum=0 dx=-2 dy=0 (touches=0)
+  15.556 touches 0 -> 1
+  15.557 touches 1 -> 0
+  15.557 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  15.629 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  15.629 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  15.630 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  15.630 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  15.632 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.648 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.664 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.681 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.699 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.715 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  15.732 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  15.749 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  15.765 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  15.782 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  15.799 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  15.815 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  15.832 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  15.849 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  15.865 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  15.866 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  15.866 touches 0 -> 1
+  15.882 touches 1 -> 3
+  15.891 touches 3 -> 4
+  16.058 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  16.058 touches 4 -> 0
+  16.077 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  16.077 touches 0 -> 4
+  16.077 touches 4 -> 0
+  16.099 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  16.099 touches 0 -> 4
+  16.099 touches 4 -> 0
+  16.107 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  16.107 touches 0 -> 4
+  16.107 touches 4 -> 0
+  16.124 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  16.124 touches 0 -> 4
+  16.124 touches 4 -> 0
+  16.138 touches 0 -> 4
+  16.139 touches 4 -> 0
+  16.139 scroll  phase=2 momentum=0 dx=-4 dy=0 (touches=0)
+  16.139 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  16.155 scroll  phase=1 momentum=0 dx=-1 dy=1 (touches=0)
+  16.156 touches 0 -> 2
+  16.156 touches 2 -> 0
+  16.156 scroll  phase=0 momentum=1 dx=-4 dy=0 (touches=0)
+  16.172 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  16.172 touches 0 -> 2
+  16.173 touches 2 -> 0
+  16.173 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  16.173 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.190 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  16.205 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.222 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  16.239 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.256 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.273 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.289 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.307 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.328 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  16.339 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  16.357 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  16.374 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  16.390 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  16.406 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.465 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.465 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.465 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.473 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.489 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.521 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.538 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.572 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  16.572 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  16.577 touches 0 -> 1
+  16.592 touches 1 -> 3
+  16.601 touches 3 -> 4
+  16.849 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  16.849 touches 4 -> 0
+  16.849 touches 0 -> 4
+  16.869 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  16.869 touches 4 -> 0
+  16.895 touches 0 -> 4
+  16.913 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  16.914 touches 4 -> 0
+  16.914 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  16.914 touches 0 -> 4
+  16.914 touches 4 -> 0
+  16.914 touches 0 -> 4
+  16.915 touches 4 -> 0
+  16.915 scroll  phase=2 momentum=0 dx=8 dy=1 (touches=0)
+  16.933 touches 0 -> 4
+  16.933 touches 4 -> 0
+  16.933 scroll  phase=2 momentum=0 dx=7 dy=1 (touches=0)
+  16.945 touches 0 -> 4
+  16.945 touches 4 -> 0
+  16.946 scroll  phase=2 momentum=0 dx=6 dy=1 (touches=0)
+  16.956 touches 0 -> 4
+  16.956 touches 4 -> 0
+  16.956 scroll  phase=2 momentum=0 dx=6 dy=0 (touches=0)
+  16.973 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  16.973 touches 0 -> 4
+  16.973 touches 4 -> 0
+  16.973 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  16.990 scroll  phase=0 momentum=1 dx=5 dy=0 (touches=0)
+  16.990 scroll  phase=1 momentum=0 dx=2 dy=-1 (touches=0)
+  16.990 touches 0 -> 2
+  16.990 touches 2 -> 0
+  17.067 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  17.067 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.067 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.067 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.067 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.072 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.088 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  17.104 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  17.123 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  17.138 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  17.155 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  17.173 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  17.189 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  17.207 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  17.223 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  17.240 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  17.258 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  17.274 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  17.292 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  17.309 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  17.326 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  17.343 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  17.358 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  17.375 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  17.383 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  17.383 touches 0 -> 1
+  17.391 touches 1 -> 2
+  17.399 touches 2 -> 4
+  17.595 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  17.595 touches 4 -> 0
+  17.612 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  17.612 touches 0 -> 4
+  17.612 touches 4 -> 0
+  17.623 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  17.623 touches 0 -> 4
+  17.624 touches 4 -> 0
+  17.630 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  17.630 touches 0 -> 4
+  17.631 touches 4 -> 0
+  17.640 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  17.640 touches 0 -> 4
+  17.640 touches 4 -> 0
+  17.655 touches 0 -> 4
+  17.656 touches 4 -> 0
+  17.656 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  17.672 touches 0 -> 4
+  17.672 touches 4 -> 0
+  17.672 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  17.689 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  17.689 touches 0 -> 4
+  17.689 touches 4 -> 0
+  17.705 touches 0 -> 4
+  17.705 touches 4 -> 0
+  17.705 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  17.722 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  17.722 touches 0 -> 4
+  17.722 touches 4 -> 0
+  17.741 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  17.741 touches 0 -> 4
+  17.741 touches 4 -> 0
+  17.756 scroll  phase=2 momentum=0 dx=1 dy=1 (touches=0)
+  17.756 touches 0 -> 4
+  17.757 touches 4 -> 0
+  17.772 scroll  phase=2 momentum=0 dx=1 dy=1 (touches=0)
+  17.772 touches 0 -> 4
+  17.773 touches 4 -> 0
+  17.782 touches 0 -> 4
+  17.789 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  17.789 touches 4 -> 0
+  17.790 touches 0 -> 4
+  17.808 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  17.809 touches 4 -> 0
+  17.809 touches 0 -> 4
+  17.873 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  17.874 touches 4 -> 0
+  17.878 touches 0 -> 4
+  17.891 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  17.891 touches 4 -> 0
+  17.909 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  17.909 touches 0 -> 4
+  17.909 touches 4 -> 0
+  17.925 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  17.925 touches 0 -> 4
+  17.926 touches 4 -> 0
+  17.943 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  17.943 touches 0 -> 4
+  17.943 touches 4 -> 0
+  17.960 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  17.960 touches 0 -> 4
+  17.960 touches 4 -> 0
+  17.980 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  17.981 touches 0 -> 4
+  17.981 touches 4 -> 0
+  17.995 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  17.995 touches 0 -> 4
+  17.995 touches 4 -> 0
+  18.007 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  18.007 touches 0 -> 4
+  18.007 touches 4 -> 0
+  18.023 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.023 touches 0 -> 4
+  18.023 touches 4 -> 0
+  18.039 touches 0 -> 4
+  18.040 touches 4 -> 0
+  18.040 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.057 touches 0 -> 4
+  18.058 touches 4 -> 0
+  18.058 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.075 touches 0 -> 4
+  18.076 touches 4 -> 0
+  18.076 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.089 touches 0 -> 4
+  18.089 touches 4 -> 0
+  18.089 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  18.105 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  18.105 touches 0 -> 4
+  18.106 touches 4 -> 0
+  18.122 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.122 touches 0 -> 4
+  18.122 touches 4 -> 0
+  18.139 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  18.139 touches 0 -> 4
+  18.139 touches 4 -> 0
+  18.157 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.157 touches 0 -> 4
+  18.157 touches 4 -> 0
+  18.172 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  18.172 touches 0 -> 4
+  18.172 touches 4 -> 0
+  18.189 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.189 touches 0 -> 4
+  18.189 touches 4 -> 0
+  18.206 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  18.206 touches 0 -> 4
+  18.206 touches 4 -> 0
+  18.223 touches 0 -> 4
+  18.223 touches 4 -> 0
+  18.223 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  18.240 touches 0 -> 4
+  18.240 touches 4 -> 0
+  18.240 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  18.257 touches 0 -> 4
+  18.257 touches 4 -> 0
+  18.257 scroll  phase=2 momentum=0 dx=6 dy=0 (touches=0)
+  18.273 scroll  phase=2 momentum=0 dx=6 dy=0 (touches=0)
+  18.273 touches 0 -> 4
+  18.274 touches 4 -> 0
+  18.288 scroll  phase=2 momentum=0 dx=8 dy=0 (touches=0)
+  18.288 touches 0 -> 4
+  18.289 touches 4 -> 0
+  18.305 scroll  phase=2 momentum=0 dx=9 dy=0 (touches=0)
+  18.305 touches 0 -> 4
+  18.305 touches 4 -> 0
+  18.324 scroll  phase=2 momentum=0 dx=10 dy=0 (touches=0)
+  18.324 touches 0 -> 4
+  18.324 touches 4 -> 0
+  18.341 scroll  phase=2 momentum=0 dx=11 dy=0 (touches=0)
+  18.342 touches 0 -> 4
+  18.342 touches 4 -> 0
+  18.356 scroll  phase=2 momentum=0 dx=10 dy=0 (touches=0)
+  18.356 touches 0 -> 4
+  18.357 touches 4 -> 0
+  18.374 scroll  phase=2 momentum=0 dx=11 dy=1 (touches=0)
+  18.374 touches 0 -> 4
+  18.375 touches 4 -> 0
+  18.389 scroll  phase=2 momentum=0 dx=10 dy=1 (touches=0)
+  18.389 touches 0 -> 4
+  18.389 touches 4 -> 0
+  18.406 scroll  phase=2 momentum=0 dx=9 dy=1 (touches=0)
+  18.407 touches 0 -> 4
+  18.407 touches 4 -> 0
+  18.422 touches 0 -> 4
+  18.422 touches 4 -> 0
+  18.423 scroll  phase=2 momentum=0 dx=8 dy=1 (touches=0)
+  18.441 scroll  phase=2 momentum=0 dx=6 dy=1 (touches=0)
+  18.441 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  18.441 touches 0 -> 3
+  18.442 touches 3 -> 0
+  18.442 scroll  phase=1 momentum=0 dx=2 dy=1 (touches=0)
+  18.447 scroll  phase=0 momentum=1 dx=8 dy=0 (touches=0)
+  18.455 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  18.455 touches 0 -> 2
+  18.456 touches 2 -> 0
+  18.469 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  18.473 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  18.473 touches 0 -> 1
+  18.473 touches 1 -> 0
+  18.473 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  18.484 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.501 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.517 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.533 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.552 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  18.567 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.584 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  18.600 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  18.618 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  18.633 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  18.650 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  18.668 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  18.681 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  18.765 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  18.766 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  18.766 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  18.766 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  18.766 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  18.779 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  18.797 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  18.813 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  18.830 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  18.847 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  18.862 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  18.880 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  18.897 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  18.913 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  18.930 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  18.947 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  18.947 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  18.947 touches 0 -> 1
+  19.570 touches 1 -> 2
+  19.594 touches 2 -> 1
+  20.720 touches 1 -> 0
+  20.920 touches 0 -> 1
+  21.079 touches 1 -> 0
+  21.215 touches 0 -> 1
+  21.230 touches 1 -> 2
+  21.255 touches 2 -> 3
+  21.263 touches 3 -> 4
+  21.415 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  21.415 touches 4 -> 0
+  21.428 scroll  phase=2 momentum=0 dx=-5 dy=-1 (touches=0)
+  21.428 touches 0 -> 4
+  21.428 touches 4 -> 0
+  21.446 scroll  phase=2 momentum=0 dx=-9 dy=-1 (touches=0)
+  21.446 touches 0 -> 4
+  21.446 touches 4 -> 0
+  21.462 touches 0 -> 4
+  21.463 touches 4 -> 0
+  21.463 scroll  phase=2 momentum=0 dx=-9 dy=-1 (touches=0)
+  21.474 touches 0 -> 4
+  21.474 touches 4 -> 0
+  21.474 scroll  phase=2 momentum=0 dx=-7 dy=-1 (touches=0)
+  21.489 touches 0 -> 4
+  21.490 touches 4 -> 0
+  21.490 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  21.506 touches 0 -> 4
+  21.507 touches 4 -> 0
+  21.507 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  21.522 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  21.522 touches 0 -> 4
+  21.523 touches 4 -> 0
+  21.539 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.539 touches 0 -> 4
+  21.539 touches 4 -> 0
+  21.555 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  21.556 touches 0 -> 4
+  21.556 touches 4 -> 0
+  21.572 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  21.572 touches 0 -> 4
+  21.573 touches 4 -> 0
+  21.583 touches 0 -> 4
+  21.589 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  21.589 touches 4 -> 0
+  21.598 touches 0 -> 4
+  21.606 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  21.609 touches 4 -> 0
+  21.609 touches 0 -> 4
+  21.624 touches 4 -> 0
+  21.624 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  21.630 touches 0 -> 4
+  21.640 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  21.640 touches 4 -> 0
+  21.656 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  21.656 touches 0 -> 4
+  21.657 touches 4 -> 0
+  21.672 touches 0 -> 4
+  21.672 touches 4 -> 0
+  21.672 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  21.690 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  21.690 touches 0 -> 4
+  21.691 touches 4 -> 0
+  21.709 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.709 touches 0 -> 4
+  21.710 touches 4 -> 0
+  21.723 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  21.723 touches 0 -> 4
+  21.724 touches 4 -> 0
+  21.740 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  21.740 touches 0 -> 4
+  21.740 touches 4 -> 0
+  21.757 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  21.757 touches 0 -> 4
+  21.758 touches 4 -> 0
+  21.780 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.780 touches 0 -> 4
+  21.780 touches 4 -> 0
+  21.791 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.791 touches 0 -> 4
+  21.791 touches 4 -> 0
+  21.806 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.806 touches 0 -> 4
+  21.807 touches 4 -> 0
+  21.827 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.827 touches 0 -> 4
+  21.827 touches 4 -> 0
+  21.839 touches 0 -> 4
+  21.840 touches 4 -> 0
+  21.840 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.856 touches 0 -> 4
+  21.857 touches 4 -> 0
+  21.857 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.872 touches 0 -> 4
+  21.872 touches 4 -> 0
+  21.873 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.889 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.889 touches 0 -> 4
+  21.890 touches 4 -> 0
+  21.905 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  21.905 touches 0 -> 4
+  21.905 touches 4 -> 0
+  21.922 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  21.922 touches 0 -> 3
+  21.922 touches 3 -> 0
+  21.994 touches 0 -> 1
+  21.996 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=1)
+  21.996 touches 1 -> 0
+  22.468 touches 0 -> 1
+  22.492 touches 1 -> 2
+  22.500 touches 2 -> 4
+  22.657 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  22.657 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  22.657 touches 4 -> 0
+  22.657 touches 0 -> 4
+  22.657 touches 4 -> 0
+  22.657 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.657 touches 0 -> 4
+  22.658 touches 4 -> 0
+  22.702 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.702 touches 0 -> 4
+  22.703 touches 4 -> 0
+  22.706 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.707 touches 0 -> 4
+  22.707 touches 4 -> 0
+  22.715 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  22.715 touches 0 -> 4
+  22.715 touches 4 -> 0
+  22.724 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  22.724 touches 0 -> 4
+  22.725 touches 4 -> 0
+  22.743 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  22.743 touches 0 -> 4
+  22.744 touches 4 -> 0
+  22.756 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  22.756 touches 0 -> 4
+  22.756 touches 4 -> 0
+  22.772 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  22.772 touches 0 -> 4
+  22.773 touches 4 -> 0
+  22.789 touches 0 -> 4
+  22.789 touches 4 -> 0
+  22.789 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  22.805 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  22.805 touches 0 -> 4
+  22.806 touches 4 -> 0
+  22.822 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  22.822 touches 0 -> 4
+  22.822 touches 4 -> 0
+  22.839 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  22.839 touches 0 -> 4
+  22.839 touches 4 -> 0
+  22.855 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  22.855 touches 0 -> 4
+  22.856 touches 4 -> 0
+  22.873 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  22.873 touches 0 -> 4
+  22.873 touches 4 -> 0
+  22.889 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  22.889 touches 0 -> 4
+  22.889 touches 4 -> 0
+  22.905 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  22.905 touches 0 -> 4
+  22.906 touches 4 -> 0
+  22.922 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.922 touches 0 -> 4
+  22.923 touches 4 -> 0
+  22.942 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.942 touches 0 -> 4
+  22.942 touches 4 -> 0
+  22.947 touches 0 -> 4
+  22.957 touches 4 -> 0
+  22.958 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.973 touches 0 -> 4
+  22.973 touches 4 -> 0
+  22.973 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  22.979 touches 0 -> 4
+  22.990 touches 4 -> 0
+  22.990 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  23.007 touches 0 -> 4
+  23.008 touches 4 -> 0
+  23.008 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  23.025 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  23.025 touches 0 -> 4
+  23.026 touches 4 -> 0
+  23.040 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  23.040 touches 0 -> 4
+  23.041 touches 4 -> 0
+  23.056 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  23.056 touches 0 -> 4
+  23.057 touches 4 -> 0
+  23.075 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  23.075 touches 0 -> 4
+  23.076 touches 4 -> 0
+  23.076 touches 0 -> 4
+  23.090 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  23.090 touches 4 -> 0
+  23.098 touches 0 -> 4
+  23.108 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  23.108 touches 4 -> 0
+  23.123 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  23.123 touches 0 -> 4
+  23.124 touches 4 -> 0
+  23.124 touches 0 -> 4
+  23.290 touches 4 -> 2
+  23.363 touches 2 -> 0
+  23.363 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  23.793 touches 0 -> 1
+  23.817 touches 1 -> 4
+  24.065 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  24.065 touches 4 -> 0
+  24.065 touches 0 -> 4
+  24.079 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.082 touches 4 -> 0
+  24.101 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  24.101 touches 0 -> 4
+  24.101 touches 4 -> 0
+  24.108 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  24.108 touches 0 -> 4
+  24.109 touches 4 -> 0
+  24.122 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  24.122 touches 0 -> 4
+  24.122 touches 4 -> 0
+  24.139 touches 0 -> 4
+  24.139 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.140 touches 4 -> 0
+  24.154 touches 0 -> 4
+  24.155 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.155 touches 4 -> 0
+  24.160 touches 0 -> 4
+  24.172 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.172 touches 4 -> 0
+  24.176 touches 0 -> 4
+  24.205 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.205 touches 4 -> 0
+  24.208 touches 0 -> 3
+  24.271 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=3)
+  24.271 touches 3 -> 2
+  24.271 touches 2 -> 0
+  24.272 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  24.272 touches 0 -> 1
+  24.272 touches 1 -> 0
+  24.272 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  24.607 touches 0 -> 1
+  24.615 touches 1 -> 2
+  24.623 touches 2 -> 4
+  24.820 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  24.821 touches 4 -> 0
+  24.821 touches 0 -> 4
+  24.835 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.836 touches 4 -> 0
+  24.838 touches 0 -> 4
+  24.851 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  24.851 touches 4 -> 0
+  24.861 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  24.862 touches 0 -> 4
+  24.862 touches 4 -> 0
+  24.872 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  24.872 touches 0 -> 4
+  24.873 touches 4 -> 0
+  24.889 touches 0 -> 4
+  24.889 touches 4 -> 0
+  24.889 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.905 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.906 touches 0 -> 4
+  24.906 touches 4 -> 0
+  24.922 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.922 touches 0 -> 4
+  24.923 touches 4 -> 0
+  24.939 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.939 touches 0 -> 4
+  24.939 touches 4 -> 0
+  24.956 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.956 touches 0 -> 4
+  24.956 touches 4 -> 0
+  24.972 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  24.973 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  24.973 touches 0 -> 2
+  24.973 touches 2 -> 0
+  24.973 scroll  phase=1 momentum=0 dx=2 dy=1 (touches=0)
+  24.989 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  24.989 scroll  phase=0 momentum=1 dx=4 dy=0 (touches=0)
+  24.998 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  25.016 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  25.032 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  25.050 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  25.064 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.081 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.097 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.116 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.133 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.150 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  25.166 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  25.182 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  25.199 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  25.209 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  25.274 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.275 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.275 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.276 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.293 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.309 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.343 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  25.349 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  25.349 touches 0 -> 1
+  25.653 touches 1 -> 0
+  26.228 touches 0 -> 1
+  26.443 touches 1 -> 0
+  26.571 touches 0 -> 2
+  26.587 touches 2 -> 3
+  26.603 touches 3 -> 4
+  26.816 touches 4 -> 0
+  26.816 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=0)
+  26.817 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  26.817 touches 0 -> 4
+  26.817 touches 4 -> 0
+  26.817 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  26.838 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  26.838 touches 0 -> 4
+  26.838 touches 4 -> 0
+  26.846 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.846 touches 0 -> 4
+  26.847 touches 4 -> 0
+  26.872 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.872 touches 0 -> 4
+  26.872 touches 4 -> 0
+  26.881 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.881 touches 0 -> 4
+  26.881 touches 4 -> 0
+  26.893 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.893 touches 0 -> 4
+  26.893 touches 4 -> 0
+  26.907 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.907 touches 0 -> 4
+  26.907 touches 4 -> 0
+  26.924 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.924 touches 0 -> 4
+  26.924 touches 4 -> 0
+  26.940 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  26.940 touches 0 -> 4
+  26.940 touches 4 -> 0
+  26.957 touches 0 -> 4
+  26.958 touches 4 -> 0
+  26.958 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  26.974 touches 0 -> 4
+  26.974 touches 4 -> 0
+  26.974 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  26.998 touches 0 -> 4
+  26.999 touches 4 -> 0
+  26.999 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  27.006 touches 0 -> 4
+  27.006 touches 4 -> 0
+  27.006 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  27.026 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  27.026 touches 0 -> 4
+  27.027 touches 4 -> 0
+  27.039 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  27.040 touches 0 -> 4
+  27.040 touches 4 -> 0
+  27.058 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  27.058 touches 0 -> 4
+  27.058 touches 4 -> 0
+  27.073 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  27.073 touches 0 -> 4
+  27.074 touches 4 -> 0
+  27.097 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  27.097 touches 0 -> 4
+  27.098 touches 4 -> 0
+  27.106 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  27.106 touches 0 -> 4
+  27.106 touches 4 -> 0
+  27.126 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  27.126 touches 0 -> 4
+  27.126 touches 4 -> 0
+  27.126 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  27.126 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=0)
+  27.139 scroll  phase=0 momentum=1 dx=-4 dy=2 (touches=0)
+  27.148 scroll  phase=0 momentum=2 dx=-4 dy=2 (touches=0)
+  27.164 scroll  phase=0 momentum=2 dx=-5 dy=2 (touches=0)
+  27.181 scroll  phase=0 momentum=2 dx=-5 dy=1 (touches=0)
+  27.198 scroll  phase=0 momentum=2 dx=-5 dy=1 (touches=0)
+  27.215 scroll  phase=0 momentum=2 dx=-4 dy=1 (touches=0)
+  27.231 scroll  phase=0 momentum=2 dx=-4 dy=1 (touches=0)
+  27.248 scroll  phase=0 momentum=2 dx=-5 dy=1 (touches=0)
+  27.265 scroll  phase=0 momentum=2 dx=-4 dy=1 (touches=0)
+  27.282 scroll  phase=0 momentum=2 dx=-4 dy=1 (touches=0)
+  27.298 scroll  phase=0 momentum=2 dx=-4 dy=1 (touches=0)
+  27.315 scroll  phase=0 momentum=2 dx=-3 dy=1 (touches=0)
+  27.332 scroll  phase=0 momentum=2 dx=-3 dy=1 (touches=0)
+  27.349 scroll  phase=0 momentum=2 dx=-3 dy=1 (touches=0)
+  27.365 scroll  phase=0 momentum=2 dx=-3 dy=1 (touches=0)
+  27.382 scroll  phase=0 momentum=2 dx=-2 dy=1 (touches=0)
+  27.398 scroll  phase=0 momentum=2 dx=-2 dy=1 (touches=0)
+  27.409 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  27.409 touches 0 -> 1
+  27.425 touches 1 -> 2
+  27.433 touches 2 -> 3
+  27.535 touches 3 -> 4
+  27.643 touches 4 -> 0
+  27.644 scroll  phase=1 momentum=0 dx=-2 dy=0 (touches=0)
+  27.644 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  27.644 scroll  phase=2 momentum=0 dx=-9 dy=1 (touches=0)
+  27.644 touches 0 -> 4
+  27.644 touches 4 -> 0
+  27.644 scroll  phase=2 momentum=0 dx=-9 dy=1 (touches=0)
+  27.644 touches 0 -> 4
+  27.644 touches 4 -> 0
+  27.644 scroll  phase=2 momentum=0 dx=-11 dy=1 (touches=0)
+  27.644 touches 0 -> 4
+  27.645 touches 4 -> 0
+  27.645 scroll  phase=2 momentum=0 dx=-10 dy=1 (touches=0)
+  27.645 touches 0 -> 4
+  27.645 touches 4 -> 0
+  27.701 scroll  phase=2 momentum=0 dx=-9 dy=1 (touches=0)
+  27.701 touches 0 -> 4
+  27.701 touches 4 -> 0
+  27.718 scroll  phase=2 momentum=0 dx=-8 dy=0 (touches=0)
+  27.718 touches 0 -> 4
+  27.718 touches 4 -> 0
+  27.718 scroll  phase=2 momentum=0 dx=-8 dy=0 (touches=0)
+  27.718 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  27.718 touches 0 -> 2
+  27.718 touches 2 -> 0
+  27.719 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=0)
+  27.719 scroll  phase=0 momentum=1 dx=-9 dy=0 (touches=0)
+  27.723 touches 0 -> 1
+  27.724 touches 1 -> 0
+  27.724 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  27.724 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  27.724 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  27.724 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  27.782 scroll  phase=0 momentum=2 dx=-11 dy=0 (touches=0)
+  27.782 scroll  phase=0 momentum=2 dx=-11 dy=0 (touches=0)
+  27.782 scroll  phase=0 momentum=2 dx=-11 dy=0 (touches=0)
+  27.789 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  27.807 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  27.823 scroll  phase=0 momentum=2 dx=-11 dy=0 (touches=0)
+  27.840 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  27.857 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  27.874 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  27.889 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  27.906 scroll  phase=0 momentum=2 dx=-7 dy=0 (touches=0)
+  27.924 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  27.940 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  27.957 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  27.974 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  27.990 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  28.007 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  28.023 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  28.041 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  28.057 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  28.074 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  28.094 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  28.111 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  28.111 touches 0 -> 1
+  28.112 touches 1 -> 2
+  28.127 touches 2 -> 4
+  28.282 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  28.282 touches 4 -> 0
+  28.291 touches 0 -> 4
+  28.291 touches 4 -> 0
+  28.291 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  28.307 touches 0 -> 4
+  28.307 touches 4 -> 0
+  28.307 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  28.324 touches 0 -> 4
+  28.324 touches 4 -> 0
+  28.324 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  28.341 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  28.341 touches 0 -> 4
+  28.341 touches 4 -> 0
+  28.357 scroll  phase=2 momentum=0 dx=10 dy=-1 (touches=0)
+  28.357 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  28.357 touches 0 -> 3
+  28.357 touches 3 -> 0
+  28.357 scroll  phase=1 momentum=0 dx=5 dy=0 (touches=0)
+  28.426 scroll  phase=0 momentum=1 dx=9 dy=0 (touches=0)
+  28.427 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  28.427 touches 0 -> 3
+  28.427 touches 3 -> 0
+  28.427 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  28.427 scroll  phase=2 momentum=0 dx=8 dy=-1 (touches=0)
+  28.427 touches 0 -> 1
+  28.427 touches 1 -> 0
+  28.427 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  28.427 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  28.427 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  28.428 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  28.444 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  28.461 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  28.478 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  28.494 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  28.511 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  28.527 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  28.544 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  28.561 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  28.577 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  28.594 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  28.611 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  28.628 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  28.644 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  28.661 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  28.678 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  28.694 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  28.711 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  28.728 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  28.744 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  28.761 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  28.766 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  28.766 touches 0 -> 2
+  28.774 touches 2 -> 4
+  28.936 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  28.936 touches 4 -> 0
+  28.953 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  28.953 touches 0 -> 4
+  28.953 touches 4 -> 0
+  28.969 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  28.969 touches 0 -> 4
+  28.969 touches 4 -> 0
+  28.992 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  28.992 touches 0 -> 4
+  28.993 touches 4 -> 0
+  29.002 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  29.002 touches 0 -> 4
+  29.002 touches 4 -> 0
+  29.017 scroll  phase=2 momentum=0 dx=11 dy=0 (touches=0)
+  29.017 touches 0 -> 4
+  29.018 touches 4 -> 0
+  29.029 scroll  phase=2 momentum=0 dx=9 dy=-1 (touches=0)
+  29.029 touches 0 -> 4
+  29.029 touches 4 -> 0
+  29.047 touches 0 -> 4
+  29.047 touches 4 -> 0
+  29.047 scroll  phase=2 momentum=0 dx=7 dy=0 (touches=0)
+  29.056 touches 0 -> 4
+  29.056 touches 4 -> 0
+  29.056 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  29.073 touches 0 -> 4
+  29.073 touches 4 -> 0
+  29.073 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  29.089 touches 0 -> 4
+  29.089 touches 4 -> 0
+  29.089 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  29.089 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  29.089 scroll  phase=1 momentum=0 dx=2 dy=1 (touches=0)
+  29.098 scroll  phase=0 momentum=1 dx=6 dy=0 (touches=0)
+  29.106 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  29.106 touches 0 -> 3
+  29.106 touches 3 -> 0
+  29.159 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  29.159 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.159 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.159 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.162 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  29.179 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.195 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  29.212 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.228 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.245 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  29.262 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  29.279 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  29.295 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  29.312 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  29.329 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  29.345 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  29.362 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  29.379 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  29.394 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  29.412 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  29.429 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  29.445 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  29.462 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  29.475 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  29.475 touches 0 -> 1
+  29.485 touches 1 -> 4
+  29.672 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  29.672 touches 4 -> 0
+  29.689 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  29.689 touches 0 -> 4
+  29.689 touches 4 -> 0
+  29.705 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  29.705 touches 0 -> 4
+  29.705 touches 4 -> 0
+  29.722 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  29.722 touches 0 -> 4
+  29.723 touches 4 -> 0
+  29.739 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  29.739 touches 0 -> 4
+  29.739 touches 4 -> 0
+  29.756 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  29.756 touches 0 -> 3
+  29.757 touches 3 -> 0
+  29.774 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  30.108 touches 0 -> 2
+  30.115 touches 2 -> 4
+  30.207 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  30.207 touches 4 -> 0
+  30.223 touches 0 -> 4
+  30.223 touches 4 -> 0
+  30.223 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  30.239 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  30.239 touches 0 -> 4
+  30.240 touches 4 -> 0
+  30.256 scroll  phase=2 momentum=0 dx=-12 dy=3 (touches=0)
+  30.256 touches 0 -> 4
+  30.256 touches 4 -> 0
+  30.273 scroll  phase=2 momentum=0 dx=-10 dy=3 (touches=0)
+  30.273 touches 0 -> 4
+  30.273 touches 4 -> 0
+  30.295 scroll  phase=2 momentum=0 dx=-7 dy=2 (touches=0)
+  30.295 touches 0 -> 4
+  30.296 touches 4 -> 0
+  30.307 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  30.307 touches 0 -> 4
+  30.307 touches 4 -> 0
+  30.307 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  30.325 scroll  phase=1 momentum=0 dx=-2 dy=0 (touches=0)
+  30.325 touches 0 -> 2
+  30.325 touches 2 -> 0
+  30.325 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  30.325 scroll  phase=0 momentum=1 dx=-8 dy=0 (touches=0)
+  30.333 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  30.350 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  30.367 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  30.383 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  30.400 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  30.416 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  30.433 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  30.450 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  30.467 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  30.484 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  30.500 scroll  phase=0 momentum=2 dx=-7 dy=0 (touches=0)
+  30.516 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  30.534 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  30.550 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  30.566 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  30.578 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  30.578 touches 0 -> 1
+  30.891 touches 1 -> 2
+  30.975 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=2)
+  30.975 touches 2 -> 0
+  30.992 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  30.992 touches 0 -> 2
+  30.992 touches 2 -> 0
+  31.009 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  31.009 touches 0 -> 2
+  31.009 touches 2 -> 0
+  31.027 scroll  phase=2 momentum=0 dx=10 dy=-1 (touches=0)
+  31.027 touches 0 -> 2
+  31.028 touches 2 -> 0
+  31.042 scroll  phase=2 momentum=0 dx=11 dy=-1 (touches=0)
+  31.042 touches 0 -> 2
+  31.042 touches 2 -> 0
+  31.061 scroll  phase=2 momentum=0 dx=15 dy=-1 (touches=0)
+  31.061 touches 0 -> 2
+  31.061 touches 2 -> 0
+  31.077 scroll  phase=2 momentum=0 dx=14 dy=-1 (touches=0)
+  31.077 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  31.077 touches 0 -> 1
+  31.077 touches 1 -> 0
+  31.077 scroll  phase=0 momentum=1 dx=19 dy=0 (touches=0)
+  31.092 scroll  phase=0 momentum=2 dx=21 dy=0 (touches=0)
+  31.108 scroll  phase=0 momentum=2 dx=21 dy=0 (touches=0)
+  31.125 scroll  phase=0 momentum=2 dx=22 dy=0 (touches=0)
+  31.142 scroll  phase=0 momentum=2 dx=22 dy=0 (touches=0)
+  31.157 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+  31.175 scroll  phase=0 momentum=2 dx=23 dy=0 (touches=0)
+  31.192 scroll  phase=0 momentum=2 dx=22 dy=0 (touches=0)
+  31.210 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+  31.225 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  31.242 scroll  phase=0 momentum=2 dx=17 dy=0 (touches=0)
+  31.259 scroll  phase=0 momentum=2 dx=16 dy=0 (touches=0)
+  31.275 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+  31.292 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+  31.309 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  31.326 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  31.342 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  31.358 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  31.376 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  31.392 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  31.409 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  31.425 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  31.443 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  31.459 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  31.476 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  31.492 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  31.510 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  31.525 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  31.542 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  31.559 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  31.575 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  31.592 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  31.608 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  31.625 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  31.643 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  31.658 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  31.676 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  31.692 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.709 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.725 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.742 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.759 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.776 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.810 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.825 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.859 scroll  phase=0 momentum=2 dx=1 dy=0 (touches=0)
+  31.859 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  31.892 touches 0 -> 1
+  32.063 touches 1 -> 0
+  32.279 touches 0 -> 1
+  32.294 touches 1 -> 3
+  32.311 touches 3 -> 4
+  32.441 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  32.441 touches 4 -> 0
+  32.457 touches 0 -> 4
+  32.458 touches 4 -> 0
+  32.458 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  32.483 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  32.483 touches 0 -> 4
+  32.483 touches 4 -> 0
+  32.499 touches 0 -> 4
+  32.500 touches 4 -> 0
+  32.500 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  32.509 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  32.509 touches 0 -> 4
+  32.509 touches 4 -> 0
+  32.523 scroll  phase=2 momentum=0 dx=-10 dy=2 (touches=0)
+  32.523 touches 0 -> 4
+  32.523 touches 4 -> 0
+  32.539 scroll  phase=2 momentum=0 dx=-11 dy=2 (touches=0)
+  32.539 touches 0 -> 4
+  32.540 touches 4 -> 0
+  32.557 scroll  phase=2 momentum=0 dx=-11 dy=2 (touches=0)
+  32.558 touches 0 -> 4
+  32.558 touches 4 -> 0
+  32.574 scroll  phase=2 momentum=0 dx=-12 dy=2 (touches=0)
+  32.574 touches 0 -> 4
+  32.574 touches 4 -> 0
+  32.590 scroll  phase=2 momentum=0 dx=-10 dy=2 (touches=0)
+  32.590 touches 0 -> 4
+  32.590 touches 4 -> 0
+  32.609 scroll  phase=2 momentum=0 dx=-13 dy=3 (touches=0)
+  32.609 touches 0 -> 4
+  32.609 touches 4 -> 0
+  32.623 scroll  phase=2 momentum=0 dx=-10 dy=3 (touches=0)
+  32.623 touches 0 -> 4
+  32.623 touches 4 -> 0
+  32.640 touches 0 -> 4
+  32.640 touches 4 -> 0
+  32.640 scroll  phase=2 momentum=0 dx=-9 dy=3 (touches=0)
+  32.656 touches 0 -> 4
+  32.657 touches 4 -> 0
+  32.657 scroll  phase=2 momentum=0 dx=-9 dy=3 (touches=0)
+  32.673 touches 0 -> 4
+  32.674 touches 4 -> 0
+  32.674 scroll  phase=2 momentum=0 dx=-7 dy=3 (touches=0)
+  32.689 touches 0 -> 4
+  32.689 touches 4 -> 0
+  32.690 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  32.706 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  32.706 touches 0 -> 4
+  32.706 touches 4 -> 0
+  32.723 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  32.723 touches 0 -> 4
+  32.723 touches 4 -> 0
+  32.734 touches 0 -> 4
+  32.739 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  32.739 touches 4 -> 0
+  32.741 touches 0 -> 4
+  32.822 touches 4 -> 0
+  32.822 scroll  phase=2 momentum=0 dx=1 dy=1 (touches=0)
+  32.839 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  32.839 touches 0 -> 4
+  32.839 touches 4 -> 0
+  32.855 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  32.855 touches 0 -> 4
+  32.856 touches 4 -> 0
+  32.878 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  32.878 touches 0 -> 4
+  32.879 touches 4 -> 0
+  32.904 scroll  phase=2 momentum=0 dx=5 dy=-2 (touches=0)
+  32.904 touches 0 -> 4
+  32.904 touches 4 -> 0
+  32.918 scroll  phase=2 momentum=0 dx=8 dy=-2 (touches=0)
+  32.919 touches 0 -> 4
+  32.919 touches 4 -> 0
+  32.939 scroll  phase=2 momentum=0 dx=11 dy=-2 (touches=0)
+  32.939 touches 0 -> 4
+  32.939 touches 4 -> 0
+  32.950 scroll  phase=2 momentum=0 dx=12 dy=-2 (touches=0)
+  32.950 touches 0 -> 4
+  32.951 touches 4 -> 0
+  32.968 scroll  phase=2 momentum=0 dx=13 dy=-2 (touches=0)
+  32.968 touches 0 -> 4
+  32.968 touches 4 -> 0
+  32.984 scroll  phase=2 momentum=0 dx=12 dy=-2 (touches=0)
+  32.984 touches 0 -> 4
+  32.984 touches 4 -> 0
+  32.993 scroll  phase=2 momentum=0 dx=10 dy=-1 (touches=0)
+  32.993 touches 0 -> 4
+  32.994 touches 4 -> 0
+  33.020 scroll  phase=2 momentum=0 dx=9 dy=-1 (touches=0)
+  33.020 touches 0 -> 4
+  33.020 touches 4 -> 0
+  33.032 touches 0 -> 4
+  33.032 touches 4 -> 0
+  33.032 scroll  phase=2 momentum=0 dx=8 dy=-1 (touches=0)
+  33.043 touches 0 -> 4
+  33.043 touches 4 -> 0
+  33.043 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  33.055 touches 0 -> 4
+  33.056 touches 4 -> 0
+  33.056 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  33.072 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  33.072 touches 0 -> 4
+  33.073 touches 4 -> 0
+  33.089 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  33.089 touches 0 -> 4
+  33.089 touches 4 -> 0
+  33.106 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  33.106 touches 0 -> 4
+  33.106 touches 4 -> 0
+  33.123 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  33.124 touches 0 -> 4
+  33.124 touches 4 -> 0
+  33.139 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.139 touches 0 -> 4
+  33.139 touches 4 -> 0
+  33.155 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.156 touches 0 -> 4
+  33.156 touches 4 -> 0
+  33.172 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.172 touches 0 -> 4
+  33.173 touches 4 -> 0
+  33.189 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.189 touches 0 -> 4
+  33.189 touches 4 -> 0
+  33.205 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.206 touches 0 -> 4
+  33.206 touches 4 -> 0
+  33.222 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.222 touches 0 -> 4
+  33.222 touches 4 -> 0
+  33.239 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.240 touches 0 -> 4
+  33.240 touches 4 -> 0
+  33.256 touches 0 -> 4
+  33.257 touches 4 -> 0
+  33.257 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.273 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.273 touches 0 -> 4
+  33.273 touches 4 -> 0
+  33.289 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.289 touches 0 -> 4
+  33.289 touches 4 -> 0
+  33.306 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.306 touches 0 -> 4
+  33.306 touches 4 -> 0
+  33.323 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.323 touches 0 -> 4
+  33.323 touches 4 -> 0
+  33.340 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.340 touches 0 -> 4
+  33.340 touches 4 -> 0
+  33.356 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.356 touches 0 -> 4
+  33.356 touches 4 -> 0
+  33.372 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.372 touches 0 -> 4
+  33.373 touches 4 -> 0
+  33.389 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.390 touches 0 -> 4
+  33.390 touches 4 -> 0
+  33.405 touches 0 -> 4
+  33.406 touches 4 -> 0
+  33.406 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.422 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.422 touches 0 -> 4
+  33.423 touches 4 -> 0
+  33.439 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.439 touches 0 -> 4
+  33.439 touches 4 -> 0
+  33.457 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.458 touches 0 -> 4
+  33.458 touches 4 -> 0
+  33.472 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.472 touches 0 -> 4
+  33.472 touches 4 -> 0
+  33.490 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  33.490 touches 0 -> 4
+  33.490 touches 4 -> 0
+  33.508 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.509 touches 0 -> 4
+  33.509 touches 4 -> 0
+  33.523 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  33.523 touches 0 -> 4
+  33.523 touches 4 -> 0
+  33.539 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  33.539 touches 0 -> 4
+  33.539 touches 4 -> 0
+  33.556 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  33.556 touches 0 -> 4
+  33.556 touches 4 -> 0
+  33.575 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.575 touches 0 -> 4
+  33.576 touches 4 -> 0
+  33.590 touches 0 -> 4
+  33.590 touches 4 -> 0
+  33.590 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  33.606 touches 0 -> 4
+  33.606 touches 4 -> 0
+  33.606 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  33.625 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  33.625 touches 0 -> 4
+  33.625 touches 4 -> 0
+  33.640 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  33.640 touches 0 -> 4
+  33.640 touches 4 -> 0
+  33.656 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  33.656 touches 0 -> 4
+  33.656 touches 4 -> 0
+  33.672 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  33.672 touches 0 -> 4
+  33.673 touches 4 -> 0
+  33.689 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  33.689 touches 0 -> 4
+  33.689 touches 4 -> 0
+  33.708 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  33.708 touches 0 -> 4
+  33.708 touches 4 -> 0
+  33.724 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.724 touches 0 -> 4
+  33.724 touches 4 -> 0
+  33.739 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.739 touches 0 -> 4
+  33.740 touches 4 -> 0
+  33.756 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.756 touches 0 -> 4
+  33.756 touches 4 -> 0
+  33.772 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.772 touches 0 -> 4
+  33.773 touches 4 -> 0
+  33.791 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  33.791 touches 0 -> 4
+  33.791 touches 4 -> 0
+  33.807 touches 0 -> 4
+  33.808 touches 4 -> 0
+  33.808 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  33.824 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  33.825 touches 0 -> 4
+  33.825 touches 4 -> 0
+  33.841 touches 0 -> 4
+  33.842 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  33.842 touches 4 -> 0
+  33.844 touches 0 -> 4
+  33.856 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  33.856 touches 4 -> 0
+  33.859 touches 0 -> 4
+  33.906 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  33.906 touches 4 -> 0
+  33.922 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  33.922 touches 0 -> 4
+  33.923 touches 4 -> 0
+  33.939 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  33.939 touches 0 -> 4
+  33.939 touches 4 -> 0
+  33.956 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  33.956 touches 0 -> 4
+  33.956 touches 4 -> 0
+  33.975 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  33.975 touches 0 -> 4
+  33.975 touches 4 -> 0
+  33.993 touches 0 -> 4
+  33.994 touches 4 -> 0
+  33.994 scroll  phase=2 momentum=0 dx=-4 dy=0 (touches=0)
+  34.010 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  34.010 touches 0 -> 4
+  34.010 touches 4 -> 0
+  34.025 scroll  phase=2 momentum=0 dx=-8 dy=1 (touches=0)
+  34.026 touches 0 -> 4
+  34.026 touches 4 -> 0
+  34.040 scroll  phase=2 momentum=0 dx=-10 dy=2 (touches=0)
+  34.040 touches 0 -> 4
+  34.041 touches 4 -> 0
+  34.058 scroll  phase=2 momentum=0 dx=-12 dy=2 (touches=0)
+  34.058 touches 0 -> 4
+  34.059 touches 4 -> 0
+  34.072 scroll  phase=2 momentum=0 dx=-13 dy=2 (touches=0)
+  34.072 touches 0 -> 4
+  34.072 touches 4 -> 0
+  34.089 scroll  phase=2 momentum=0 dx=-12 dy=2 (touches=0)
+  34.089 touches 0 -> 4
+  34.090 touches 4 -> 0
+  34.107 scroll  phase=2 momentum=0 dx=-11 dy=2 (touches=0)
+  34.107 touches 0 -> 4
+  34.107 touches 4 -> 0
+  34.124 scroll  phase=2 momentum=0 dx=-11 dy=2 (touches=0)
+  34.124 touches 0 -> 4
+  34.125 touches 4 -> 0
+  34.139 scroll  phase=2 momentum=0 dx=-8 dy=2 (touches=0)
+  34.139 touches 0 -> 4
+  34.139 touches 4 -> 0
+  34.158 scroll  phase=2 momentum=0 dx=-8 dy=2 (touches=0)
+  34.158 touches 0 -> 4
+  34.158 touches 4 -> 0
+  34.172 touches 0 -> 4
+  34.172 touches 4 -> 0
+  34.172 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  34.189 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  34.189 touches 0 -> 4
+  34.189 touches 4 -> 0
+  34.206 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  34.206 touches 0 -> 4
+  34.206 touches 4 -> 0
+  34.222 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.222 touches 0 -> 4
+  34.223 touches 4 -> 0
+  34.239 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.240 touches 0 -> 4
+  34.240 touches 4 -> 0
+  34.256 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.256 touches 0 -> 4
+  34.256 touches 4 -> 0
+  34.273 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.273 touches 0 -> 4
+  34.273 touches 4 -> 0
+  34.289 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.289 touches 0 -> 4
+  34.289 touches 4 -> 0
+  34.306 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.306 touches 0 -> 4
+  34.306 touches 4 -> 0
+  34.322 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.322 touches 0 -> 4
+  34.322 touches 4 -> 0
+  34.339 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.339 touches 0 -> 4
+  34.339 touches 4 -> 0
+  34.355 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  34.355 touches 0 -> 4
+  34.356 touches 4 -> 0
+  34.372 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.373 touches 0 -> 4
+  34.373 touches 4 -> 0
+  34.389 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.389 touches 0 -> 4
+  34.390 touches 4 -> 0
+  34.407 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.407 touches 0 -> 4
+  34.407 touches 4 -> 0
+  34.422 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  34.423 touches 0 -> 4
+  34.423 touches 4 -> 0
+  34.439 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.439 touches 0 -> 4
+  34.439 touches 4 -> 0
+  34.456 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.456 touches 0 -> 4
+  34.456 touches 4 -> 0
+  34.473 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.474 touches 0 -> 4
+  34.474 touches 4 -> 0
+  34.489 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.489 touches 0 -> 4
+  34.490 touches 4 -> 0
+  34.507 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  34.507 touches 0 -> 4
+  34.507 touches 4 -> 0
+  34.522 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.523 touches 0 -> 4
+  34.523 touches 4 -> 0
+  34.539 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.539 touches 0 -> 4
+  34.540 touches 4 -> 0
+  34.556 touches 0 -> 4
+  34.556 touches 4 -> 0
+  34.557 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  34.565 touches 0 -> 4
+  34.572 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  34.573 touches 4 -> 0
+  34.582 touches 0 -> 4
+  34.589 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  34.589 touches 4 -> 0
+  34.608 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  34.608 touches 0 -> 4
+  34.608 touches 4 -> 0
+  34.617 touches 0 -> 4
+  34.806 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  34.806 touches 4 -> 0
+  34.822 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  34.822 touches 0 -> 4
+  34.822 touches 4 -> 0
+  34.839 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  34.839 touches 0 -> 4
+  34.839 touches 4 -> 0
+  34.864 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.864 touches 0 -> 4
+  34.865 touches 4 -> 0
+  34.877 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.877 touches 0 -> 4
+  34.877 touches 4 -> 0
+  34.906 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.906 touches 0 -> 4
+  34.906 touches 4 -> 0
+  34.907 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.907 touches 0 -> 4
+  34.908 touches 4 -> 0
+  34.934 touches 0 -> 4
+  34.934 touches 4 -> 0
+  34.934 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.949 touches 0 -> 4
+  34.950 touches 4 -> 0
+  34.950 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.966 touches 0 -> 4
+  34.966 touches 4 -> 0
+  34.966 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  34.984 touches 0 -> 4
+  34.984 touches 4 -> 0
+  34.984 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.000 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.000 touches 0 -> 4
+  35.000 touches 4 -> 0
+  35.017 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.017 touches 0 -> 4
+  35.017 touches 4 -> 0
+  35.033 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.033 touches 0 -> 4
+  35.034 touches 4 -> 0
+  35.051 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.051 touches 0 -> 4
+  35.051 touches 4 -> 0
+  35.067 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.067 touches 0 -> 4
+  35.067 touches 4 -> 0
+  35.074 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.074 touches 0 -> 4
+  35.074 touches 4 -> 0
+  35.090 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.091 touches 0 -> 4
+  35.091 touches 4 -> 0
+  35.106 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.106 touches 0 -> 4
+  35.106 touches 4 -> 0
+  35.122 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.122 touches 0 -> 4
+  35.123 touches 4 -> 0
+  35.139 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  35.139 touches 0 -> 4
+  35.139 touches 4 -> 0
+  35.156 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  35.156 touches 0 -> 4
+  35.156 touches 4 -> 0
+  35.168 touches 0 -> 4
+  35.173 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  35.173 touches 4 -> 0
+  35.176 touches 0 -> 4
+  35.189 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  35.189 touches 4 -> 0
+  35.192 touches 0 -> 4
+  35.206 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  35.206 touches 4 -> 0
+  35.208 touches 0 -> 4
+  35.222 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  35.222 touches 4 -> 0
+  35.239 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  35.239 touches 0 -> 4
+  35.239 touches 4 -> 0
+  35.255 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  35.256 touches 0 -> 4
+  35.256 touches 4 -> 0
+  35.272 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  35.272 touches 0 -> 4
+  35.272 touches 4 -> 0
+  35.288 touches 0 -> 4
+  35.289 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  35.289 touches 4 -> 0
+  35.304 touches 0 -> 4
+  35.306 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  35.306 touches 4 -> 0
+  35.312 touches 0 -> 4
+  35.322 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  35.323 touches 4 -> 0
+  35.328 touches 0 -> 4
+  35.406 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  35.406 touches 4 -> 0
+  35.423 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.423 touches 0 -> 4
+  35.423 touches 4 -> 0
+  35.439 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.439 touches 0 -> 4
+  35.440 touches 4 -> 0
+  35.460 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.460 touches 0 -> 4
+  35.460 touches 4 -> 0
+  35.490 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.490 touches 0 -> 4
+  35.490 touches 4 -> 0
+  35.498 touches 0 -> 4
+  35.498 touches 4 -> 0
+  35.498 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  35.518 touches 0 -> 4
+  35.518 touches 4 -> 0
+  35.518 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  35.533 touches 0 -> 4
+  35.533 touches 4 -> 0
+  35.533 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  35.556 touches 0 -> 4
+  35.556 touches 4 -> 0
+  35.556 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.557 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.557 touches 0 -> 4
+  35.557 touches 4 -> 0
+  35.583 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.583 touches 0 -> 4
+  35.583 touches 4 -> 0
+  35.601 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.601 touches 0 -> 4
+  35.601 touches 4 -> 0
+  35.617 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.617 touches 0 -> 4
+  35.617 touches 4 -> 0
+  35.634 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  35.634 touches 0 -> 4
+  35.636 touches 4 -> 0
+  35.646 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.646 touches 0 -> 4
+  35.647 touches 4 -> 0
+  35.659 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.659 touches 0 -> 4
+  35.659 touches 4 -> 0
+  35.672 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.672 touches 0 -> 4
+  35.673 touches 4 -> 0
+  35.689 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.689 touches 0 -> 4
+  35.689 touches 4 -> 0
+  35.706 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.706 touches 0 -> 4
+  35.706 touches 4 -> 0
+  35.711 touches 0 -> 4
+  35.755 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  35.756 touches 4 -> 0
+  35.772 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.772 touches 0 -> 4
+  35.772 touches 4 -> 0
+  35.795 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  35.795 touches 0 -> 4
+  35.795 touches 4 -> 0
+  35.820 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.821 touches 0 -> 4
+  35.821 touches 4 -> 0
+  35.838 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.838 touches 0 -> 4
+  35.838 touches 4 -> 0
+  35.851 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.851 touches 0 -> 4
+  35.851 touches 4 -> 0
+  35.867 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  35.867 touches 0 -> 4
+  35.868 touches 4 -> 0
+  35.881 touches 0 -> 4
+  35.881 touches 4 -> 0
+  35.881 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  35.889 touches 0 -> 4
+  35.889 touches 4 -> 0
+  35.890 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.906 touches 0 -> 4
+  35.907 touches 4 -> 0
+  35.907 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  35.910 touches 0 -> 4
+  35.922 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  35.923 touches 4 -> 0
+  35.939 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.939 touches 0 -> 4
+  35.939 touches 4 -> 0
+  35.950 touches 0 -> 4
+  35.955 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  35.956 touches 4 -> 0
+  35.972 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.972 touches 0 -> 4
+  35.972 touches 4 -> 0
+  35.989 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  35.989 touches 0 -> 4
+  35.989 touches 4 -> 0
+  35.998 touches 0 -> 4
+  36.012 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  36.012 touches 4 -> 0
+  36.026 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  36.026 touches 0 -> 4
+  36.027 touches 4 -> 0
+  36.039 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.039 touches 0 -> 4
+  36.039 touches 4 -> 0
+  36.056 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.056 touches 0 -> 4
+  36.056 touches 4 -> 0
+  36.080 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.080 touches 0 -> 4
+  36.080 touches 4 -> 0
+  36.095 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.095 touches 0 -> 4
+  36.095 touches 4 -> 0
+  36.107 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.107 touches 0 -> 2
+  36.108 touches 2 -> 0
+  36.175 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  36.175 touches 0 -> 1
+  36.175 touches 1 -> 0
+  36.175 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  36.677 touches 0 -> 1
+  36.884 touches 1 -> 0
+  37.068 touches 0 -> 1
+  37.283 touches 1 -> 0
+  37.435 touches 0 -> 1
+  37.459 touches 1 -> 4
+  37.661 touches 4 -> 0
+  37.661 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=0)
+  37.661 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  37.661 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  37.661 touches 0 -> 4
+  37.661 touches 4 -> 0
+  37.661 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  37.661 touches 0 -> 4
+  37.661 touches 4 -> 0
+  37.674 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  37.674 touches 0 -> 4
+  37.674 touches 4 -> 0
+  37.701 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  37.701 touches 0 -> 4
+  37.701 touches 4 -> 0
+  37.710 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  37.710 touches 0 -> 4
+  37.711 touches 4 -> 0
+  37.733 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  37.733 touches 0 -> 4
+  37.734 touches 4 -> 0
+  37.752 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  37.752 touches 0 -> 4
+  37.752 touches 4 -> 0
+  37.762 touches 0 -> 4
+  37.763 touches 4 -> 0
+  37.763 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  37.784 touches 0 -> 4
+  37.784 touches 4 -> 0
+  37.784 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  37.793 touches 0 -> 4
+  37.793 touches 4 -> 0
+  37.793 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  37.818 touches 0 -> 4
+  37.818 touches 4 -> 0
+  37.818 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  37.822 touches 0 -> 4
+  37.823 touches 4 -> 0
+  37.823 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  37.826 touches 0 -> 4
+  37.973 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  37.973 touches 4 -> 0
+  37.978 touches 0 -> 4
+  37.989 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  37.990 touches 4 -> 0
+  38.009 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  38.009 touches 0 -> 4
+  38.010 touches 4 -> 0
+  38.031 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  38.045 touches 0 -> 4
+  38.046 touches 4 -> 0
+  38.059 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  38.059 touches 0 -> 4
+  38.059 touches 4 -> 0
+  38.060 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.060 touches 0 -> 4
+  38.060 touches 4 -> 0
+  38.085 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  38.085 touches 0 -> 4
+  38.086 touches 4 -> 0
+  38.109 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  38.109 touches 0 -> 4
+  38.109 touches 4 -> 0
+  38.119 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  38.119 touches 0 -> 4
+  38.119 touches 4 -> 0
+  38.134 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.134 touches 0 -> 4
+  38.135 touches 4 -> 0
+  38.151 touches 0 -> 4
+  38.151 touches 4 -> 0
+  38.151 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.168 touches 0 -> 4
+  38.168 touches 4 -> 0
+  38.168 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  38.184 touches 0 -> 4
+  38.184 touches 4 -> 0
+  38.184 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  38.201 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.201 touches 0 -> 4
+  38.201 touches 4 -> 0
+  38.217 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.217 touches 0 -> 4
+  38.217 touches 4 -> 0
+  38.234 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  38.234 touches 0 -> 4
+  38.235 touches 4 -> 0
+  38.250 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  38.250 touches 0 -> 4
+  38.251 touches 4 -> 0
+  38.267 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  38.267 touches 0 -> 4
+  38.267 touches 4 -> 0
+  38.283 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  38.283 touches 0 -> 4
+  38.283 touches 4 -> 0
+  38.290 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.290 touches 0 -> 4
+  38.290 touches 4 -> 0
+  38.306 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  38.306 touches 0 -> 4
+  38.306 touches 4 -> 0
+  38.323 touches 0 -> 4
+  38.323 touches 4 -> 0
+  38.323 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  38.340 touches 0 -> 4
+  38.340 touches 4 -> 0
+  38.340 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.357 touches 0 -> 4
+  38.357 touches 4 -> 0
+  38.357 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.373 touches 0 -> 4
+  38.373 touches 4 -> 0
+  38.373 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.389 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  38.390 touches 0 -> 4
+  38.390 touches 4 -> 0
+  38.406 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.406 touches 0 -> 4
+  38.406 touches 4 -> 0
+  38.423 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.423 touches 0 -> 4
+  38.423 touches 4 -> 0
+  38.439 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.439 touches 0 -> 4
+  38.439 touches 4 -> 0
+  38.456 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  38.456 touches 0 -> 4
+  38.456 touches 4 -> 0
+  38.473 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  38.473 touches 0 -> 4
+  38.473 touches 4 -> 0
+  38.490 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  38.490 touches 0 -> 4
+  38.490 touches 4 -> 0
+  38.506 touches 0 -> 4
+  38.506 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=4)
+  38.507 touches 4 -> 0
+  38.516 touches 0 -> 4
+  38.523 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=4)
+  38.523 touches 4 -> 0
+  38.529 touches 0 -> 4
+  38.773 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  38.773 touches 4 -> 0
+  38.789 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  38.789 touches 0 -> 4
+  38.789 touches 4 -> 0
+  38.808 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  38.808 touches 0 -> 4
+  38.809 touches 4 -> 0
+  38.825 scroll  phase=2 momentum=0 dx=-4 dy=0 (touches=0)
+  38.825 touches 0 -> 4
+  38.825 touches 4 -> 0
+  38.844 scroll  phase=2 momentum=0 dx=-5 dy=0 (touches=0)
+  38.844 touches 0 -> 4
+  38.844 touches 4 -> 0
+  38.859 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  38.859 touches 0 -> 4
+  38.859 touches 4 -> 0
+  38.874 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  38.874 touches 0 -> 4
+  38.874 touches 4 -> 0
+  38.890 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  38.890 touches 0 -> 4
+  38.891 touches 4 -> 0
+  38.907 touches 0 -> 4
+  38.907 touches 4 -> 0
+  38.907 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  38.924 touches 0 -> 4
+  38.924 touches 4 -> 0
+  38.924 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  38.941 touches 0 -> 4
+  38.941 touches 4 -> 0
+  38.941 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  38.957 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  38.957 touches 0 -> 4
+  38.958 touches 4 -> 0
+  38.976 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  38.976 touches 0 -> 4
+  38.976 touches 4 -> 0
+  38.990 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  38.990 touches 0 -> 4
+  38.990 touches 4 -> 0
+  38.992 touches 0 -> 4
+  39.006 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.006 touches 4 -> 0
+  39.008 touches 0 -> 4
+  39.022 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.022 touches 4 -> 0
+  39.032 touches 0 -> 4
+  39.039 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.039 touches 4 -> 0
+  39.040 touches 0 -> 4
+  39.056 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  39.056 touches 4 -> 0
+  39.072 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  39.072 touches 0 -> 4
+  39.072 touches 4 -> 0
+  39.080 touches 0 -> 4
+  39.089 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  39.089 touches 4 -> 0
+  39.106 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  39.106 touches 0 -> 4
+  39.106 touches 4 -> 0
+  39.122 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  39.123 touches 0 -> 4
+  39.123 touches 4 -> 0
+  39.144 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  39.144 touches 0 -> 4
+  39.144 touches 4 -> 0
+  39.172 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  39.172 touches 0 -> 4
+  39.172 touches 4 -> 0
+  39.173 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  39.173 touches 0 -> 4
+  39.173 touches 4 -> 0
+  39.205 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  39.205 touches 0 -> 4
+  39.205 touches 4 -> 0
+  39.217 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  39.217 touches 0 -> 4
+  39.217 touches 4 -> 0
+  39.241 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  39.241 touches 0 -> 4
+  39.242 touches 4 -> 0
+  39.242 touches 0 -> 4
+  39.242 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=4)
+  39.242 touches 4 -> 0
+  39.249 touches 0 -> 4
+  39.259 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.259 touches 4 -> 0
+  39.263 touches 0 -> 4
+  39.273 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  39.273 touches 4 -> 0
+  39.287 touches 0 -> 4
+  39.289 touches 4 -> 0
+  39.295 touches 0 -> 4
+  39.372 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.372 touches 4 -> 0
+  39.389 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  39.389 touches 0 -> 4
+  39.389 touches 4 -> 0
+  39.406 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  39.406 touches 0 -> 4
+  39.406 touches 4 -> 0
+  39.423 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  39.423 touches 0 -> 4
+  39.423 touches 4 -> 0
+  39.431 touches 0 -> 4
+  39.439 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.439 touches 4 -> 0
+  39.447 touches 0 -> 4
+  39.456 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.456 touches 4 -> 0
+  39.473 touches 0 -> 4
+  39.473 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  39.473 touches 4 -> 0
+  39.479 touches 0 -> 4
+  39.539 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  39.539 touches 4 -> 0
+  39.556 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  39.556 touches 0 -> 4
+  39.556 touches 4 -> 0
+  39.567 touches 0 -> 4
+  39.572 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  39.572 touches 4 -> 0
+  39.574 touches 0 -> 4
+  39.589 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  39.590 touches 4 -> 0
+  39.591 touches 0 -> 4
+  39.710 touches 4 -> 2
+  39.758 touches 2 -> 1
+  39.822 touches 1 -> 0
+  39.822 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  39.838 touches 0 -> 1
+  40.500 touches 1 -> 0
+  40.900 touches 0 -> 1
+  40.946 other gesture subtype=34
+  40.948 other gesture subtype=34
+  41.030 other gesture subtype=34
+  41.030 other gesture subtype=34
+  41.147 touches 1 -> 0
+  41.325 touches 0 -> 1
+  41.666 touches 1 -> 0
+  41.849 touches 0 -> 1
+  42.073 touches 1 -> 0
+  42.264 touches 0 -> 1
+  42.292 touches 1 -> 4
+  42.622 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  42.623 touches 4 -> 0
+  42.623 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  42.623 touches 0 -> 4
+  42.623 touches 4 -> 0
+  42.623 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.623 touches 0 -> 4
+  42.624 touches 4 -> 0
+  42.667 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.667 touches 0 -> 4
+  42.667 touches 4 -> 0
+  42.668 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.668 touches 0 -> 4
+  42.668 touches 4 -> 0
+  42.705 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.705 touches 0 -> 4
+  42.705 touches 4 -> 0
+  42.713 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.713 touches 0 -> 4
+  42.713 touches 4 -> 0
+  42.718 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.718 touches 0 -> 4
+  42.718 touches 4 -> 0
+  42.732 touches 0 -> 4
+  42.732 touches 4 -> 0
+  42.732 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.746 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  42.746 touches 0 -> 4
+  42.746 touches 4 -> 0
+  42.756 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  42.756 touches 0 -> 4
+  42.756 touches 4 -> 0
+  42.775 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  42.775 touches 0 -> 4
+  42.775 touches 4 -> 0
+  42.791 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.791 touches 0 -> 4
+  42.791 touches 4 -> 0
+  42.807 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.807 touches 0 -> 4
+  42.807 touches 4 -> 0
+  42.824 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.824 touches 0 -> 4
+  42.825 touches 4 -> 0
+  42.841 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.841 touches 0 -> 4
+  42.841 touches 4 -> 0
+  42.857 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  42.857 touches 0 -> 4
+  42.857 touches 4 -> 0
+  42.873 touches 0 -> 4
+  42.873 touches 4 -> 0
+  42.873 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  42.889 touches 0 -> 4
+  42.889 touches 4 -> 0
+  42.890 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.906 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  42.906 touches 0 -> 4
+  42.906 touches 4 -> 0
+  42.925 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  42.925 touches 0 -> 4
+  42.925 touches 4 -> 0
+  42.941 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  42.941 touches 0 -> 4
+  42.942 touches 4 -> 0
+  42.956 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.957 touches 0 -> 4
+  42.957 touches 4 -> 0
+  42.972 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.972 touches 0 -> 4
+  42.973 touches 4 -> 0
+  42.990 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  42.990 touches 0 -> 4
+  42.991 touches 4 -> 0
+  43.007 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.007 touches 0 -> 4
+  43.007 touches 4 -> 0
+  43.023 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.023 touches 0 -> 4
+  43.024 touches 4 -> 0
+  43.040 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.040 touches 0 -> 4
+  43.041 touches 4 -> 0
+  43.057 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.057 touches 0 -> 4
+  43.057 touches 4 -> 0
+  43.073 touches 0 -> 4
+  43.073 touches 4 -> 0
+  43.073 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.090 touches 0 -> 4
+  43.090 touches 4 -> 0
+  43.091 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.107 touches 0 -> 4
+  43.108 touches 4 -> 0
+  43.108 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.124 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  43.125 touches 0 -> 4
+  43.125 touches 4 -> 0
+  43.141 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  43.141 touches 0 -> 4
+  43.141 touches 4 -> 0
+  43.158 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  43.158 touches 0 -> 4
+  43.158 touches 4 -> 0
+  43.173 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  43.173 touches 0 -> 4
+  43.173 touches 4 -> 0
+  43.189 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  43.189 touches 0 -> 4
+  43.189 touches 4 -> 0
+  43.199 touches 0 -> 4
+  43.207 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=4)
+  43.207 touches 4 -> 0
+  43.207 touches 0 -> 4
+  43.222 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  43.223 touches 4 -> 0
+  43.223 touches 0 -> 4
+  44.123 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  44.123 touches 4 -> 0
+  44.139 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  44.139 touches 0 -> 4
+  44.139 touches 4 -> 0
+  44.168 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  44.168 touches 0 -> 4
+  44.168 touches 4 -> 0
+  44.181 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  44.181 touches 0 -> 4
+  44.181 touches 4 -> 0
+  44.207 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.207 touches 0 -> 4
+  44.207 touches 4 -> 0
+  44.230 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  44.230 touches 0 -> 4
+  44.231 touches 4 -> 0
+  44.232 touches 0 -> 4
+  44.232 touches 4 -> 0
+  44.232 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  44.244 touches 0 -> 4
+  44.245 touches 4 -> 0
+  44.245 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  44.267 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  44.267 touches 0 -> 4
+  44.267 touches 4 -> 0
+  44.278 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  44.278 touches 0 -> 4
+  44.278 touches 4 -> 0
+  44.290 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  44.290 touches 0 -> 4
+  44.291 touches 4 -> 0
+  44.307 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  44.307 touches 0 -> 4
+  44.307 touches 4 -> 0
+  44.323 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  44.323 touches 0 -> 4
+  44.324 touches 4 -> 0
+  44.340 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  44.340 touches 0 -> 4
+  44.340 touches 4 -> 0
+  44.356 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  44.357 touches 0 -> 4
+  44.357 touches 4 -> 0
+  44.373 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  44.373 touches 0 -> 4
+  44.373 touches 4 -> 0
+  44.391 touches 0 -> 4
+  44.391 touches 4 -> 0
+  44.391 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  44.407 touches 0 -> 4
+  44.407 touches 4 -> 0
+  44.407 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  44.424 touches 0 -> 4
+  44.424 touches 4 -> 0
+  44.424 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.440 touches 0 -> 4
+  44.441 touches 4 -> 0
+  44.441 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.457 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.458 touches 0 -> 4
+  44.458 touches 4 -> 0
+  44.473 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.473 touches 0 -> 4
+  44.474 touches 4 -> 0
+  44.490 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.490 touches 0 -> 4
+  44.490 touches 4 -> 0
+  44.507 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.507 touches 0 -> 4
+  44.510 touches 4 -> 0
+  44.523 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.523 touches 0 -> 4
+  44.524 touches 4 -> 0
+  44.543 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.543 touches 0 -> 4
+  44.543 touches 4 -> 0
+  44.557 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.557 touches 0 -> 4
+  44.557 touches 4 -> 0
+  44.573 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.573 touches 0 -> 4
+  44.574 touches 4 -> 0
+  44.590 touches 0 -> 4
+  44.590 touches 4 -> 0
+  44.590 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  44.606 touches 0 -> 4
+  44.607 touches 4 -> 0
+  44.607 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  44.623 touches 0 -> 4
+  44.624 touches 4 -> 0
+  44.624 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.641 touches 0 -> 4
+  44.641 touches 4 -> 0
+  44.641 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.659 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.659 touches 0 -> 4
+  44.659 touches 4 -> 0
+  44.673 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.673 touches 0 -> 4
+  44.674 touches 4 -> 0
+  44.690 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.690 touches 0 -> 4
+  44.691 touches 4 -> 0
+  44.707 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.707 touches 0 -> 4
+  44.707 touches 4 -> 0
+  44.724 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.724 touches 0 -> 4
+  44.724 touches 4 -> 0
+  44.740 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.740 touches 0 -> 4
+  44.741 touches 4 -> 0
+  44.757 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.757 touches 0 -> 4
+  44.757 touches 4 -> 0
+  44.774 touches 0 -> 4
+  44.774 touches 4 -> 0
+  44.774 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  44.790 touches 0 -> 4
+  44.791 touches 4 -> 0
+  44.791 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  44.800 touches 0 -> 4
+  44.807 touches 4 -> 0
+  44.807 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  44.811 touches 0 -> 4
+  44.824 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  44.825 touches 4 -> 0
+  44.827 touches 0 -> 4
+  44.840 touches 4 -> 0
+  44.843 touches 0 -> 4
+  44.892 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  44.893 touches 4 -> 0
+  44.908 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  44.908 touches 0 -> 4
+  44.908 touches 4 -> 0
+  44.927 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  44.928 touches 0 -> 4
+  44.928 touches 4 -> 0
+  44.954 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  44.954 touches 0 -> 4
+  44.954 touches 4 -> 0
+  44.969 touches 0 -> 4
+  44.969 touches 4 -> 0
+  44.969 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  44.984 touches 0 -> 4
+  44.984 touches 4 -> 0
+  44.984 scroll  phase=2 momentum=0 dx=7 dy=-1 (touches=0)
+  45.001 touches 0 -> 4
+  45.001 touches 4 -> 0
+  45.001 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  45.018 touches 0 -> 4
+  45.019 touches 4 -> 0
+  45.019 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  45.034 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.034 touches 0 -> 4
+  45.034 touches 4 -> 0
+  45.046 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.046 touches 0 -> 4
+  45.046 touches 4 -> 0
+  45.069 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.069 touches 0 -> 4
+  45.069 touches 4 -> 0
+  45.081 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.081 touches 0 -> 4
+  45.081 touches 4 -> 0
+  45.100 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.100 touches 0 -> 4
+  45.101 touches 4 -> 0
+  45.118 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.118 touches 0 -> 4
+  45.118 touches 4 -> 0
+  45.134 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.134 touches 0 -> 4
+  45.134 touches 4 -> 0
+  45.151 touches 0 -> 4
+  45.151 touches 4 -> 0
+  45.151 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.167 touches 0 -> 4
+  45.167 touches 4 -> 0
+  45.167 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.178 touches 0 -> 4
+  45.178 touches 4 -> 0
+  45.178 scroll  phase=2 momentum=0 dx=4 dy=-2 (touches=0)
+  45.189 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.189 touches 0 -> 4
+  45.189 touches 4 -> 0
+  45.206 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.206 touches 0 -> 4
+  45.207 touches 4 -> 0
+  45.222 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.223 touches 0 -> 4
+  45.223 touches 4 -> 0
+  45.239 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.239 touches 0 -> 4
+  45.239 touches 4 -> 0
+  45.257 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  45.257 touches 0 -> 4
+  45.257 touches 4 -> 0
+  45.272 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.273 touches 0 -> 4
+  45.273 touches 4 -> 0
+  45.289 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.289 touches 0 -> 4
+  45.290 touches 4 -> 0
+  45.306 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  45.306 touches 0 -> 4
+  45.306 touches 4 -> 0
+  45.322 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.323 touches 0 -> 4
+  45.323 touches 4 -> 0
+  45.339 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.339 touches 0 -> 4
+  45.339 touches 4 -> 0
+  45.356 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.356 touches 0 -> 4
+  45.356 touches 4 -> 0
+  45.372 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.372 touches 0 -> 4
+  45.373 touches 4 -> 0
+  45.389 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.389 touches 0 -> 4
+  45.389 touches 4 -> 0
+  45.405 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.406 touches 0 -> 4
+  45.406 touches 4 -> 0
+  45.422 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.422 touches 0 -> 4
+  45.423 touches 4 -> 0
+  45.439 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.439 touches 0 -> 4
+  45.440 touches 4 -> 0
+  45.456 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.456 touches 0 -> 4
+  45.456 touches 4 -> 0
+  45.472 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.472 touches 0 -> 4
+  45.473 touches 4 -> 0
+  45.489 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  45.489 touches 0 -> 4
+  45.489 touches 4 -> 0
+  45.506 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  45.506 touches 0 -> 4
+  45.506 touches 4 -> 0
+  45.522 touches 0 -> 4
+  45.523 touches 4 -> 0
+  45.523 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  45.531 touches 0 -> 4
+  45.539 touches 4 -> 0
+  45.539 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  45.545 touches 0 -> 4
+  45.658 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  45.658 touches 4 -> 0
+  45.675 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  45.675 touches 0 -> 4
+  45.675 touches 4 -> 0
+  45.692 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+  45.692 touches 0 -> 4
+  45.692 touches 4 -> 0
+  45.708 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+  45.708 touches 0 -> 4
+  45.709 touches 4 -> 0
+  45.725 touches 0 -> 4
+  45.725 touches 4 -> 0
+  45.726 scroll  phase=2 momentum=0 dx=-5 dy=0 (touches=0)
+  45.741 touches 0 -> 4
+  45.741 touches 4 -> 0
+  45.741 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  45.765 touches 0 -> 4
+  45.765 touches 4 -> 0
+  45.765 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  45.774 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  45.774 touches 0 -> 4
+  45.774 touches 4 -> 0
+  45.790 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  45.790 touches 0 -> 4
+  45.790 touches 4 -> 0
+  45.807 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  45.807 touches 0 -> 4
+  45.807 touches 4 -> 0
+  45.824 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  45.824 touches 0 -> 4
+  45.824 touches 4 -> 0
+  45.840 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  45.840 touches 0 -> 4
+  45.840 touches 4 -> 0
+  45.857 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  45.857 touches 0 -> 4
+  45.857 touches 4 -> 0
+  45.873 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.873 touches 0 -> 4
+  45.873 touches 4 -> 0
+  45.890 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.891 touches 0 -> 4
+  45.891 touches 4 -> 0
+  45.906 touches 0 -> 4
+  45.907 touches 4 -> 0
+  45.907 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.923 touches 0 -> 4
+  45.923 touches 4 -> 0
+  45.923 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.940 touches 0 -> 4
+  45.940 touches 4 -> 0
+  45.940 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.957 touches 0 -> 4
+  45.957 touches 4 -> 0
+  45.957 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.973 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.973 touches 0 -> 4
+  45.974 touches 4 -> 0
+  45.990 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  45.990 touches 0 -> 4
+  45.991 touches 4 -> 0
+  46.009 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.009 touches 0 -> 4
+  46.010 touches 4 -> 0
+  46.024 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.024 touches 0 -> 4
+  46.024 touches 4 -> 0
+  46.042 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  46.042 touches 0 -> 4
+  46.043 touches 4 -> 0
+  46.057 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.057 touches 0 -> 4
+  46.057 touches 4 -> 0
+  46.073 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  46.073 touches 0 -> 4
+  46.073 touches 4 -> 0
+  46.090 touches 0 -> 4
+  46.090 touches 4 -> 0
+  46.090 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.107 touches 0 -> 4
+  46.107 touches 4 -> 0
+  46.107 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.123 touches 0 -> 4
+  46.124 touches 4 -> 0
+  46.124 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.140 touches 0 -> 4
+  46.140 touches 4 -> 0
+  46.140 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.157 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.157 touches 0 -> 4
+  46.158 touches 4 -> 0
+  46.173 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.174 touches 0 -> 4
+  46.174 touches 4 -> 0
+  46.190 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.190 touches 0 -> 4
+  46.191 touches 4 -> 0
+  46.206 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.206 touches 0 -> 4
+  46.207 touches 4 -> 0
+  46.223 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  46.223 touches 0 -> 4
+  46.224 touches 4 -> 0
+  46.240 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.240 touches 0 -> 4
+  46.240 touches 4 -> 0
+  46.257 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  46.257 touches 0 -> 4
+  46.258 touches 4 -> 0
+  46.274 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  46.274 touches 0 -> 4
+  46.274 touches 4 -> 0
+  46.290 touches 0 -> 4
+  46.291 touches 4 -> 0
+  46.291 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  46.307 touches 0 -> 4
+  46.307 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  46.308 touches 4 -> 0
+  46.312 touches 0 -> 4
+  46.324 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  46.324 touches 4 -> 0
+  46.327 touches 0 -> 4
+  46.425 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  46.426 touches 4 -> 0
+  46.441 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  46.442 touches 0 -> 4
+  46.442 touches 4 -> 0
+  46.460 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  46.460 touches 0 -> 4
+  46.460 touches 4 -> 0
+  46.491 touches 0 -> 4
+  46.494 touches 4 -> 0
+  46.494 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  46.495 touches 0 -> 4
+  46.495 touches 4 -> 0
+  46.495 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  46.521 touches 0 -> 4
+  46.521 touches 4 -> 0
+  46.521 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  46.537 touches 0 -> 4
+  46.537 touches 4 -> 0
+  46.538 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  46.551 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  46.551 touches 0 -> 4
+  46.552 touches 4 -> 0
+  46.560 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  46.560 touches 0 -> 4
+  46.560 touches 4 -> 0
+  46.584 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  46.584 touches 0 -> 4
+  46.584 touches 4 -> 0
+  46.600 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  46.600 touches 0 -> 4
+  46.601 touches 4 -> 0
+  46.618 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  46.618 touches 0 -> 4
+  46.618 touches 4 -> 0
+  46.629 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.629 touches 0 -> 4
+  46.629 touches 4 -> 0
+  46.640 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.640 touches 0 -> 4
+  46.640 touches 4 -> 0
+  46.657 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.657 touches 0 -> 4
+  46.657 touches 4 -> 0
+  46.673 touches 0 -> 4
+  46.673 touches 4 -> 0
+  46.673 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  46.690 touches 0 -> 4
+  46.690 touches 4 -> 0
+  46.690 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  46.707 touches 0 -> 4
+  46.707 touches 4 -> 0
+  46.707 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  46.723 touches 0 -> 4
+  46.724 touches 4 -> 0
+  46.724 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  46.740 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.740 touches 0 -> 4
+  46.740 touches 4 -> 0
+  46.757 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.757 touches 0 -> 4
+  46.758 touches 4 -> 0
+  46.773 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.773 touches 0 -> 4
+  46.773 touches 4 -> 0
+  46.789 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.790 touches 0 -> 4
+  46.790 touches 4 -> 0
+  46.806 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.806 touches 0 -> 4
+  46.806 touches 4 -> 0
+  46.822 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.822 touches 0 -> 4
+  46.823 touches 4 -> 0
+  46.839 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  46.839 touches 0 -> 4
+  46.840 touches 4 -> 0
+  46.856 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.856 touches 0 -> 4
+  46.856 touches 4 -> 0
+  46.873 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.873 touches 0 -> 4
+  46.873 touches 4 -> 0
+  46.889 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.889 touches 0 -> 4
+  46.890 touches 4 -> 0
+  46.905 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.906 touches 0 -> 4
+  46.906 touches 4 -> 0
+  46.922 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.923 touches 0 -> 4
+  46.923 touches 4 -> 0
+  46.939 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.939 touches 0 -> 4
+  46.940 touches 4 -> 0
+  46.956 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  46.956 touches 0 -> 4
+  46.956 touches 4 -> 0
+  46.972 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  46.973 touches 0 -> 4
+  46.973 touches 4 -> 0
+  46.989 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  46.989 touches 0 -> 4
+  46.989 touches 4 -> 0
+  46.998 touches 0 -> 4
+  47.006 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=4)
+  47.006 touches 4 -> 0
+  47.014 touches 0 -> 4
+  47.022 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=4)
+  47.023 touches 4 -> 0
+  47.039 touches 0 -> 4
+  47.040 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  47.040 touches 4 -> 0
+  47.058 touches 0 -> 4
+  47.193 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  47.193 touches 4 -> 0
+  47.193 touches 0 -> 4
+  47.208 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  47.209 touches 4 -> 0
+  47.225 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  47.225 touches 0 -> 4
+  47.225 touches 4 -> 0
+  47.241 touches 0 -> 4
+  47.241 touches 4 -> 0
+  47.241 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  47.259 touches 0 -> 4
+  47.260 touches 4 -> 0
+  47.260 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+  47.276 touches 0 -> 4
+  47.277 touches 4 -> 0
+  47.277 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  47.292 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  47.292 touches 0 -> 4
+  47.292 touches 4 -> 0
+  47.315 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  47.315 touches 0 -> 4
+  47.316 touches 4 -> 0
+  47.331 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  47.331 touches 0 -> 4
+  47.331 touches 4 -> 0
+  47.342 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  47.342 touches 0 -> 4
+  47.342 touches 4 -> 0
+  47.358 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  47.358 touches 0 -> 4
+  47.358 touches 4 -> 0
+  47.376 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  47.376 touches 0 -> 4
+  47.377 touches 4 -> 0
+  47.391 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  47.391 touches 0 -> 4
+  47.392 touches 4 -> 0
+  47.407 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  47.408 touches 0 -> 4
+  47.408 touches 4 -> 0
+  47.424 touches 0 -> 4
+  47.424 touches 4 -> 0
+  47.425 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  47.440 touches 0 -> 4
+  47.440 touches 4 -> 0
+  47.440 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.456 touches 0 -> 4
+  47.457 touches 4 -> 0
+  47.457 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.473 touches 0 -> 4
+  47.474 touches 4 -> 0
+  47.474 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.495 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.496 touches 0 -> 4
+  47.496 touches 4 -> 0
+  47.507 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.507 touches 0 -> 4
+  47.507 touches 4 -> 0
+  47.523 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.523 touches 0 -> 4
+  47.524 touches 4 -> 0
+  47.540 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  47.540 touches 0 -> 4
+  47.540 touches 4 -> 0
+  47.593 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  47.593 touches 0 -> 4
+  47.594 touches 4 -> 0
+  47.594 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  47.594 touches 0 -> 4
+  47.594 touches 4 -> 0
+  47.594 touches 0 -> 4
+  47.595 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  47.595 touches 4 -> 0
+  47.606 touches 0 -> 4
+  47.607 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  47.607 touches 4 -> 0
+  47.613 touches 0 -> 4
+  47.625 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  47.625 touches 4 -> 0
+  47.629 touches 0 -> 4
+  47.689 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  47.690 touches 4 -> 0
+  47.706 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  47.706 touches 0 -> 4
+  47.706 touches 4 -> 0
+  47.726 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  47.726 touches 0 -> 4
+  47.727 touches 4 -> 0
+  47.756 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  47.756 touches 0 -> 4
+  47.756 touches 4 -> 0
+  47.766 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  47.766 touches 0 -> 4
+  47.767 touches 4 -> 0
+  47.785 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  47.785 touches 0 -> 4
+  47.785 touches 4 -> 0
+  47.799 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  47.799 touches 0 -> 4
+  47.799 touches 4 -> 0
+  47.814 touches 0 -> 4
+  47.814 touches 4 -> 0
+  47.814 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  47.823 touches 0 -> 4
+  47.823 touches 4 -> 0
+  47.823 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  47.840 touches 0 -> 4
+  47.841 touches 4 -> 0
+  47.841 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  47.856 touches 0 -> 4
+  47.857 touches 4 -> 0
+  47.857 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  47.874 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  47.874 touches 0 -> 4
+  47.874 touches 4 -> 0
+  47.891 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  47.891 touches 0 -> 4
+  47.891 touches 4 -> 0
+  47.906 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  47.906 touches 0 -> 4
+  47.907 touches 4 -> 0
+  47.923 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  47.923 touches 0 -> 4
+  47.924 touches 4 -> 0
+  47.940 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  47.940 touches 0 -> 4
+  47.940 touches 4 -> 0
+  47.957 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  47.957 touches 0 -> 4
+  47.957 touches 4 -> 0
+  47.973 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  47.973 touches 0 -> 4
+  47.973 touches 4 -> 0
+  47.990 touches 0 -> 4
+  47.990 touches 4 -> 0
+  47.990 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.006 touches 0 -> 4
+  48.007 touches 4 -> 0
+  48.007 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.023 touches 0 -> 4
+  48.024 touches 4 -> 0
+  48.024 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  48.033 touches 0 -> 4
+  48.040 touches 4 -> 0
+  48.040 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  48.052 touches 0 -> 4
+  48.057 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  48.057 touches 4 -> 0
+  48.060 touches 0 -> 4
+  48.072 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  48.073 touches 4 -> 0
+  48.089 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  48.090 touches 0 -> 4
+  48.090 touches 4 -> 0
+  48.106 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.106 touches 0 -> 4
+  48.106 touches 4 -> 0
+  48.124 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.124 touches 0 -> 4
+  48.124 touches 4 -> 0
+  48.148 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.148 touches 0 -> 4
+  48.149 touches 4 -> 0
+  48.161 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  48.161 touches 0 -> 4
+  48.161 touches 4 -> 0
+  48.178 touches 0 -> 4
+  48.179 touches 4 -> 0
+  48.179 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  48.191 touches 0 -> 4
+  48.191 touches 4 -> 0
+  48.191 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  48.207 touches 0 -> 4
+  48.207 touches 4 -> 0
+  48.207 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  48.224 touches 0 -> 4
+  48.224 touches 4 -> 0
+  48.225 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.240 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.240 touches 0 -> 4
+  48.240 touches 4 -> 0
+  48.256 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.256 touches 0 -> 4
+  48.256 touches 4 -> 0
+  48.272 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.272 touches 0 -> 4
+  48.272 touches 4 -> 0
+  48.289 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.289 touches 0 -> 4
+  48.290 touches 4 -> 0
+  48.306 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.306 touches 0 -> 4
+  48.307 touches 4 -> 0
+  48.323 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.323 touches 0 -> 4
+  48.323 touches 4 -> 0
+  48.331 touches 0 -> 4
+  48.339 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  48.340 touches 4 -> 0
+  48.356 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  48.356 touches 0 -> 4
+  48.356 touches 4 -> 0
+  48.375 touches 0 -> 4
+  48.375 touches 4 -> 0
+  48.375 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.390 touches 0 -> 4
+  48.391 touches 4 -> 0
+  48.391 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  48.408 touches 0 -> 4
+  48.411 touches 4 -> 0
+  48.412 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.424 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.424 touches 0 -> 4
+  48.424 touches 4 -> 0
+  48.441 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.441 touches 0 -> 4
+  48.441 touches 4 -> 0
+  48.457 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.457 touches 0 -> 4
+  48.458 touches 4 -> 0
+  48.474 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.474 touches 0 -> 4
+  48.475 touches 4 -> 0
+  48.491 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  48.491 touches 0 -> 4
+  48.491 touches 4 -> 0
+  48.508 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  48.760 touches 0 -> 1
+  49.081 touches 1 -> 0
+  49.225 touches 0 -> 1
+  49.416 touches 1 -> 0
+  49.552 touches 0 -> 1
+  49.584 touches 1 -> 2
+  49.608 touches 2 -> 3
+  49.632 touches 3 -> 4
+  49.720 scroll  phase=1 momentum=0 dx=-2 dy=1 (touches=4)
+  49.720 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  49.720 touches 4 -> 0
+  49.720 touches 0 -> 4
+  49.720 touches 4 -> 0
+  49.744 touches 0 -> 4
+  49.744 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=4)
+  49.745 touches 4 -> 0
+  49.745 touches 0 -> 4
+  49.745 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  49.745 touches 4 -> 0
+  49.777 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  49.777 touches 0 -> 4
+  49.777 touches 4 -> 0
+  49.783 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  49.783 touches 0 -> 4
+  49.783 touches 4 -> 0
+  49.799 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  49.799 touches 0 -> 4
+  49.799 touches 4 -> 0
+  49.832 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  49.832 touches 0 -> 4
+  49.832 touches 4 -> 0
+  49.851 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  49.851 touches 0 -> 4
+  49.851 touches 4 -> 0
+  49.867 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  49.867 touches 0 -> 4
+  49.867 touches 4 -> 0
+  49.883 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  49.883 touches 0 -> 4
+  49.883 touches 4 -> 0
+  49.888 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  49.888 touches 0 -> 4
+  49.888 touches 4 -> 0
+  49.889 touches 0 -> 4
+  49.889 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  49.889 touches 4 -> 0
+  49.895 touches 0 -> 4
+  50.139 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  50.140 touches 4 -> 0
+  50.160 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  50.160 touches 0 -> 4
+  50.160 touches 4 -> 0
+  50.190 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  50.190 touches 0 -> 4
+  50.190 touches 4 -> 0
+  50.204 scroll  phase=2 momentum=0 dx=5 dy=1 (touches=0)
+  50.204 touches 0 -> 4
+  50.205 touches 4 -> 0
+  50.221 scroll  phase=2 momentum=0 dx=6 dy=1 (touches=0)
+  50.221 touches 0 -> 4
+  50.222 touches 4 -> 0
+  50.225 scroll  phase=2 momentum=0 dx=5 dy=1 (touches=0)
+  50.225 touches 0 -> 4
+  50.225 touches 4 -> 0
+  50.258 scroll  phase=2 momentum=0 dx=5 dy=0 (touches=0)
+  50.258 touches 0 -> 4
+  50.259 touches 4 -> 0
+  50.259 touches 0 -> 4
+  50.259 touches 4 -> 0
+  50.260 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  50.283 touches 0 -> 4
+  50.284 touches 4 -> 0
+  50.284 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  50.301 touches 0 -> 4
+  50.301 touches 4 -> 0
+  50.301 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  50.317 touches 0 -> 4
+  50.318 touches 4 -> 0
+  50.318 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  50.318 touches 0 -> 4
+  50.335 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  50.335 touches 4 -> 0
+  50.335 touches 0 -> 4
+  50.340 touches 4 -> 0
+  50.343 touches 0 -> 4
+  50.356 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  50.356 touches 4 -> 0
+  50.372 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  50.373 touches 0 -> 4
+  50.373 touches 4 -> 0
+  50.389 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  50.389 touches 0 -> 4
+  50.390 touches 4 -> 0
+  50.408 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.408 touches 0 -> 4
+  50.408 touches 4 -> 0
+  50.423 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  50.423 touches 0 -> 4
+  50.423 touches 4 -> 0
+  50.440 scroll  phase=2 momentum=0 dx=7 dy=-2 (touches=0)
+  50.440 touches 0 -> 4
+  50.440 touches 4 -> 0
+  50.459 touches 0 -> 4
+  50.459 touches 4 -> 0
+  50.459 scroll  phase=2 momentum=0 dx=7 dy=-2 (touches=0)
+  50.476 touches 0 -> 4
+  50.476 touches 4 -> 0
+  50.476 scroll  phase=2 momentum=0 dx=9 dy=-2 (touches=0)
+  50.489 scroll  phase=2 momentum=0 dx=7 dy=-2 (touches=0)
+  50.489 touches 0 -> 4
+  50.489 touches 4 -> 0
+  50.507 scroll  phase=2 momentum=0 dx=7 dy=-2 (touches=0)
+  50.507 touches 0 -> 4
+  50.507 touches 4 -> 0
+  50.523 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  50.523 touches 0 -> 4
+  50.524 touches 4 -> 0
+  50.540 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  50.540 touches 0 -> 4
+  50.540 touches 4 -> 0
+  50.556 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  50.557 touches 0 -> 4
+  50.557 touches 4 -> 0
+  50.573 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  50.573 touches 0 -> 4
+  50.574 touches 4 -> 0
+  50.590 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.590 touches 0 -> 4
+  50.590 touches 4 -> 0
+  50.606 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.606 touches 0 -> 4
+  50.606 touches 4 -> 0
+  50.622 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.622 touches 0 -> 4
+  50.622 touches 4 -> 0
+  50.639 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  50.639 touches 0 -> 4
+  50.639 touches 4 -> 0
+  50.657 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.657 touches 0 -> 4
+  50.657 touches 4 -> 0
+  50.673 touches 0 -> 4
+  50.673 touches 4 -> 0
+  50.673 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.689 touches 0 -> 4
+  50.690 touches 4 -> 0
+  50.690 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  50.706 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  50.706 touches 0 -> 4
+  50.706 touches 4 -> 0
+  50.724 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  50.724 touches 0 -> 4
+  50.724 touches 4 -> 0
+  50.733 touches 0 -> 4
+  50.740 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  50.740 touches 4 -> 0
+  50.742 touches 0 -> 4
+  50.856 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  50.856 touches 4 -> 0
+  50.861 touches 0 -> 4
+  50.939 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  50.939 touches 4 -> 0
+  50.956 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  50.956 touches 0 -> 4
+  50.956 touches 4 -> 0
+  50.957 touches 0 -> 1
+  51.024 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=1)
+  51.024 touches 1 -> 3
+  51.024 touches 3 -> 0
+  51.025 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  51.077 touches 0 -> 1
+  51.380 touches 1 -> 0
+  51.542 touches 0 -> 1
+  51.807 touches 1 -> 0
+  52.009 touches 0 -> 1
+  52.026 touches 1 -> 3
+  52.027 touches 3 -> 4
+  52.232 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  52.232 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  52.232 touches 4 -> 0
+  52.232 touches 0 -> 4
+  52.232 touches 4 -> 0
+  52.232 touches 0 -> 4
+  52.253 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  52.253 touches 4 -> 0
+  52.256 touches 0 -> 4
+  52.267 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  52.267 touches 4 -> 0
+  52.279 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  52.279 touches 0 -> 4
+  52.279 touches 4 -> 0
+  52.305 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  52.305 touches 0 -> 4
+  52.306 touches 4 -> 0
+  52.312 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  52.312 touches 0 -> 4
+  52.312 touches 4 -> 0
+  52.338 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  52.338 touches 0 -> 4
+  52.339 touches 4 -> 0
+  52.339 touches 0 -> 4
+  52.347 touches 4 -> 0
+  52.347 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  52.361 touches 0 -> 4
+  52.362 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  52.362 touches 4 -> 0
+  52.362 touches 0 -> 4
+  52.374 touches 4 -> 0
+  52.378 touches 0 -> 4
+  52.406 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  52.406 touches 4 -> 0
+  52.410 touches 0 -> 4
+  52.422 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  52.423 touches 4 -> 0
+  52.426 touches 0 -> 4
+  52.792 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  52.792 touches 4 -> 0
+  52.793 touches 0 -> 4
+  52.809 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  52.809 touches 4 -> 0
+  52.810 touches 0 -> 4
+  52.824 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  52.825 touches 4 -> 0
+  52.840 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  52.840 touches 0 -> 4
+  52.840 touches 4 -> 0
+  52.859 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  52.859 touches 0 -> 4
+  52.859 touches 4 -> 0
+  52.877 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  52.877 touches 0 -> 4
+  52.878 touches 4 -> 0
+  52.903 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  52.903 touches 0 -> 4
+  52.903 touches 4 -> 0
+  52.918 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  52.918 touches 0 -> 4
+  52.918 touches 4 -> 0
+  52.935 touches 0 -> 4
+  52.935 touches 4 -> 0
+  52.935 scroll  phase=2 momentum=0 dx=6 dy=-1 (touches=0)
+  52.949 touches 0 -> 4
+  52.950 touches 4 -> 0
+  52.950 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  52.958 touches 0 -> 4
+  52.958 touches 4 -> 0
+  52.958 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  52.974 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  52.974 touches 0 -> 4
+  52.974 touches 4 -> 0
+  52.990 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  52.990 touches 0 -> 4
+  52.991 touches 4 -> 0
+  53.007 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  53.007 touches 0 -> 4
+  53.007 touches 4 -> 0
+  53.024 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.024 touches 0 -> 4
+  53.025 touches 4 -> 0
+  53.040 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  53.040 touches 0 -> 4
+  53.041 touches 4 -> 0
+  53.057 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.057 touches 0 -> 4
+  53.057 touches 4 -> 0
+  53.073 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.073 touches 0 -> 4
+  53.074 touches 4 -> 0
+  53.090 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.090 touches 0 -> 4
+  53.090 touches 4 -> 0
+  53.106 touches 0 -> 4
+  53.107 touches 4 -> 0
+  53.107 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  53.123 touches 0 -> 4
+  53.123 touches 4 -> 0
+  53.123 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.139 touches 0 -> 4
+  53.140 touches 4 -> 0
+  53.140 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  53.157 touches 0 -> 4
+  53.157 touches 4 -> 0
+  53.157 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.173 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  53.173 touches 0 -> 4
+  53.173 touches 4 -> 0
+  53.189 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  53.190 touches 0 -> 4
+  53.190 touches 4 -> 0
+  53.206 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.206 touches 0 -> 4
+  53.207 touches 4 -> 0
+  53.223 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  53.223 touches 0 -> 4
+  53.224 touches 4 -> 0
+  53.240 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.240 touches 0 -> 4
+  53.240 touches 4 -> 0
+  53.256 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.256 touches 0 -> 4
+  53.256 touches 4 -> 0
+  53.273 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.273 touches 0 -> 4
+  53.273 touches 4 -> 0
+  53.289 touches 0 -> 4
+  53.290 touches 4 -> 0
+  53.290 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.306 touches 0 -> 4
+  53.306 touches 4 -> 0
+  53.307 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  53.323 touches 0 -> 4
+  53.323 touches 4 -> 0
+  53.323 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.339 touches 0 -> 4
+  53.339 touches 4 -> 0
+  53.340 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.356 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.356 touches 0 -> 4
+  53.356 touches 4 -> 0
+  53.373 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  53.373 touches 0 -> 4
+  53.373 touches 4 -> 0
+  53.389 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.390 touches 0 -> 4
+  53.390 touches 4 -> 0
+  53.406 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.406 touches 0 -> 4
+  53.406 touches 4 -> 0
+  53.413 touches 0 -> 4
+  53.423 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  53.423 touches 4 -> 0
+  53.424 touches 0 -> 4
+  53.439 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  53.439 touches 4 -> 0
+  53.456 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  53.456 touches 0 -> 4
+  53.456 touches 4 -> 0
+  53.464 touches 0 -> 4
+  53.472 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  53.472 touches 4 -> 0
+  53.480 touches 0 -> 4
+  54.056 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  54.056 touches 4 -> 0
+  54.072 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  54.073 touches 0 -> 4
+  54.073 touches 4 -> 0
+  54.091 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  54.091 touches 0 -> 4
+  54.091 touches 4 -> 0
+  54.106 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  54.106 touches 0 -> 4
+  54.106 touches 4 -> 0
+  54.124 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  54.124 touches 0 -> 4
+  54.124 touches 4 -> 0
+  54.148 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  54.148 touches 0 -> 4
+  54.148 touches 4 -> 0
+  54.163 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  54.164 touches 0 -> 4
+  54.164 touches 4 -> 0
+  54.175 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  54.175 touches 0 -> 4
+  54.175 touches 4 -> 0
+  54.193 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  54.193 touches 0 -> 4
+  54.193 touches 4 -> 0
+  54.193 touches 0 -> 4
+  54.207 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=4)
+  54.207 touches 4 -> 0
+  54.207 touches 0 -> 4
+  54.224 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  54.225 touches 4 -> 0
+  54.230 touches 0 -> 4
+  54.241 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  54.241 touches 4 -> 0
+  54.246 touches 0 -> 4
+  54.430 touches 4 -> 1
+  54.446 touches 1 -> 0
+  54.456 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  54.673 touches 0 -> 1
+  55.038 touches 1 -> 0
+  55.124 touches 0 -> 1
+  55.148 touches 1 -> 2
+  55.223 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=2)
+  55.223 touches 2 -> 0
+  55.293 touches 0 -> 2
+  55.339 scroll  phase=8 momentum=0 dx=0 dy=0 (touches=2)
+  55.340 touches 2 -> 0
+  55.451 touches 0 -> 1
+  55.468 touches 1 -> 2
+  55.476 touches 2 -> 4
+  55.641 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  55.641 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  55.642 touches 4 -> 0
+  55.642 touches 0 -> 4
+  55.642 touches 4 -> 0
+  55.656 scroll  phase=2 momentum=0 dx=4 dy=0 (touches=0)
+  55.656 touches 0 -> 2
+  55.656 touches 2 -> 0
+  55.703 scroll  phase=2 momentum=0 dx=8 dy=0 (touches=0)
+  55.703 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  55.703 touches 0 -> 1
+  55.703 touches 1 -> 0
+  55.703 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=0)
+  55.708 scroll  phase=0 momentum=1 dx=7 dy=0 (touches=0)
+  55.708 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.710 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.727 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.743 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.760 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.777 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.793 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.809 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  55.826 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  55.843 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  55.860 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  55.877 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  55.893 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  55.910 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  55.927 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  55.944 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  55.955 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  55.955 touches 0 -> 1
+  56.186 touches 1 -> 0
+  56.314 touches 0 -> 1
+  56.690 touches 1 -> 2
+  56.697 touches 2 -> 1
+  56.727 other gesture subtype=34
+  56.729 other gesture subtype=34
+  56.737 other gesture subtype=34
+  56.745 other gesture subtype=34
+  56.752 other gesture subtype=34
+  56.795 other gesture subtype=34
+  56.795 other gesture subtype=34
+  56.795 other gesture subtype=34
+  56.795 other gesture subtype=34
+  56.796 other gesture subtype=34
+  56.800 other gesture subtype=34
+  56.813 other gesture subtype=34
+  56.830 other gesture subtype=34
+  56.866 touches 1 -> 0
+  56.978 touches 0 -> 1
+  57.056 touches 1 -> 0
+  69.092 touches 0 -> 1
+  69.268 touches 1 -> 0
+  69.468 touches 0 -> 1
+  69.659 touches 1 -> 0
+  69.834 touches 0 -> 1
+  70.034 touches 1 -> 0
+  70.322 touches 0 -> 1
+  70.497 touches 1 -> 0
+  70.681 touches 0 -> 1
+  70.697 touches 1 -> 4
+  70.941 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  70.941 touches 4 -> 0
+  70.951 touches 0 -> 4
+  70.984 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  70.984 touches 4 -> 0
+  70.994 touches 0 -> 4
+  71.004 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  71.004 touches 4 -> 0
+  71.015 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  71.015 touches 0 -> 4
+  71.015 touches 4 -> 0
+  71.023 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  71.023 touches 0 -> 4
+  71.024 touches 4 -> 0
+  71.032 touches 0 -> 4
+  71.039 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  71.040 touches 4 -> 0
+  71.056 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  71.056 touches 0 -> 4
+  71.056 touches 4 -> 0
+  71.128 touches 0 -> 4
+  71.306 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  71.307 touches 4 -> 0
+  71.323 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  71.323 touches 0 -> 4
+  71.324 touches 4 -> 0
+  71.345 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  71.346 touches 0 -> 4
+  71.346 touches 4 -> 0
+  71.361 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  71.361 touches 0 -> 4
+  71.361 touches 4 -> 0
+  71.380 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  71.380 touches 0 -> 4
+  71.381 touches 4 -> 0
+  71.397 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  71.397 touches 0 -> 4
+  71.397 touches 4 -> 0
+  71.412 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  71.412 touches 0 -> 4
+  71.412 touches 4 -> 0
+  71.424 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  71.424 touches 0 -> 4
+  71.424 touches 4 -> 0
+  71.440 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  71.440 touches 0 -> 4
+  71.440 touches 4 -> 0
+  71.457 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  71.458 touches 0 -> 4
+  71.458 touches 4 -> 0
+  71.476 touches 0 -> 4
+  71.476 touches 4 -> 0
+  71.476 scroll  phase=2 momentum=0 dx=2 dy=1 (touches=0)
+  71.490 touches 0 -> 4
+  71.490 touches 4 -> 0
+  71.491 scroll  phase=2 momentum=0 dx=1 dy=1 (touches=0)
+  71.506 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  71.506 touches 0 -> 4
+  71.507 touches 4 -> 0
+  71.523 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  71.524 touches 0 -> 4
+  71.524 touches 4 -> 0
+  71.540 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  71.540 touches 0 -> 4
+  71.540 touches 4 -> 0
+  71.559 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  71.559 touches 0 -> 4
+  71.559 touches 4 -> 0
+  71.575 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  71.575 touches 0 -> 4
+  71.575 touches 4 -> 0
+  71.590 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  71.590 touches 0 -> 4
+  71.590 touches 4 -> 0
+  71.606 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  71.607 touches 0 -> 4
+  71.607 touches 4 -> 0
+  71.623 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  71.623 touches 0 -> 4
+  71.623 touches 4 -> 0
+  71.642 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  71.642 touches 0 -> 4
+  71.642 touches 4 -> 0
+  71.642 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  71.838 touches 0 -> 1
+  72.040 touches 1 -> 0
+  72.262 touches 0 -> 1
+  72.381 touches 1 -> 0
+  72.725 touches 0 -> 1
+  72.908 touches 1 -> 0
+  73.108 touches 0 -> 1
+  73.116 touches 1 -> 3
+  73.124 touches 3 -> 4
+  73.440 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  73.441 touches 4 -> 0
+  73.443 touches 0 -> 4
+  73.723 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  73.723 touches 4 -> 0
+  73.740 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  73.740 touches 0 -> 4
+  73.740 touches 4 -> 0
+  73.757 scroll  phase=2 momentum=0 dx=-2 dy=0 (touches=0)
+  73.757 touches 0 -> 4
+  73.757 touches 4 -> 0
+  73.785 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  73.786 touches 0 -> 4
+  73.786 touches 4 -> 0
+  73.807 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  73.807 touches 0 -> 4
+  73.807 touches 4 -> 0
+  73.830 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  73.830 touches 0 -> 4
+  73.830 touches 4 -> 0
+  73.831 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  73.831 touches 0 -> 4
+  73.832 touches 4 -> 0
+  73.845 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  73.845 touches 0 -> 4
+  73.846 touches 4 -> 0
+  73.862 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  73.862 touches 0 -> 4
+  73.862 touches 4 -> 0
+  73.878 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  73.878 touches 0 -> 4
+  73.878 touches 4 -> 0
+  73.893 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  73.893 touches 0 -> 4
+  73.893 touches 4 -> 0
+  73.915 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  73.915 touches 0 -> 4
+  73.915 touches 4 -> 0
+  73.923 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  73.923 touches 0 -> 4
+  73.923 touches 4 -> 0
+  73.945 touches 0 -> 4
+  73.946 touches 4 -> 0
+  73.946 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  73.957 touches 0 -> 4
+  73.957 touches 4 -> 0
+  73.957 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  73.974 touches 0 -> 4
+  73.974 touches 4 -> 0
+  73.975 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  73.990 touches 0 -> 4
+  73.990 touches 4 -> 0
+  73.990 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  74.006 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.006 touches 0 -> 4
+  74.007 touches 4 -> 0
+  74.023 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  74.023 touches 0 -> 4
+  74.023 touches 4 -> 0
+  74.040 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  74.040 touches 0 -> 4
+  74.040 touches 4 -> 0
+  74.062 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.062 touches 0 -> 4
+  74.062 touches 4 -> 0
+  74.077 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.077 touches 0 -> 4
+  74.077 touches 4 -> 0
+  74.077 touches 0 -> 4
+  74.093 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.093 touches 4 -> 0
+  74.093 touches 0 -> 4
+  74.190 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  74.190 touches 4 -> 0
+  74.194 touches 0 -> 4
+  74.206 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  74.207 touches 4 -> 0
+  74.209 touches 0 -> 4
+  74.440 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.440 touches 4 -> 0
+  74.457 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.457 touches 0 -> 4
+  74.457 touches 4 -> 0
+  74.475 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.475 touches 0 -> 4
+  74.476 touches 4 -> 0
+  74.481 touches 0 -> 4
+  74.490 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.490 touches 4 -> 0
+  74.517 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.517 touches 0 -> 4
+  74.517 touches 4 -> 0
+  74.523 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.523 touches 0 -> 4
+  74.523 touches 4 -> 0
+  74.540 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.540 touches 0 -> 4
+  74.540 touches 4 -> 0
+  74.558 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.558 touches 0 -> 4
+  74.558 touches 4 -> 0
+  74.581 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  74.581 touches 0 -> 4
+  74.581 touches 4 -> 0
+  74.581 touches 0 -> 4
+  74.597 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.597 touches 4 -> 0
+  74.597 touches 0 -> 4
+  74.609 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.610 touches 4 -> 0
+  74.610 touches 0 -> 4
+  74.625 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  74.625 touches 4 -> 0
+  74.625 touches 0 -> 4
+  74.890 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  74.890 touches 4 -> 0
+  74.896 touches 0 -> 4
+  74.906 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  74.907 touches 4 -> 0
+  74.925 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  74.925 touches 0 -> 4
+  74.926 touches 4 -> 0
+  74.928 touches 0 -> 4
+  74.941 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  74.942 touches 4 -> 0
+  74.963 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  74.963 touches 0 -> 4
+  74.964 touches 4 -> 0
+  74.977 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  74.977 touches 0 -> 4
+  74.977 touches 4 -> 0
+  74.997 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  74.997 touches 0 -> 4
+  74.997 touches 4 -> 0
+  75.015 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.015 touches 0 -> 4
+  75.015 touches 4 -> 0
+  75.031 scroll  phase=2 momentum=0 dx=4 dy=-1 (touches=0)
+  75.031 touches 0 -> 4
+  75.031 touches 4 -> 0
+  75.047 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.047 touches 0 -> 4
+  75.047 touches 4 -> 0
+  75.063 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.063 touches 0 -> 4
+  75.063 touches 4 -> 0
+  75.078 touches 0 -> 4
+  75.078 touches 4 -> 0
+  75.078 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.092 touches 0 -> 4
+  75.092 touches 4 -> 0
+  75.092 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.106 touches 0 -> 4
+  75.106 touches 4 -> 0
+  75.106 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.123 touches 0 -> 4
+  75.123 touches 4 -> 0
+  75.123 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.140 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.140 touches 0 -> 4
+  75.140 touches 4 -> 0
+  75.156 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.156 touches 0 -> 4
+  75.157 touches 4 -> 0
+  75.173 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.173 touches 0 -> 4
+  75.173 touches 4 -> 0
+  75.189 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.189 touches 0 -> 4
+  75.190 touches 4 -> 0
+  75.206 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.206 touches 0 -> 4
+  75.206 touches 4 -> 0
+  75.223 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  75.223 touches 0 -> 4
+  75.223 touches 4 -> 0
+  75.240 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.240 touches 0 -> 4
+  75.240 touches 4 -> 0
+  75.257 touches 0 -> 4
+  75.257 touches 4 -> 0
+  75.257 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.275 touches 0 -> 4
+  75.275 touches 4 -> 0
+  75.275 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.291 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.291 touches 0 -> 4
+  75.291 touches 4 -> 0
+  75.307 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  75.307 touches 0 -> 4
+  75.307 touches 4 -> 0
+  75.323 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  75.323 touches 0 -> 4
+  75.323 touches 4 -> 0
+  75.335 touches 0 -> 4
+  75.340 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.340 touches 4 -> 0
+  75.351 touches 0 -> 4
+  75.359 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.359 touches 4 -> 0
+  75.359 touches 0 -> 4
+  75.373 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.374 touches 4 -> 0
+  75.390 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  75.390 touches 0 -> 4
+  75.390 touches 4 -> 0
+  75.399 touches 0 -> 4
+  75.406 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.406 touches 4 -> 0
+  75.423 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  75.423 touches 0 -> 4
+  75.423 touches 4 -> 0
+  75.440 scroll  phase=2 momentum=0 dx=1 dy=-1 (touches=0)
+  75.440 touches 0 -> 4
+  75.440 touches 4 -> 0
+  75.462 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.462 touches 0 -> 4
+  75.462 touches 4 -> 0
+  75.477 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.477 touches 0 -> 4
+  75.477 touches 4 -> 0
+  75.497 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.497 touches 0 -> 4
+  75.497 touches 4 -> 0
+  75.513 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.514 touches 0 -> 4
+  75.514 touches 4 -> 0
+  75.529 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  75.529 touches 0 -> 4
+  75.529 touches 4 -> 0
+  75.544 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  75.544 touches 0 -> 4
+  75.544 touches 4 -> 0
+  75.544 touches 0 -> 4
+  75.557 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.557 touches 4 -> 0
+  75.558 touches 0 -> 4
+  75.573 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  75.573 touches 4 -> 0
+  75.574 touches 0 -> 4
+  75.694 touches 4 -> 0
+  75.706 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  75.910 touches 0 -> 1
+  76.229 touches 1 -> 0
+  76.439 touches 0 -> 1
+  76.620 touches 1 -> 0
+  76.843 touches 0 -> 1
+  76.931 touches 1 -> 3
+  76.947 touches 3 -> 4
+  77.139 touches 4 -> 3
+  77.183 touches 3 -> 2
+  77.184 touches 2 -> 1
+  77.184 touches 1 -> 0
+  77.314 touches 0 -> 1
+  77.881 touches 1 -> 0
+  77.993 touches 0 -> 1
+  78.031 other gesture subtype=34
+  78.033 other gesture subtype=34
+  78.041 other gesture subtype=34
+  78.049 other gesture subtype=34
+  78.097 other gesture subtype=34
+  78.097 other gesture subtype=34
+  78.097 other gesture subtype=34
+  78.097 other gesture subtype=34
+  78.097 other gesture subtype=34
+  78.113 other gesture subtype=34
+  78.148 touches 1 -> 0
+  79.174 touches 0 -> 1
+  79.557 touches 1 -> 0
+  79.693 touches 0 -> 1
+  80.595 touches 1 -> 0
+  80.739 touches 0 -> 1
+  80.898 touches 1 -> 0
+  80.938 touches 0 -> 1
+  81.000 other gesture subtype=34
+  81.002 other gesture subtype=34
+  81.036 other gesture subtype=34
+  81.041 other gesture subtype=34
+  81.042 other gesture subtype=34
+  81.042 other gesture subtype=34
+  81.042 other gesture subtype=34
+  81.050 other gesture subtype=34
+  81.066 other gesture subtype=34
+  81.080 other gesture subtype=34
+  81.124 touches 1 -> 0
+  83.176 touches 0 -> 1
+  83.550 touches 1 -> 0
+  84.070 touches 0 -> 1
+  84.100 other gesture subtype=34
+  84.102 other gesture subtype=34
+  84.110 other gesture subtype=34
+  84.118 other gesture subtype=34
+  84.127 other gesture subtype=34
+  84.134 other gesture subtype=34
+  84.142 other gesture subtype=34
+  84.149 other gesture subtype=34
+  84.157 other gesture subtype=34
+  84.165 other gesture subtype=34
+  84.173 other gesture subtype=34
+  84.181 other gesture subtype=34
+  84.189 other gesture subtype=34
+  84.197 other gesture subtype=34
+  84.211 other gesture subtype=34
+  84.253 touches 1 -> 0
+  85.163 touches 0 -> 1
+  85.179 touches 1 -> 3
+  85.187 touches 3 -> 4
+  85.358 scroll  phase=1 momentum=0 dx=-3 dy=0 (touches=4)
+  85.358 touches 4 -> 0
+  85.373 touches 0 -> 4
+  85.374 touches 4 -> 0
+  85.374 scroll  phase=2 momentum=0 dx=-6 dy=0 (touches=0)
+  85.393 scroll  phase=2 momentum=0 dx=-9 dy=1 (touches=0)
+  85.393 touches 0 -> 4
+  85.394 touches 4 -> 0
+  85.407 touches 0 -> 4
+  85.407 touches 4 -> 0
+  85.408 scroll  phase=2 momentum=0 dx=-8 dy=1 (touches=0)
+  85.424 scroll  phase=2 momentum=0 dx=-8 dy=1 (touches=0)
+  85.424 touches 0 -> 4
+  85.425 touches 4 -> 0
+  85.441 scroll  phase=2 momentum=0 dx=-7 dy=1 (touches=0)
+  85.441 touches 0 -> 4
+  85.441 touches 4 -> 0
+  85.457 scroll  phase=2 momentum=0 dx=-6 dy=1 (touches=0)
+  85.457 touches 0 -> 4
+  85.458 touches 4 -> 0
+  85.474 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  85.474 touches 0 -> 4
+  85.475 touches 4 -> 0
+  85.492 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.492 touches 0 -> 4
+  85.492 touches 4 -> 0
+  85.509 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.509 touches 0 -> 4
+  85.509 touches 4 -> 0
+  85.525 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.525 touches 0 -> 4
+  85.525 touches 4 -> 0
+  85.541 touches 0 -> 4
+  85.542 touches 4 -> 0
+  85.542 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.558 touches 0 -> 4
+  85.558 touches 4 -> 0
+  85.558 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.575 touches 0 -> 4
+  85.575 touches 4 -> 0
+  85.576 scroll  phase=2 momentum=0 dx=-6 dy=2 (touches=0)
+  85.591 touches 0 -> 4
+  85.597 touches 4 -> 0
+  85.597 scroll  phase=2 momentum=0 dx=-5 dy=2 (touches=0)
+  85.607 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  85.607 touches 0 -> 4
+  85.607 touches 4 -> 0
+  85.627 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  85.627 touches 0 -> 4
+  85.628 touches 4 -> 0
+  85.641 scroll  phase=2 momentum=0 dx=-4 dy=2 (touches=0)
+  85.641 touches 0 -> 4
+  85.641 touches 4 -> 0
+  85.658 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.658 touches 0 -> 4
+  85.659 touches 4 -> 0
+  85.674 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.674 touches 0 -> 4
+  85.674 touches 4 -> 0
+  85.691 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.691 touches 0 -> 4
+  85.691 touches 4 -> 0
+  85.707 scroll  phase=2 momentum=0 dx=-2 dy=2 (touches=0)
+  85.707 touches 0 -> 4
+  85.707 touches 4 -> 0
+  85.724 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  85.724 touches 0 -> 4
+  85.724 touches 4 -> 0
+  85.740 touches 0 -> 4
+  85.740 touches 4 -> 0
+  85.741 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.756 touches 0 -> 4
+  85.756 touches 4 -> 0
+  85.757 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.775 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.775 touches 0 -> 4
+  85.775 touches 4 -> 0
+  85.792 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.792 touches 0 -> 4
+  85.792 touches 4 -> 0
+  85.807 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.807 touches 0 -> 4
+  85.807 touches 4 -> 0
+  85.824 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.824 touches 0 -> 4
+  85.824 touches 4 -> 0
+  85.844 scroll  phase=2 momentum=0 dx=-3 dy=2 (touches=0)
+  85.844 touches 0 -> 4
+  85.844 touches 4 -> 0
+  85.858 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  85.858 touches 0 -> 4
+  85.858 touches 4 -> 0
+  85.876 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  85.876 touches 0 -> 4
+  85.876 touches 4 -> 0
+  85.893 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  85.893 touches 0 -> 4
+  85.893 touches 4 -> 0
+  85.907 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  85.907 touches 0 -> 4
+  85.908 touches 4 -> 0
+  85.925 touches 0 -> 4
+  85.926 touches 4 -> 0
+  85.926 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  85.940 touches 0 -> 4
+  85.941 touches 4 -> 0
+  85.941 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=0)
+  85.959 touches 0 -> 4
+  85.959 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  85.960 touches 4 -> 0
+  85.962 touches 0 -> 4
+  85.976 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  85.977 touches 4 -> 0
+  85.985 touches 0 -> 4
+  86.023 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  86.023 touches 4 -> 0
+  86.025 touches 0 -> 4
+  86.040 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=4)
+  86.040 touches 4 -> 0
+  86.041 touches 0 -> 4
+  86.065 touches 4 -> 2
+  86.147 touches 2 -> 0
+  86.148 scroll  phase=2 momentum=0 dx=0 dy=1 (touches=0)
+  86.148 touches 0 -> 1
+  86.148 touches 1 -> 0
+  86.148 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  86.345 touches 0 -> 1
+  86.975 touches 1 -> 0
+  87.350 touches 0 -> 1
+  87.398 touches 1 -> 2
+  87.410 touches 2 -> 4
+  87.566 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=4)
+  87.567 touches 4 -> 0
+  87.583 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  87.583 touches 0 -> 4
+  87.583 touches 4 -> 0
+  87.596 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  87.596 touches 0 -> 4
+  87.596 touches 4 -> 0
+  87.612 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  87.612 touches 0 -> 4
+  87.612 touches 4 -> 0
+  87.631 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  87.631 touches 0 -> 4
+  87.631 touches 4 -> 0
+  87.647 touches 0 -> 4
+  87.647 touches 4 -> 0
+  87.647 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  87.654 touches 0 -> 4
+  87.654 touches 4 -> 0
+  87.654 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  87.663 touches 0 -> 4
+  87.664 touches 4 -> 0
+  87.664 scroll  phase=2 momentum=0 dx=-5 dy=1 (touches=0)
+  87.673 touches 0 -> 4
+  87.673 touches 4 -> 0
+  87.673 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  87.690 scroll  phase=2 momentum=0 dx=-3 dy=1 (touches=0)
+  87.690 touches 0 -> 4
+  87.691 touches 4 -> 0
+  87.707 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  87.707 touches 0 -> 4
+  87.707 touches 4 -> 0
+  87.723 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  87.723 touches 0 -> 4
+  87.724 touches 4 -> 0
+  87.735 touches 0 -> 4
+  87.740 scroll  phase=2 momentum=0 dx=-1 dy=1 (touches=4)
+  87.740 touches 4 -> 0
+  87.742 touches 0 -> 4
+  87.757 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=4)
+  87.757 touches 4 -> 0
+  87.765 touches 0 -> 4
+  87.885 touches 4 -> 3
+  87.893 touches 3 -> 2
+  87.901 touches 2 -> 1
+  87.917 touches 1 -> 0
+  87.938 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  88.493 touches 0 -> 1
+  88.524 touches 1 -> 4
+  88.799 touches 4 -> 0
+  88.799 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=0)
+  88.799 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  88.807 touches 0 -> 4
+  88.807 touches 4 -> 0
+  88.807 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  88.830 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  88.830 touches 0 -> 4
+  88.830 touches 4 -> 0
+  88.840 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  88.840 touches 0 -> 4
+  88.841 touches 4 -> 0
+  88.857 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  88.857 touches 0 -> 4
+  88.858 touches 4 -> 0
+  88.874 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  88.874 touches 0 -> 4
+  88.874 touches 4 -> 0
+  88.891 scroll  phase=2 momentum=0 dx=3 dy=-1 (touches=0)
+  88.891 touches 0 -> 4
+  88.891 touches 4 -> 0
+  88.907 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  88.907 touches 0 -> 4
+  88.908 touches 4 -> 0
+  88.924 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  88.924 touches 0 -> 4
+  88.924 touches 4 -> 0
+  88.941 touches 0 -> 4
+  88.941 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  88.942 touches 4 -> 0
+  88.965 touches 0 -> 4
+  88.965 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=4)
+  88.965 touches 4 -> 0
+  88.973 touches 0 -> 4
+  89.059 touches 4 -> 2
+  89.133 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=2)
+  89.133 touches 2 -> 0
+  89.266 touches 0 -> 1
+  89.524 touches 1 -> 0
+  89.826 touches 0 -> 1
+  89.876 touches 1 -> 3
+  89.881 touches 3 -> 4
+  90.030 touches 4 -> 3
+  90.035 touches 3 -> 2
+  90.053 touches 2 -> 0
+  90.527 touches 0 -> 1
+  90.551 touches 1 -> 2
+  90.560 touches 2 -> 4
+  90.651 scroll  phase=1 momentum=0 dx=-2 dy=0 (touches=4)
+  90.651 touches 4 -> 0
+  90.669 touches 0 -> 4
+  90.670 touches 4 -> 0
+  90.670 scroll  phase=2 momentum=0 dx=-1 dy=0 (touches=0)
+  90.682 touches 0 -> 4
+  90.682 touches 4 -> 0
+  90.682 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  90.701 touches 0 -> 4
+  90.702 touches 4 -> 0
+  90.702 scroll  phase=2 momentum=0 dx=-4 dy=1 (touches=0)
+  90.702 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  90.702 scroll  phase=1 momentum=0 dx=-3 dy=2 (touches=0)
+  90.702 scroll  phase=0 momentum=1 dx=-5 dy=0 (touches=0)
+  90.722 touches 0 -> 3
+  90.722 touches 3 -> 0
+  90.722 scroll  phase=2 momentum=0 dx=-2 dy=1 (touches=0)
+  90.724 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  90.724 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.730 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.747 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  90.764 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.780 scroll  phase=0 momentum=2 dx=-6 dy=0 (touches=0)
+  90.797 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.813 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.830 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.847 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.864 scroll  phase=0 momentum=2 dx=-5 dy=0 (touches=0)
+  90.881 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  90.897 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  90.913 scroll  phase=0 momentum=2 dx=-4 dy=0 (touches=0)
+  90.931 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  90.947 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  90.964 scroll  phase=0 momentum=2 dx=-3 dy=0 (touches=0)
+  90.980 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  90.997 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  91.014 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  91.031 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  91.047 scroll  phase=0 momentum=2 dx=-2 dy=0 (touches=0)
+  91.064 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.080 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.097 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.114 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.131 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.164 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.181 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.197 scroll  phase=0 momentum=2 dx=-1 dy=0 (touches=0)
+  91.214 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  91.278 touches 0 -> 4
+  91.441 touches 4 -> 2
+  91.442 touches 2 -> 1
+  91.451 touches 1 -> 0
+  91.781 touches 0 -> 1
+  91.797 touches 1 -> 2
+  91.813 touches 2 -> 4
+  92.024 scroll  phase=1 momentum=0 dx=2 dy=0 (touches=4)
+  92.024 touches 4 -> 3
+  92.024 touches 3 -> 0
+  92.024 scroll  phase=2 momentum=0 dx=2 dy=-1 (touches=0)
+  92.024 touches 0 -> 3
+  92.025 touches 3 -> 0
+  92.025 touches 0 -> 3
+  92.025 touches 3 -> 0
+  92.025 scroll  phase=2 momentum=0 dx=24 dy=-1 (touches=0)
+  92.026 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  92.026 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=0)
+  92.026 scroll  phase=0 momentum=1 dx=23 dy=0 (touches=0)
+  92.026 scroll  phase=0 momentum=2 dx=28 dy=0 (touches=0)
+  92.031 scroll  phase=0 momentum=2 dx=32 dy=0 (touches=0)
+  92.048 scroll  phase=0 momentum=2 dx=32 dy=0 (touches=0)
+  92.065 scroll  phase=0 momentum=2 dx=31 dy=0 (touches=0)
+  92.081 scroll  phase=0 momentum=2 dx=30 dy=0 (touches=0)
+  92.098 scroll  phase=0 momentum=2 dx=29 dy=0 (touches=0)
+  92.115 scroll  phase=0 momentum=2 dx=32 dy=0 (touches=0)
+  92.131 scroll  phase=0 momentum=2 dx=30 dy=0 (touches=0)
+  92.148 scroll  phase=0 momentum=2 dx=27 dy=0 (touches=0)
+  92.165 scroll  phase=0 momentum=2 dx=24 dy=0 (touches=0)
+  92.181 scroll  phase=0 momentum=2 dx=22 dy=0 (touches=0)
+  92.198 scroll  phase=0 momentum=2 dx=20 dy=0 (touches=0)
+  92.215 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  92.231 scroll  phase=0 momentum=2 dx=17 dy=0 (touches=0)
+  92.248 scroll  phase=0 momentum=2 dx=16 dy=0 (touches=0)
+  92.264 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+  92.276 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  92.276 touches 0 -> 1
+  92.284 touches 1 -> 2
+  92.292 touches 2 -> 3
+  92.300 touches 3 -> 4
+  92.479 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=4)
+  92.479 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=4)
+  92.480 touches 4 -> 0
+  92.480 touches 0 -> 3
+  92.480 touches 3 -> 0
+  92.480 scroll  phase=1 momentum=0 dx=2 dy=0 (touches=0)
+  92.480 touches 0 -> 3
+  92.480 touches 3 -> 0
+  92.480 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  92.480 touches 0 -> 3
+  92.480 touches 3 -> 0
+  92.481 scroll  phase=2 momentum=0 dx=3 dy=0 (touches=0)
+  92.481 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  92.481 scroll  phase=0 momentum=1 dx=4 dy=0 (touches=0)
+  92.520 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  92.524 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  92.526 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  92.544 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  92.560 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  92.577 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  92.593 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  92.610 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  92.626 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  92.644 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  92.661 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  92.677 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  92.694 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  92.710 scroll  phase=0 momentum=2 dx=2 dy=0 (touches=0)
+  92.715 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  92.715 touches 0 -> 1
+  92.723 touches 1 -> 3
+  92.731 touches 3 -> 4
+  92.852 scroll  phase=1 momentum=0 dx=3 dy=1 (touches=4)
+  92.853 touches 4 -> 0
+  92.894 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  92.894 touches 0 -> 4
+  92.894 touches 4 -> 0
+  92.920 scroll  phase=2 momentum=0 dx=3 dy=1 (touches=0)
+  92.921 touches 0 -> 3
+  92.921 touches 3 -> 0
+  92.921 scroll  phase=2 momentum=0 dx=11 dy=1 (touches=0)
+  92.921 touches 0 -> 3
+  92.921 touches 3 -> 0
+  92.923 scroll  phase=2 momentum=0 dx=15 dy=1 (touches=0)
+  92.924 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  92.924 touches 0 -> 1
+  92.924 touches 1 -> 0
+  92.924 scroll  phase=1 momentum=0 dx=5 dy=1 (touches=0)
+  92.924 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  92.924 scroll  phase=0 momentum=1 dx=15 dy=0 (touches=0)
+  92.924 scroll  phase=0 momentum=2 dx=18 dy=0 (touches=0)
+  92.941 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  92.958 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  92.975 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  92.991 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  93.008 scroll  phase=0 momentum=2 dx=18 dy=0 (touches=0)
+  93.025 scroll  phase=0 momentum=2 dx=19 dy=0 (touches=0)
+  93.041 scroll  phase=0 momentum=2 dx=18 dy=0 (touches=0)
+  93.058 scroll  phase=0 momentum=2 dx=16 dy=0 (touches=0)
+  93.075 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+  93.092 scroll  phase=0 momentum=2 dx=14 dy=0 (touches=0)
+  93.108 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+  93.125 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  93.142 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  93.158 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  93.174 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  93.192 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  93.208 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  93.225 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  93.234 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  93.234 touches 0 -> 1
+  93.242 touches 1 -> 3
+  93.250 touches 3 -> 4
+  93.383 touches 4 -> 3
+  93.383 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=3)
+  93.383 touches 3 -> 4
+  93.383 touches 4 -> 0
+  93.445 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  93.445 touches 0 -> 3
+  93.445 touches 3 -> 0
+  93.446 scroll  phase=2 momentum=0 dx=5 dy=-1 (touches=0)
+  93.446 touches 0 -> 1
+  93.446 touches 1 -> 0
+  93.446 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  93.446 scroll  phase=0 momentum=1 dx=12 dy=0 (touches=0)
+  93.446 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+  93.452 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+  93.469 scroll  phase=0 momentum=2 dx=13 dy=0 (touches=0)
+  93.485 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  93.502 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  93.518 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  93.536 scroll  phase=0 momentum=2 dx=12 dy=0 (touches=0)
+  93.552 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  93.569 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  93.585 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  93.602 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  93.619 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  93.636 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  93.652 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  93.669 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  93.686 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  93.702 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  93.719 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  93.735 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  93.744 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  93.744 touches 0 -> 1
+  94.008 touches 1 -> 0
+  94.210 touches 0 -> 1
+  94.476 touches 1 -> 0
+  94.631 touches 0 -> 2
+  94.709 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=2)
+  94.710 touches 2 -> 0
+  94.711 touches 0 -> 2
+  94.728 scroll  phase=1 momentum=0 dx=-1 dy=0 (touches=2)
+  94.728 touches 2 -> 0
+  94.742 scroll  phase=2 momentum=0 dx=-3 dy=0 (touches=0)
+  94.742 touches 0 -> 2
+  94.742 touches 2 -> 0
+  94.759 scroll  phase=2 momentum=0 dx=-8 dy=-1 (touches=0)
+  94.759 touches 0 -> 2
+  94.759 touches 2 -> 0
+  94.776 scroll  phase=2 momentum=0 dx=-14 dy=-1 (touches=0)
+  94.776 touches 0 -> 2
+  94.776 touches 2 -> 0
+  94.792 scroll  phase=2 momentum=0 dx=-14 dy=-1 (touches=0)
+  94.792 touches 0 -> 2
+  94.792 touches 2 -> 0
+  94.812 scroll  phase=2 momentum=0 dx=-16 dy=0 (touches=0)
+  94.812 touches 0 -> 2
+  94.812 touches 2 -> 0
+  94.812 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  94.813 touches 0 -> 1
+  94.813 touches 1 -> 0
+  94.815 scroll  phase=0 momentum=1 dx=-22 dy=0 (touches=0)
+  94.833 scroll  phase=0 momentum=2 dx=-24 dy=0 (touches=0)
+  94.849 scroll  phase=0 momentum=2 dx=-24 dy=0 (touches=0)
+  94.866 scroll  phase=0 momentum=2 dx=-24 dy=0 (touches=0)
+  94.883 scroll  phase=0 momentum=2 dx=-23 dy=0 (touches=0)
+  94.899 scroll  phase=0 momentum=2 dx=-23 dy=0 (touches=0)
+  94.916 scroll  phase=0 momentum=2 dx=-25 dy=0 (touches=0)
+  94.933 scroll  phase=0 momentum=2 dx=-24 dy=0 (touches=0)
+  94.950 scroll  phase=0 momentum=2 dx=-22 dy=0 (touches=0)
+  94.966 scroll  phase=0 momentum=2 dx=-20 dy=0 (touches=0)
+  94.983 scroll  phase=0 momentum=2 dx=-19 dy=0 (touches=0)
+  95.000 scroll  phase=0 momentum=2 dx=-17 dy=0 (touches=0)
+  95.016 scroll  phase=0 momentum=2 dx=-16 dy=0 (touches=0)
+  95.033 scroll  phase=0 momentum=2 dx=-14 dy=0 (touches=0)
+  95.049 scroll  phase=0 momentum=2 dx=-13 dy=0 (touches=0)
+  95.066 scroll  phase=0 momentum=2 dx=-12 dy=0 (touches=0)
+  95.083 scroll  phase=0 momentum=2 dx=-11 dy=0 (touches=0)
+  95.100 scroll  phase=0 momentum=2 dx=-10 dy=0 (touches=0)
+  95.116 scroll  phase=0 momentum=2 dx=-9 dy=0 (touches=0)
+  95.133 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  95.150 scroll  phase=0 momentum=2 dx=-8 dy=0 (touches=0)
+  95.165 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  95.165 touches 0 -> 1
+  95.317 touches 1 -> 0
+  95.425 touches 0 -> 1
+  95.443 touches 1 -> 2
+  95.492 scroll  phase=1 momentum=0 dx=1 dy=0 (touches=2)
+  95.493 touches 2 -> 0
+  95.509 scroll  phase=2 momentum=0 dx=2 dy=0 (touches=0)
+  95.509 touches 0 -> 2
+  95.509 touches 2 -> 0
+  95.526 scroll  phase=2 momentum=0 dx=6 dy=1 (touches=0)
+  95.526 touches 0 -> 2
+  95.527 touches 2 -> 0
+  95.543 scroll  phase=2 momentum=0 dx=13 dy=2 (touches=0)
+  95.543 touches 0 -> 2
+  95.543 touches 2 -> 0
+  95.559 scroll  phase=2 momentum=0 dx=20 dy=2 (touches=0)
+  95.559 touches 0 -> 2
+  95.559 touches 2 -> 0
+  95.576 scroll  phase=2 momentum=0 dx=26 dy=2 (touches=0)
+  95.576 touches 0 -> 2
+  95.577 touches 2 -> 0
+  95.593 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  95.593 scroll  phase=0 momentum=1 dx=36 dy=0 (touches=0)
+  95.608 scroll  phase=0 momentum=2 dx=41 dy=0 (touches=0)
+  95.625 scroll  phase=0 momentum=2 dx=44 dy=0 (touches=0)
+  95.643 scroll  phase=0 momentum=2 dx=43 dy=0 (touches=0)
+  95.661 scroll  phase=0 momentum=2 dx=42 dy=0 (touches=0)
+  95.676 scroll  phase=0 momentum=2 dx=40 dy=0 (touches=0)
+  95.693 scroll  phase=0 momentum=2 dx=45 dy=0 (touches=0)
+  95.708 scroll  phase=0 momentum=2 dx=43 dy=0 (touches=0)
+  95.725 scroll  phase=0 momentum=2 dx=39 dy=0 (touches=0)
+  95.743 scroll  phase=0 momentum=2 dx=37 dy=0 (touches=0)
+  95.761 scroll  phase=0 momentum=2 dx=33 dy=0 (touches=0)
+  95.777 scroll  phase=0 momentum=2 dx=31 dy=0 (touches=0)
+  95.794 scroll  phase=0 momentum=2 dx=28 dy=0 (touches=0)
+  95.810 scroll  phase=0 momentum=2 dx=26 dy=0 (touches=0)
+  95.827 scroll  phase=0 momentum=2 dx=24 dy=0 (touches=0)
+  95.843 scroll  phase=0 momentum=2 dx=22 dy=0 (touches=0)
+  95.852 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  95.852 touches 0 -> 1
+  95.868 touches 1 -> 4
+  95.992 touches 4 -> 0
+  95.992 scroll  phase=1 momentum=0 dx=3 dy=0 (touches=0)
+  95.992 scroll  phase=2 momentum=0 dx=1 dy=0 (touches=0)
+  96.008 touches 0 -> 4
+  96.008 touches 4 -> 0
+  96.008 scroll  phase=2 momentum=0 dx=4 dy=1 (touches=0)
+  96.024 scroll  phase=2 momentum=0 dx=7 dy=1 (touches=0)
+  96.024 touches 0 -> 3
+  96.025 touches 3 -> 0
+  96.025 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  96.041 scroll  phase=0 momentum=1 dx=10 dy=0 (touches=0)
+  96.042 scroll  phase=1 momentum=0 dx=7 dy=-2 (touches=0)
+  96.042 touches 0 -> 1
+  96.042 touches 1 -> 0
+  96.057 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  96.057 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  96.072 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  96.090 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  96.108 scroll  phase=0 momentum=2 dx=11 dy=0 (touches=0)
+  96.124 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  96.141 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  96.159 scroll  phase=0 momentum=2 dx=10 dy=0 (touches=0)
+  96.176 scroll  phase=0 momentum=2 dx=9 dy=0 (touches=0)
+  96.193 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  96.211 scroll  phase=0 momentum=2 dx=8 dy=0 (touches=0)
+  96.227 scroll  phase=0 momentum=2 dx=7 dy=0 (touches=0)
+  96.243 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  96.260 scroll  phase=0 momentum=2 dx=6 dy=0 (touches=0)
+  96.276 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  96.292 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  96.309 scroll  phase=0 momentum=2 dx=5 dy=0 (touches=0)
+  96.326 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  96.343 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  96.359 scroll  phase=0 momentum=2 dx=4 dy=0 (touches=0)
+  96.375 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  96.396 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  96.410 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  96.421 scroll  phase=0 momentum=2 dx=3 dy=0 (touches=0)
+  96.434 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+  96.434 touches 0 -> 1
+  96.590 touches 1 -> 0
+  96.676 touches 0 -> 1
+  96.715 touches 1 -> 4
+  96.828 scroll  phase=1 momentum=0 dx=2 dy=0 (touches=4)
+  96.828 touches 4 -> 0
+  96.843 scroll  phase=2 momentum=0 dx=8 dy=-1 (touches=0)
+  96.843 touches 0 -> 3
+  96.843 touches 3 -> 0
+  96.896 scroll  phase=2 momentum=0 dx=27 dy=-2 (touches=0)
+  96.896 touches 0 -> 3
+  96.896 touches 3 -> 0
+  96.896 scroll  phase=2 momentum=0 dx=39 dy=-2 (touches=0)
+  96.897 touches 0 -> 3
+  96.897 touches 3 -> 0
+  96.897 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  96.897 touches 0 -> 3
+  96.897 touches 3 -> 0
+  96.897 touches 0 -> 2
+  96.897 scroll  phase=1 momentum=0 dx=2 dy=0 (touches=2)
+  96.897 touches 2 -> 3
+  96.897 touches 3 -> 0
+  96.897 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+  97.385 touches 0 -> 1
+  98.358 touches 1 -> 0
+  98.773 touches 0 -> 1
+  99.987 touches 1 -> 0
+ 100.546 touches 0 -> 1
+ 102.286 touches 1 -> 0
+ 102.446 touches 0 -> 1
+ 102.454 touches 1 -> 2
+ 102.524 scroll  phase=128 momentum=0 dx=0 dy=0 (touches=2)
+ 102.524 touches 2 -> 0
+ 102.534 touches 0 -> 2
+ 102.557 scroll  phase=1 momentum=0 dx=0 dy=-1 (touches=2)
+ 102.557 touches 2 -> 0
+ 102.574 scroll  phase=2 momentum=0 dx=0 dy=-7 (touches=0)
+ 102.574 touches 0 -> 2
+ 102.574 touches 2 -> 0
+ 102.590 scroll  phase=2 momentum=0 dx=0 dy=-12 (touches=0)
+ 102.590 touches 0 -> 2
+ 102.590 touches 2 -> 0
+ 102.607 scroll  phase=2 momentum=0 dx=0 dy=-12 (touches=0)
+ 102.607 touches 0 -> 2
+ 102.607 touches 2 -> 0
+ 102.607 scroll  phase=4 momentum=0 dx=0 dy=0 (touches=0)
+ 102.607 touches 0 -> 1
+ 102.607 touches 1 -> 0
+ 102.613 touches 0 -> 1
+ 102.622 scroll  phase=0 momentum=1 dx=0 dy=-14 (touches=1)
+ 102.629 touches 1 -> 0
+ 102.639 scroll  phase=0 momentum=2 dx=0 dy=-15 (touches=0)
+ 102.656 scroll  phase=0 momentum=2 dx=0 dy=-15 (touches=0)
+ 102.673 scroll  phase=0 momentum=2 dx=0 dy=-15 (touches=0)
+ 102.690 scroll  phase=0 momentum=2 dx=0 dy=-15 (touches=0)
+ 102.706 scroll  phase=0 momentum=2 dx=0 dy=-15 (touches=0)
+ 102.723 scroll  phase=0 momentum=2 dx=0 dy=-16 (touches=0)
+ 102.740 scroll  phase=0 momentum=2 dx=0 dy=-16 (touches=0)
+ 102.756 scroll  phase=0 momentum=2 dx=0 dy=-14 (touches=0)
+ 102.773 scroll  phase=0 momentum=2 dx=0 dy=-13 (touches=0)
+ 102.790 scroll  phase=0 momentum=2 dx=0 dy=-12 (touches=0)
+ 102.807 scroll  phase=0 momentum=2 dx=0 dy=-11 (touches=0)
+ 102.823 scroll  phase=0 momentum=2 dx=0 dy=-10 (touches=0)
+ 102.840 scroll  phase=0 momentum=2 dx=0 dy=-9 (touches=0)
+ 102.856 scroll  phase=0 momentum=2 dx=0 dy=-8 (touches=0)
+ 102.873 scroll  phase=0 momentum=2 dx=0 dy=-8 (touches=0)
+ 102.890 scroll  phase=0 momentum=2 dx=0 dy=-7 (touches=0)
+ 102.907 scroll  phase=0 momentum=2 dx=0 dy=-6 (touches=0)
+ 102.924 scroll  phase=0 momentum=2 dx=0 dy=-6 (touches=0)
+ 102.940 scroll  phase=0 momentum=2 dx=0 dy=-5 (touches=0)
+ 102.956 scroll  phase=0 momentum=2 dx=0 dy=-5 (touches=0)
+ 102.973 scroll  phase=0 momentum=2 dx=0 dy=-5 (touches=0)
+ 102.990 scroll  phase=0 momentum=2 dx=0 dy=-4 (touches=0)
+ 103.006 scroll  phase=0 momentum=2 dx=0 dy=-4 (touches=0)
+ 103.023 scroll  phase=0 momentum=2 dx=0 dy=-4 (touches=0)
+ 103.040 scroll  phase=0 momentum=2 dx=0 dy=-3 (touches=0)
+ 103.056 scroll  phase=0 momentum=2 dx=0 dy=-3 (touches=0)
+ 103.073 scroll  phase=0 momentum=2 dx=0 dy=-3 (touches=0)
+ 103.089 scroll  phase=0 momentum=2 dx=0 dy=-3 (touches=0)
+ 103.112 scroll  phase=0 momentum=2 dx=0 dy=-2 (touches=0)
+ 103.129 scroll  phase=0 momentum=2 dx=0 dy=-2 (touches=0)
+ 103.146 scroll  phase=0 momentum=2 dx=0 dy=-2 (touches=0)
+ 103.160 scroll  phase=0 momentum=2 dx=0 dy=-2 (touches=0)
+ 103.178 scroll  phase=0 momentum=2 dx=0 dy=-2 (touches=0)
+ 103.194 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.211 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.227 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.244 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.261 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.293 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.309 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.340 scroll  phase=0 momentum=2 dx=0 dy=-1 (touches=0)
+ 103.340 scroll  phase=0 momentum=3 dx=0 dy=0 (touches=0)
+ 107.339 touches 0 -> 1
+ 108.280 touches 1 -> 0
+ 108.456 touches 0 -> 1
+ 108.600 touches 1 -> 0
+ 108.680 touches 0 -> 1
+ 108.805 other gesture subtype=34
+ 108.807 other gesture subtype=34
+ 108.863 other gesture subtype=34
+ 108.877 other gesture subtype=34
+ 108.958 touches 1 -> 0
+ 109.478 touches 0 -> 1
+ 110.827 touches 1 -> 0
+ 114.669 touches 0 -> 1
+ 121.733 touches 1 -> 0
+ 127.061 touches 0 -> 1
+ 127.541 touches 1 -> 0
+ 127.588 touches 0 -> 1
+ 128.419 touches 1 -> 0
