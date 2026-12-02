@@ -20,6 +20,7 @@ out="$(
     run "assert(loadfile([[$ROOT/tools/run_all_specs.lua]]))([[$ROOT]])"
     if [ "$1" != "specs" ]; then
         run "assert(loadfile([[$ROOT/tools/glide_test.lua]]))([[$ROOT]])"
+        run "assert(loadfile([[$ROOT/tools/slide_test.lua]]))([[$ROOT]])"
         run "assert(loadfile([[$ROOT/tools/blocker_test.lua]]))([[$ROOT]], [[$ROOT/tools/recordings/scroll_events.log]])"
         run "assert(loadfile([[$ROOT/tools/touch_replay.lua]]))([[$ROOT/swipe.lua]], [[$ROOT/tools/recordings/touch_frames.log]], 0.25, false)"
     fi

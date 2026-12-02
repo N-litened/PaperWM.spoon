@@ -25,6 +25,7 @@ the checkout's, not the installed spoon's.
 | `run_spec.lua` | A small stand-in for busted: runs one spec file. |
 | `run_all_specs.lua` | Runs every `spec/*_spec.lua` through `run_spec.lua`. |
 | `glide_test.lua` | Scripted swipes against `swipe.lua` with a manual clock: inertia, lift detection, hard and springy ends. |
+| `slide_test.lua` | Scripted swipes against `events.lua` and `swipe.lua` together, with fake windows that take time to move: the windows keep up with the fingers, neighbours never come apart, and no glide starts under fingers that are down. |
 | `blocker_test.lua` | Scripted and recorded scroll events against the scroll blocker in `swipe.lua`. |
 | `touch_replay.lua` | Replays recorded touch frames through `swipe.lua` and counts swipes left without an END. |
 
