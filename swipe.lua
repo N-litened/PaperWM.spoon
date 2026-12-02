@@ -323,10 +323,27 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
     end
 
     -- fingers are down: watch for them going quiet
+    -- a pulse that comes late means that something kept Hammerspoon busy, such
+    -- as the callback moving windows, and that touches may be waiting in line
+    -- behind it. that is not silence: taking it for a lift would start a glide
+    -- under fingers that are still down. the touches get a moment to arrive.
+    -- only once for each touch though: when pulses keep coming late and no
+    -- touch arrives in between, none was waiting, and the silence is real
     local function watch()
         stop_pulse()
+        local beat = hs.timer.secondsSinceEpoch() -- when the pulse last came
+        local deaf = beat                         -- until when silence means nothing
+        local excused = nil                       -- the touch last seen when a late pulse was let pass
         pulse = hs.timer.doEvery(pulse_time, function()
-            local quiet = hs.timer.secondsSinceEpoch() - Cache.seen
+            local now = hs.timer.secondsSinceEpoch()
+            local late = now - beat > 2 * pulse_time
+            beat = now
+            if late and excused ~= Cache.seen then
+                excused = Cache.seen
+                deaf = now + pulse_time / 2
+            end
+            if now < deaf then return end
+            local quiet = now - Cache.seen
             if quiet > rest_silence then
                 end_swipe()
             elseif quiet > lift_silence then
