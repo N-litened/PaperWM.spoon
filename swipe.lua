@@ -151,7 +151,8 @@ local sample_window <const> = 0.08 -- seconds of movement before the fingers lif
 local sample_pause <const> = 0.06  -- fingers that rest longer than this before lifting do not glide
 local min_speed <const> = 0.02     -- slowest swipe that glides
 local max_speed <const> = 8        -- fastest glide
-local min_step <const> = 0.5       -- a glide ends when the content moves less than this per step
+local min_rate <const> = 30        -- a glide ends when the content moves less than this per second
+local min_dt <const> = 0.004       -- a step that comes sooner than this after the last one waits for the next
 local edge_tau <const> = 0.06      -- a glide that meets resistance slows down this fast
 local grace_time <const> = 0.15    -- seconds for all fingers of a swipe to touch down
 
@@ -204,11 +205,15 @@ end
 function Glide:step(first)
     local now = hs.timer.secondsSinceEpoch()
     local dt = math.min(now - self.last, 0.1)
+    -- when the callback took longer than the timer waits, the next step comes
+    -- on the heels of the last. so short a step moves the content by next to
+    -- nothing, which must not be taken for the content coming to a stop
+    if not first and dt < min_dt then return end
     self.last = now
     self.coasted = self.coasted + self.speed * dt
     -- how far the callback moved its content, and how far that was asked of it
     local moved, wanted = self.callback(self.id, Swipe.MOVED, self.speed * dt, 0)
-    if not moved or not wanted or (not first and math.abs(moved) < min_step) then
+    if not moved or not wanted or (not first and math.abs(moved) < min_rate * dt) then
         return self:finish() -- the content hardly moves any more, or can go no further
     end
     -- content that gives way less than asked is at an end and resists
