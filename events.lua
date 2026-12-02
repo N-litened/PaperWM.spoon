@@ -228,17 +228,29 @@ local function slide_windows(self, space, screen_frame)
     local reach <const> = spring and screen_frame.w or 0 -- distance past the limits a slide is followed
     local stretch <const> = screen_frame.w / 5           -- distance past the limits windows can be pulled
 
+    -- windows are moved one after another, from left to right or the reverse
+    table.sort(windows, function(a, b) return a.x < b.x end)
+
+    local placed = 0 -- distance the windows have been moved from where they started
+
     ---move every window by a distance from where it started
     ---@param shift number
     local function move(shift)
         shift = math.floor(shift + 0.5)
-        for _, item in ipairs(windows) do
+        -- the window at the back goes first and each one closes up on the next.
+        -- that way two windows overlap until both have moved. the other way
+        -- round a strip of the desktop would show between them, on every move
+        local from, to, step = 1, #windows, 1
+        if shift < placed then from, to, step = #windows, 1, -1 end
+        for i = from, to, step do
+            local item = windows[i]
             local x = math.max(left_margin - item.frame.w, math.min(item.x + shift, right_margin))
             if x ~= item.frame.x then
                 item.frame.x = x
                 item.window:setTopLeft(x, item.frame.y) -- avoid the animationDuration
             end
         end
+        placed = shift
     end
 
     local shift, shown = 0, 0 -- distance asked for by the slide, and distance the windows are to be moved
