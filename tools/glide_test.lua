@@ -439,4 +439,29 @@ do
     expect("vertical swipe: ended without a glide", events[#events] == "END" and c.running_timers() == 0, table.concat(events, ","))
 end
 
+-- 20. a callback that keeps Hammerspoon busy for 30 ms at a time: the three
+--     touches made meanwhile arrive together afterwards. the speed of the
+--     glide must come from when the fingers moved, not from how close together
+--     their touches arrived
+do
+    local c = load_swipe()
+    local k = content(c)
+    c.Swipe:start(4, k.callback, true, 0.25)
+    local x = 0.3
+    c.touches(4, x, "began")
+    for _ = 1, 10 do
+        c.now = c.now + 0.03                -- busy: no timer fires, three touches wait in line
+        for _ = 1, 3 do x = x + 0.01; c.touches(4, x) end
+        c.advance(0.002, 0.002)             -- the timers that came due get their turn
+    end
+    local at_lift, moves = k.pos, k.moves
+    expect("touches in bursts: no glide while they arrive", moves == 30, moves .. " movements for 30 touches")
+    c.touches(3, x)
+    c.advance(3)
+    -- 0.03 trackpad widths every 32 ms is 937 units/s
+    local glide = k.pos - at_lift
+    expect("touches in bursts: glide distance ~ speed x 0.25 s", near(glide, 234, 20), string.format("glided %.0f units", glide))
+    expect("touches in bursts: ended", k.events[#k.events] == "END" and c.running_timers() == 0)
+end
+
 print(string.format("glide scenarios: %d checks, %d failures", checks, failures))

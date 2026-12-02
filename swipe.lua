@@ -163,18 +163,31 @@ local lift_silence <const> = 0.025 -- moving fingers are taken to have lifted af
 local rest_silence <const> = 0.15  -- the same for fingers that are not moving, and to be certain of a lift
 local pulse_time <const> = 0.008   -- how often to check for silence during a swipe
 
+-- while the callback is busy, moving windows for one, touches wait in line and
+-- then arrive in one go, long after the fingers made them
+local burst_gap <const> = 0.002    -- touches that arrive closer together than this had waited in line
+
 -- note a movement of the swipe
-function Glide:track(dx)
+-- at: when its touch arrived
+function Glide:track(dx, at)
     local samples = self.samples
-    samples[#samples + 1] = { t = hs.timer.secondsSinceEpoch(), dx = dx }
+    local last = samples[#samples]
+    if last and at - last.t < burst_gap then
+        -- touches that waited in line say nothing of when the fingers moved,
+        -- only that they had by now: taken apart they would look like a flick
+        last.dx = last.dx + dx
+        return
+    end
+    samples[#samples + 1] = { t = at, dx = dx }
     if #samples > 16 then table.remove(samples, 1) end
 end
 
 -- speed of the swipe over its last moments
-function Glide:velocity()
+-- at: when the fingers lifted
+function Glide:velocity(at)
     local samples = self.samples
     local last = samples[#samples]
-    if not last or hs.timer.secondsSinceEpoch() - last.t > sample_pause then return 0 end
+    if not last or at - last.t > sample_pause then return 0 end
     local first, distance = #samples, 0
     while first > 1 and last.t - samples[first - 1].t <= sample_window do
         distance = distance + samples[first].dx
@@ -189,7 +202,9 @@ end
 -- unsure: the trackpad went quiet, which is not yet certain to be a lift
 -- returns true when a glide started, the swipe then ends when the glide does
 function Glide:start(id, callback, since, unsure)
-    local speed = self.tau > 0 and self:velocity() or 0
+    -- a lift that is noticed late, after a wait behind a busy callback, did not come late
+    local lifted = math.min(hs.timer.secondsSinceEpoch(), since + lift_silence)
+    local speed = self.tau > 0 and self:velocity(lifted) or 0
     if math.abs(speed) < min_speed then return false end
     self.id, self.callback = id, callback
     self.speed = math.max(-max_speed, math.min(speed, max_speed))
@@ -365,7 +380,7 @@ function Swipe:start(fingers, callback, block_scroll, inertia)
                 -- only movement that the callback acted on may carry on as a glide:
                 -- a callback that ignores vertical swipes must not glide after one
                 local used = callback(id, Swipe.MOVED, delta.dx - coasted, delta.dy)
-                if moved then Glide:track(used and delta.dx or 0) end
+                if moved then Glide:track(used and delta.dx or 0, Cache.seen) end
             end
         end
     end)
