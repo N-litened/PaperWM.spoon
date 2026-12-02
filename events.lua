@@ -241,8 +241,27 @@ local function slide_windows(self, space, screen_frame)
         end
     end
 
-    local shift, shown = 0, 0 -- distance asked for by the slide, and distance the windows are moved
-    local moved = 0           -- change in the distance the windows are moved for the last dx
+    local shift, shown = 0, 0 -- distance asked for by the slide, and distance the windows are to be moved
+    local moved = 0           -- change in the distance the windows are to be moved for the last dx
+
+    -- moving a window means waiting for its application to answer, and nothing
+    -- else happens meanwhile: touches wait in line. moving the windows again
+    -- for each touch that waited would take longer than the touches took to
+    -- arrive, and the windows would fall ever further behind the fingers. so
+    -- right after a move the windows stay put for a moment, in which the touches
+    -- that waited are taken in, and then move once, to where the last one leads
+    local pause <const> = 0.002  -- seconds the windows stay put after a move
+    local settled = -math.huge   -- when the last move was over
+    local catch_up = nil         -- timer for the move that follows the pause
+
+    ---move the windows to where the slide has got to
+    local function place()
+        if catch_up then catch_up:stop() end
+        catch_up = nil
+        move(shown)
+        settled = Timer.secondsSinceEpoch()
+    end
+
     while true do
         local dx = coroutine.yield(moved)
         if not dx then break end
@@ -259,9 +278,17 @@ local function slide_windows(self, space, screen_frame)
                 shown = shift
             end
             moved = shown - before
-            move(shown)
+            -- with a move already on its way there is nothing to do: it goes to here
+            if not catch_up then
+                if Timer.secondsSinceEpoch() - settled >= pause then
+                    place()
+                else
+                    catch_up = Timer.doAfter(pause, place)
+                end
+            end
         end
     end
+    if catch_up then place() end -- the slide is over: do not leave the windows short of where it ended
 
     ---restart window watchers and ensure a focused window is on screen
     local function finish()
